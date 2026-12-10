@@ -1,0 +1,43 @@
+export interface NavItem {
+  label: string;
+  href: string;
+  description?: string;
+  accent?: boolean;
+}
+
+export const SITE_META = {
+  brandFa: "طبیعت‌لب",
+  brandEn: "TABIAT LAB",
+  holdingFa: "هلدینگ طبیعت سبز پارس کهن",
+  tagline: "بازوی سرمایه‌گذاری خطرپذیر شرکتی (CVC) و مرکز نوآوری هلدینگ طبیعت سبز پارس کهن",
+  address: "تهران، کوی ارم، باکری جنوب، ناصر حجازی غرب، خیابان بنفشه، خیابان گلها، پلاک ۲",
+  hqPhone: "021-47190000",
+  hqPhoneHref: "tel:+982147190000",
+  distributionPhone: "021-49640000",
+  distributionPhoneHref: "tel:+982149640000",
+  email: "ventures@tabiatlab.ir",
+};
+
+export const PRIMARY_NAV: NavItem[] = [
+  { label: "صفحه اصلی", href: "/", description: "نمای کلی اکوسیستم طبیعت‌لب" },
+  { label: "تز سرمایه‌گذاری", href: "/investment-thesis/", description: "صنایع هدف، مرحله رشد و بلیت سرمایه‌گذاری" },
+  { label: "پورتفولیو", href: "/portfolio/", description: "استارتاپ‌ها و پایلوت‌های فعال" },
+  { label: "خدمات و مرکز نوآوری", href: "/value-add/", description: "سرمایه هوشمند، زیرساخت و منتورینگ" },
+  { label: "درباره ما و تیم", href: "/about-team/", description: "هلدینگ طبیعت، ماموریت و تیم اجرایی" },
+  { label: "ارسال طرح", href: "/apply/", description: "ثبت آنلاین استارتاپ و ارسال Pitch Deck", accent: true },
+];
+
+export const SECONDARY_NAV: NavItem[] = [
+  { label: "چالش‌های نوآوری باز", href: "/challenges/", description: "مسائل واقعی زنجیره تامین و توزیع" },
+  { label: "فرآیند ارزیابی و جذب", href: "/process/", description: "۴ گام شفاف از ثبت طرح تا سرمایه‌گذاری" },
+  { label: "اخبار، رویدادها و بینش‌ها", href: "/insights/", description: "گزارش‌ها، فراخوان‌ها و راهنماها" },
+  { label: "سوالات متداول", href: "/faq/", description: "پاسخ به پرسش‌های بنیان‌گذاران" },
+  { label: "تماس با ما", href: "/contact/", description: "نشانی دفتر مرکزی و ارتباط مستقیم" },
+];
+
+export const KEY_STATS = [
+  { num: 18, prefix: "+", label: "استارتاپ و تیم ارزیابی‌شده", sub: "در برنامه‌های پایلوت" },
+  { num: 50, prefix: "+", label: "شعبه و شبکه توزیع", sub: "پوشش سراسری کشور" },
+  { num: 250, prefix: "+", label: "ناوگان لجستیک فعال", sub: "حمل‌ونقل شهری و بین‌شهری" },
+  { num: 4500, prefix: "+", label: "نیروی انسانی متخصص", sub: "در اکوسیستم هلدینگ طبیعت" },
+];
