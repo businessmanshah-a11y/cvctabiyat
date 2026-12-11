@@ -3,6 +3,7 @@ import { ArrowUpLeft } from "lucide-react";
 import { ECOSYSTEM_METRICS, SCALE_PATH_STEPS } from "@/data/ecosystem";
 import { PageHero } from "@/components/ui/PageHero";
 import { SectionHeading } from "@/components/ui/SectionHeading";
+import { EcosystemRadialMap } from "@/components/ecosystem/EcosystemRadialMap";
 import { EcosystemExplorer } from "@/components/ecosystem/EcosystemExplorer";
 import { CtaBanner } from "@/components/ui/CtaBanner";
 
@@ -20,6 +21,13 @@ export default function EcosystemMapPage() {
           { label: "نقشه اکوسیستم هلدینگ" },
         ]}
       />
+
+      {/* Interactive Radial Hub-and-Spoke Ecosystem Map */}
+      <section className="pb-8 sm:pb-12">
+        <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10">
+          <EcosystemRadialMap />
+        </div>
+      </section>
 
       {/* Macro Holding Metrics Strip */}
       <section className="pb-6">
