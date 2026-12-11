@@ -28,6 +28,7 @@ export function ApplyForm() {
   const [fileInfo, setFileInfo] = useState<{ name: string; size: string } | null>(null);
   const [dragging, setDragging] = useState(false);
   const [challengeCode, setChallengeCode] = useState<string | null>(null);
+  const [track, setTrack] = useState<string | null>(null);
   const [submittedCode, setSubmittedCode] = useState<string | null>(null);
   const [copied, setCopied] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -35,8 +36,10 @@ export function ApplyForm() {
   useEffect(() => {
     const qSector = searchParams.get("sector");
     const qChallenge = searchParams.get("challenge");
+    const qTrack = searchParams.get("track");
     if (qSector && SECTORS.includes(qSector)) setSector(qSector);
     if (qChallenge) setChallengeCode(qChallenge);
+    if (qTrack) setTrack(qTrack);
   }, [searchParams]);
 
   const handleFile = (file?: File | null) => {
@@ -133,6 +136,22 @@ export function ApplyForm() {
           <button
             type="button"
             onClick={() => setChallengeCode(null)}
+            className="cursor-pointer text-[11.5px] underline"
+          >
+            حذف
+          </button>
+        </div>
+      )}
+
+      {track === "studio" && (
+        <div className="flex items-center justify-between gap-2 rounded-[16px] border border-[#1F6B43]/25 bg-[#DCEBE2]/75 px-4 py-3 text-[13px] font-semibold text-[#133A27]">
+          <span className="inline-flex items-center gap-2">
+            <CheckCircle2 className="h-4 w-4 text-[#1F6B43]" />
+            در حال ثبت درخواست برای مسیر <span className="font-extrabold">استارتاپ استودیو و هم‌آفرینی</span>
+          </span>
+          <button
+            type="button"
+            onClick={() => setTrack(null)}
             className="cursor-pointer text-[11.5px] underline"
           >
             حذف

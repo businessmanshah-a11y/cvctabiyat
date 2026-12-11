@@ -51,9 +51,27 @@ export default function AboutTeamPage() {
       {/* Team Members */}
       <section data-scroll-reveal className="py-8 sm:py-12">
         <div className="mx-auto max-w-[1320px] px-5 sm:px-8 lg:px-10">
-          <h2 className="mb-6 text-[24px] font-extrabold text-[#133A27] sm:text-[30px]">
-            تیم اجرایی و سرمایه‌گذاری
-          </h2>
+          <div className="mb-6 flex flex-wrap items-center justify-between gap-3">
+            <h2 className="text-[24px] font-extrabold text-[#133A27] sm:text-[30px]">
+              تیم اجرایی و سرمایه‌گذاری
+            </h2>
+            <div className="flex flex-wrap gap-2">
+              <Link
+                href="/admission-committee/"
+                className="glass-capsule inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-[12.5px] font-semibold text-[#133A27] hover:bg-[#DCEBE2]"
+              >
+                <span>کمیته پذیرش</span>
+                <ArrowUpLeft className="h-3.5 w-3.5" />
+              </Link>
+              <Link
+                href="/mentors/"
+                className="glass-capsule inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-[12.5px] font-semibold text-[#133A27] hover:bg-[#DCEBE2]"
+              >
+                <span>شبکه منتورها</span>
+                <ArrowUpLeft className="h-3.5 w-3.5" />
+              </Link>
+            </div>
+          </div>
           <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
             {TEAM_MEMBERS.map((member) => (
               <div key={member.role} className="glass-panel glass-specular-card rounded-[28px] p-5">

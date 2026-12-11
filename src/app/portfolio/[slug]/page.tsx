@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ArrowRight, ArrowUpLeft, CheckCircle2 } from "lucide-react";
+import { ArrowRight, ArrowUpLeft, Building2, CheckCircle2, Flame } from "lucide-react";
 import { PORTFOLIO_STARTUPS } from "@/data/portfolio";
+import { CHALLENGES } from "@/data/challenges";
 import { PageHero } from "@/components/ui/PageHero";
 import { VisualSlot } from "@/components/ui/VisualSlot";
 import { CtaBanner } from "@/components/ui/CtaBanner";
@@ -22,10 +23,14 @@ export default async function PortfolioDetailPage({
     notFound();
   }
 
+  const relatedChallenge = item.relatedChallengeSlug
+    ? CHALLENGES.find((c) => c.slug === item.relatedChallengeSlug)
+    : null;
+
   return (
     <div>
       <PageHero
-        eyebrow={`${item.sector} · ${item.status}`}
+        eyebrow={`${item.sector} · ${item.stage} · ${item.status}`}
         title={item.name}
         subtitle={item.summary}
         backdropImage={`/images/${item.assetSlot}.webp`}
@@ -45,11 +50,13 @@ export default async function PortfolioDetailPage({
               <p className="mt-1 text-[20px] font-extrabold text-[#133A27]">{item.foundedYear}</p>
             </div>
             <div className="glass-panel rounded-[20px] p-4">
-              <span className="text-[11.5px] text-[#4B5F54]">حوزه فعالیت</span>
-              <p className="mt-1 text-[17px] font-bold text-[#133A27]">{item.sector}</p>
+              <span className="text-[11.5px] text-[#4B5F54]">حوزه و مرحله</span>
+              <p className="mt-1 text-[16px] font-bold text-[#133A27]">
+                {item.sector} · <span dir="ltr">{item.stage}</span>
+              </p>
             </div>
             <div className="glass-panel rounded-[20px] p-4">
-              <span className="text-[11.5px] text-[#4B5F54]">وضعیت</span>
+              <span className="text-[11.5px] text-[#4B5F54]">وضعیت همکاری</span>
               <p className="mt-1 text-[17px] font-bold text-[#1F6B43]">{item.status}</p>
             </div>
             <div className="glass-panel-sage rounded-[20px] p-4">
@@ -63,9 +70,35 @@ export default async function PortfolioDetailPage({
       <section data-scroll-reveal className="py-6 sm:py-10">
         <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10">
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
-            <div className="lg:col-span-5">
+            <div className="space-y-4 lg:col-span-5">
               <VisualSlot slotId={`${item.assetSlot}-detail`} label={item.name} aspect="wide" />
-              <div className="mt-4 flex flex-wrap gap-2">
+
+              <div className="glass-panel rounded-[22px] p-5">
+                <div className="flex items-center gap-2 text-[#1F6B43]">
+                  <Building2 className="h-4 w-4" />
+                  <span className="text-[12px] font-bold">واحد میزبان در هلدینگ طبیعت</span>
+                </div>
+                <p className="mt-1.5 text-[14px] font-bold text-[#133A27]">{item.holdingUnit}</p>
+              </div>
+
+              {relatedChallenge && (
+                <div className="glass-panel-crimson-soft rounded-[22px] p-5">
+                  <div className="flex items-center gap-2 text-[#C82829]">
+                    <Flame className="h-4 w-4" />
+                    <span className="text-[12px] font-bold">چالش مرتبط در طبیعت‌لب ({relatedChallenge.code})</span>
+                  </div>
+                  <p className="mt-1.5 text-[14px] font-bold text-[#133A27]">{relatedChallenge.title}</p>
+                  <Link
+                    href={`/challenges/${relatedChallenge.slug}/`}
+                    className="mt-2.5 inline-flex items-center gap-1 text-[12.5px] font-bold text-[#C82829] hover:underline"
+                  >
+                    <span>مشاهده جزئیات فراخوان</span>
+                    <ArrowUpLeft className="h-3.5 w-3.5" />
+                  </Link>
+                </div>
+              )}
+
+              <div className="flex flex-wrap gap-2">
                 <Link
                   href="/portfolio/"
                   className="glass-capsule inline-flex items-center gap-1.5 rounded-full px-5 py-2.5 text-[13px] font-semibold text-[#133A27]"

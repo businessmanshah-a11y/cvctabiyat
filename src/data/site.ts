@@ -29,6 +29,9 @@ export const PRIMARY_NAV: NavItem[] = [
 
 export const SECONDARY_NAV: NavItem[] = [
   { label: "چالش‌های نوآوری باز", href: "/challenges/", description: "مسائل واقعی زنجیره تامین و توزیع" },
+  { label: "استارتاپ استودیو", href: "/startup-studio/", description: "هم‌آفرینی و ساخت استارتاپ از صفر کنار طبیعت" },
+  { label: "کمیته پذیرش", href: "/admission-committee/", description: "اعضای تصمیم‌گیر و معیارهای شفاف داوری" },
+  { label: "شبکه منتورها", href: "/mentors/", description: "منتورینگ تخصصی مدیران صنعت و عملیات" },
   { label: "فرآیند ارزیابی و جذب", href: "/process/", description: "۴ گام شفاف از ثبت طرح تا سرمایه‌گذاری" },
   { label: "اخبار، رویدادها و بینش‌ها", href: "/insights/", description: "گزارش‌ها، فراخوان‌ها و راهنماها" },
   { label: "سوالات متداول", href: "/faq/", description: "پاسخ به پرسش‌های بنیان‌گذاران" },

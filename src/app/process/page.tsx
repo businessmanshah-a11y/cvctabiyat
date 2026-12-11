@@ -59,9 +59,9 @@ export default function ProcessPage() {
 
       <CtaBanner
         title="گام اول را همین امروز بردارید"
-        subtitle="تکمیل فرم ارسال طرح کمتر از ۵ دقیقه زمان می‌برد."
-        secondaryLabel="سوالات متداول"
-        secondaryHref="/faq/"
+        subtitle="تکمیل فرم ارسال طرح کمتر از ۵ دقیقه زمان می‌برد. معیارهای دقیق داوری را در صفحه کمیته پذیرش ببینید."
+        secondaryLabel="کمیته پذیرش و معیارها"
+        secondaryHref="/admission-committee/"
       />
     </div>
   );

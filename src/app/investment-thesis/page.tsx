@@ -97,6 +97,13 @@ export default function InvestmentThesisPage() {
                 <ArrowUpLeft className="h-4 w-4" />
               </Link>
               <Link
+                href="/startup-studio/"
+                className="glass-capsule inline-flex items-center gap-2 rounded-full px-6 py-2.5 text-[13.5px] font-semibold text-[#133A27]"
+              >
+                <span>استارتاپ استودیو</span>
+                <ArrowUpLeft className="h-4 w-4" />
+              </Link>
+              <Link
                 href="/apply/"
                 className="btn-cta-red inline-flex items-center gap-2 rounded-full px-6 py-2.5 text-[13.5px] font-semibold"
               >
