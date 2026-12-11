@@ -319,42 +319,44 @@ export function EcosystemRadialMap() {
           })}
         </svg>
 
-        {/* 3-Row Radial Layout Grid */}
-        <div className="relative z-10 grid grid-cols-12 items-center gap-y-6 gap-x-5 py-2">
-          {/* Top Center Node */}
-          <div className="col-span-4 col-start-5">{renderCard(topNode)}</div>
+        {/* 3 Explicit Rows: Guaranteed Dead-Center Hub + 6 Symmetric Orbiting Clusters */}
+        <div className="relative z-10 space-y-6 py-2">
+          {/* Row 1: Top Center Node */}
+          <div className="mx-auto w-full max-w-[380px]">{renderCard(topNode)}</div>
 
-          {/* Middle Row: Right (RTL start) | Center Medallion | Left (RTL end) */}
-          <div className="col-span-4 space-y-6">
-            {renderCard(topRight)}
-            {renderCard(bottomRight)}
-          </div>
+          {/* Row 2: Right (RTL start) | Dead-Center Medallion | Left (RTL end) */}
+          <div className="grid grid-cols-12 items-center gap-6">
+            <div className="col-span-4 space-y-6">
+              {renderCard(topRight)}
+              {renderCard(bottomRight)}
+            </div>
 
-          <div className="col-span-4 flex items-center justify-center py-4">
-            <div className="relative flex h-[230px] w-[230px] flex-col items-center justify-center rounded-full border-[6px] border-[#DCEBE2] bg-gradient-to-br from-[#133A27] via-[#1B5436] to-[#123322] p-6 text-center text-white shadow-[0_28px_64px_-20px_rgba(19,58,39,0.5)]">
-              <span className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-white/15 text-[#DCEBE2]">
-                <Network className="h-6 w-6" />
-              </span>
-              <span className="mt-3 text-[11px] font-bold text-[#DCEBE2]">هسته مرکزی اکوسیستم</span>
-              <p className="mt-1 text-[21px] font-extrabold leading-tight">هلدینگ طبیعت</p>
-              <span className="tabiat-wordmark mt-1 text-[10px] font-semibold text-white/75">
-                TABIAT LAB CVC
-              </span>
-              <div className="mt-3 flex items-center gap-1.5 rounded-full bg-white/12 px-3 py-1 text-[10.5px] font-semibold text-[#DCEBE2]">
-                <span>+۵۰ شعبه</span>
-                <span>·</span>
-                <span>+۲۵۰ ناوگان</span>
+            <div className="col-span-4 flex items-center justify-center py-4">
+              <div className="relative flex h-[236px] w-[236px] flex-col items-center justify-center rounded-full border-[6px] border-[#DCEBE2] bg-gradient-to-br from-[#133A27] via-[#1B5436] to-[#123322] p-6 text-center text-white shadow-[0_28px_64px_-20px_rgba(19,58,39,0.5)]">
+                <span className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-white/15 text-[#DCEBE2]">
+                  <Network className="h-6 w-6" />
+                </span>
+                <span className="mt-3 text-[11px] font-bold text-[#DCEBE2]">هسته مرکزی اکوسیستم</span>
+                <p className="mt-1 text-[21px] font-extrabold leading-tight">هلدینگ طبیعت</p>
+                <span className="tabiat-wordmark mt-1 text-[10px] font-semibold text-white/75">
+                  TABIAT LAB CVC
+                </span>
+                <div className="mt-3 flex items-center gap-1.5 rounded-full bg-white/12 px-3 py-1 text-[10.5px] font-semibold text-[#DCEBE2]">
+                  <span>+۵۰ شعبه</span>
+                  <span>·</span>
+                  <span>+۲۵۰ ناوگان</span>
+                </div>
               </div>
+            </div>
+
+            <div className="col-span-4 space-y-6">
+              {renderCard(topLeft)}
+              {renderCard(bottomLeft)}
             </div>
           </div>
 
-          <div className="col-span-4 space-y-6">
-            {renderCard(topLeft)}
-            {renderCard(bottomLeft)}
-          </div>
-
-          {/* Bottom Center Node */}
-          <div className="col-span-4 col-start-5">{renderCard(bottomNode)}</div>
+          {/* Row 3: Bottom Center Node */}
+          <div className="mx-auto w-full max-w-[380px]">{renderCard(bottomNode)}</div>
         </div>
       </div>
 
