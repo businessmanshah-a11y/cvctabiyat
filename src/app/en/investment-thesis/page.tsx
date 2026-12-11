@@ -19,9 +19,9 @@ export default function EnglishThesisPage() {
           </p>
         </div>
 
-        <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2">
+        <div data-scroll-reveal className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2">
           {EN_FOCUS_AREAS.map((area) => (
-            <div key={area.title} className="glass-panel glass-specular-card rounded-[28px] p-5">
+            <div key={area.title} data-stagger-item className="glass-panel glass-specular-card rounded-[28px] p-5">
               <VisualSlot slotId={area.assetSlot} label={area.title} aspect="wide" />
               <h2 className="mt-4 text-[21px] font-extrabold text-[#133A27]">{area.title}</h2>
               <p className="mt-2 text-[14px] leading-7 text-[#4A5E53]">{area.desc}</p>

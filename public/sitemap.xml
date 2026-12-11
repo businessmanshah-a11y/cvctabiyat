@@ -1,17 +1,57 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>/</loc></url>
-  <url><loc>/investment-thesis/</loc></url>
-  <url><loc>/portfolio/</loc></url>
-  <url><loc>/portfolio/radyab-yar/</loc></url>
-  <url><loc>/portfolio/anbar-pulse/</loc></url>
-  <url><loc>/portfolio/sefaresh-net/</loc></url>
-  <url><loc>/value-add/</loc></url>
-  <url><loc>/about-team/</loc></url>
-  <url><loc>/apply/</loc></url>
-  <url><loc>/challenges/</loc></url>
-  <url><loc>/process/</loc></url>
-  <url><loc>/insights/</loc></url>
-  <url><loc>/faq/</loc></url>
-  <url><loc>/contact/</loc></url>
+  <!-- Core Persian Pages -->
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/</loc><priority>1.0</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/investment-thesis/</loc><priority>0.9</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/portfolio/</loc><priority>0.9</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/portfolio/radyab-yar/</loc><priority>0.8</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/portfolio/anbar-pulse/</loc><priority>0.8</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/portfolio/sefaresh-net/</loc><priority>0.8</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/startup-studio/</loc><priority>0.9</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/process/</loc><priority>0.8</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/admission-committee/</loc><priority>0.8</priority></url>
+
+  <!-- Open Innovation & Ecosystem -->
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/challenges/</loc><priority>0.9</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/challenges/waste-inventory/</loc><priority>0.8</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/challenges/fleet-routing/</loc><priority>0.8</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/challenges/retail-loyalty/</loc><priority>0.8</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/challenges/cold-chain-iot/</loc><priority>0.7</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/ecosystem-map/</loc><priority>0.9</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/value-add/</loc><priority>0.8</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/mentors/</loc><priority>0.8</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/corporate-innovation/</loc><priority>0.8</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/innovation-prize/</loc><priority>0.8</priority></url>
+
+  <!-- Knowledge, Reports, Events & Media -->
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/insights/</loc><priority>0.8</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/insights/cvc-supply-chain/</loc><priority>0.7</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/insights/pilot-call-season/</loc><priority>0.7</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/insights/pitch-deck-guide/</loc><priority>0.7</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/insights/cold-chain-pilot-milestone/</loc><priority>0.7</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/reports/</loc><priority>0.8</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/reports/iran-foodtech-packaging-2026/</loc><priority>0.7</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/reports/cold-chain-smart-logistics/</loc><priority>0.7</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/reports/startup-cvc-collaboration-playbook/</loc><priority>0.7</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/events/</loc><priority>0.8</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/events/pilot-season-demo-day/</loc><priority>0.7</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/events/cold-chain-rd-summit/</loc><priority>0.7</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/events/distribution-ai-hackathon/</loc><priority>0.6</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/podcast/</loc><priority>0.7</priority></url>
+
+  <!-- About, Careers, Legal & Apply -->
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/about-team/</loc><priority>0.8</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/international/</loc><priority>0.8</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/careers/</loc><priority>0.7</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/faq/</loc><priority>0.7</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/terms/</loc><priority>0.6</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/contact/</loc><priority>0.8</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/apply/</loc><priority>1.0</priority></url>
+
+  <!-- English Bilingual Portal -->
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/en/</loc><priority>0.9</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/en/investment-thesis/</loc><priority>0.8</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/en/portfolio/</loc><priority>0.8</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/en/international/</loc><priority>0.8</priority></url>
+  <url><loc>https://businessmanshah-a11y.github.io/cvctabiyat/en/apply/</loc><priority>0.9</priority></url>
 </urlset>

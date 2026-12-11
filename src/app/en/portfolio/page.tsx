@@ -19,9 +19,9 @@ export default function EnglishPortfolioPage() {
           </p>
         </div>
 
-        <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-3">
+        <div data-scroll-reveal className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-3">
           {EN_PORTFOLIO.map((st) => (
-            <div key={st.name} className="glass-panel glass-specular-card flex flex-col justify-between rounded-[28px] p-5">
+            <div key={st.name} data-stagger-item className="glass-panel glass-specular-card flex flex-col justify-between rounded-[28px] p-5">
               <div>
                 <VisualSlot slotId={st.assetSlot} label={st.name} aspect="card" />
                 <div className="mt-4 flex flex-wrap items-center justify-between gap-2 text-[11.5px]">

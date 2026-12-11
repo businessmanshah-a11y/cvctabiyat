@@ -5,12 +5,21 @@ export interface NavItem {
   accent?: boolean;
 }
 
+export interface NavPillar {
+  id: string;
+  title: string;
+  items: NavItem[];
+}
+
 export const SITE_META = {
   brandFa: "طبیعت‌لب",
   brandEn: "TABIAT LAB",
   holdingFa: "هلدینگ طبیعت سبز پارس کهن",
+  holdingEn: "Tabiat Holding",
   tagline: "بازوی سرمایه‌گذاری خطرپذیر شرکتی (CVC) و مرکز نوآوری هلدینگ طبیعت سبز پارس کهن",
+  taglineEn: "Corporate Venture Capital (CVC) & Open Innovation Arm of Tabiat Holding",
   address: "تهران، کوی ارم، باکری جنوب، ناصر حجازی غرب، خیابان بنفشه، خیابان گلها، پلاک ۲",
+  addressEn: "No. 2, Golha St., Eram, Tehran, Iran",
   hqPhone: "021-47190000",
   hqPhoneHref: "tel:+982147190000",
   distributionPhone: "021-49640000",
@@ -18,33 +27,58 @@ export const SITE_META = {
   email: "ventures@tabiatlab.ir",
 };
 
-export const PRIMARY_NAV: NavItem[] = [
-  { label: "صفحه اصلی", href: "/", description: "نمای کلی اکوسیستم طبیعت‌لب" },
-  { label: "تز سرمایه‌گذاری", href: "/investment-thesis/", description: "صنایع هدف، مرحله رشد و بلیت سرمایه‌گذاری" },
-  { label: "پورتفولیو", href: "/portfolio/", description: "استارتاپ‌ها و پایلوت‌های فعال" },
-  { label: "خدمات و مرکز نوآوری", href: "/value-add/", description: "سرمایه هوشمند، زیرساخت و منتورینگ" },
-  { label: "درباره ما و تیم", href: "/about-team/", description: "هلدینگ طبیعت، ماموریت و تیم اجرایی" },
-  { label: "ارسال طرح", href: "/apply/", description: "ثبت آنلاین استارتاپ و ارسال Pitch Deck", accent: true },
+export const NAV_PILLARS: NavPillar[] = [
+  {
+    id: "investment",
+    title: "سرمایه‌گذاری و رشد",
+    items: [
+      { label: "تز سرمایه‌گذاری", href: "/investment-thesis/", description: "صنایع هدف و بلیت سرمایه" },
+      { label: "پورتفولیو", href: "/portfolio/", description: "استارتاپ‌ها و پایلوت‌ها" },
+      { label: "استارتاپ استودیو", href: "/startup-studio/", description: "هم‌آفرینی از صفر کنار طبیعت" },
+      { label: "فرآیند ارزیابی", href: "/process/", description: "۴ گام از طرح تا پایلوت" },
+      { label: "کمیته پذیرش", href: "/admission-committee/", description: "اعضا و معیارهای داوری" },
+    ],
+  },
+  {
+    id: "open-innovation",
+    title: "نوآوری باز و اکوسیستم",
+    items: [
+      { label: "چالش‌ها و ریورس پیچ", href: "/challenges/", description: "فراخوان‌های باز هلدینگ" },
+      { label: "نقشه اکوسیستم هلدینگ", href: "/ecosystem-map/", description: "دارایی‌ها و ظرفیت پایلوت" },
+      { label: "خدمات و مرکز نوآوری", href: "/value-add/", description: "سرمایه هوشمند و فضای کار" },
+      { label: "شبکه منتورها", href: "/mentors/", description: "منتورینگ مدیران صنعت" },
+      { label: "نوآوری درون‌سازمانی", href: "/corporate-innovation/", description: "ثبت ایده همکاران هلدینگ" },
+      { label: "جایزه و مدار نوآوری", href: "/innovation-prize/", description: "رویداد سالانه نوآوری گروه" },
+    ],
+  },
+  {
+    id: "knowledge",
+    title: "مرکز دانش و رویدادها",
+    items: [
+      { label: "اخبار و بینش‌ها", href: "/insights/", description: "مقالات و راهنماهای بنیان‌گذاران" },
+      { label: "گزارش‌های تخصصی PDF", href: "/reports/", description: "پژوهش‌های صنعت غذا و لجستیک" },
+      { label: "رویدادها و دمو دی", href: "/events/", description: "نشست‌ها، دمو دی و هکاتون" },
+      { label: "پادکست طبیعت‌لب", href: "/podcast/", description: "گفتگو با بنیان‌گذاران و مدیران" },
+    ],
+  },
+  {
+    id: "about",
+    title: "طبیعت‌لب و ارتباط",
+    items: [
+      { label: "درباره ما و تیم", href: "/about-team/", description: "هلدینگ طبیعت و تیم اجرایی" },
+      { label: "امور بین‌الملل", href: "/international/", description: "انتقال فناوری و همکاری منطقه‌ای" },
+      { label: "فرصت‌های شغلی", href: "/careers/", description: "استخدام در طبیعت‌لب و پورتفولیو" },
+      { label: "سوالات متداول", href: "/faq/", description: "پاسخ پرسش‌های بنیان‌گذاران" },
+      { label: "قوانین و NDA", href: "/terms/", description: "تعهد محرمانگی Pitch Deck" },
+      { label: "تماس با ما", href: "/contact/", description: "دفتر مرکزی و ارتباط مستقیم" },
+    ],
+  },
 ];
 
-export const SECONDARY_NAV: NavItem[] = [
-  { label: "چالش‌های نوآوری باز", href: "/challenges/", description: "مسائل واقعی زنجیره تامین و توزیع" },
-  { label: "استارتاپ استودیو", href: "/startup-studio/", description: "هم‌آفرینی و ساخت استارتاپ از صفر کنار طبیعت" },
-  { label: "نقشه اکوسیستم هلدینگ", href: "/ecosystem-map/", description: "دارایی‌ها، کارخانه‌ها و ظرفیت پایلوت طبیعت" },
-  { label: "نوآوری درون‌سازمانی", href: "/corporate-innovation/", description: "کارآفرینی داخلی و ثبت ایده همکاران هلدینگ" },
-  { label: "جایزه و مدار نوآوری", href: "/innovation-prize/", description: "رویداد سالانه نوآوری شرکت‌های گروه طبیعت" },
-  { label: "کمیته پذیرش", href: "/admission-committee/", description: "اعضای تصمیم‌گیر و معیارهای شفاف داوری" },
-  { label: "شبکه منتورها", href: "/mentors/", description: "منتورینگ تخصصی مدیران صنعت و عملیات" },
-  { label: "فرآیند ارزیابی و جذب", href: "/process/", description: "۴ گام شفاف از ثبت طرح تا سرمایه‌گذاری" },
-  { label: "اخبار، رویدادها و بینش‌ها", href: "/insights/", description: "گزارش‌ها، فراخوان‌ها و راهنماها" },
-  { label: "گزارش‌های تخصصی PDF", href: "/reports/", description: "پژوهش‌های صنعت غذا، زنجیره سرد و CVC" },
-  { label: "رویدادها و هکاتون‌ها", href: "/events/", description: "دمو دی، نشست‌های تخصصی و کمپ‌ها" },
-  { label: "پادکست طبیعت‌لب", href: "/podcast/", description: "گفتگو با بنیان‌گذاران و مدیران صنعت" },
-  { label: "فرصت‌های شغلی اکوسیستم", href: "/careers/", description: "همکاری با طبیعت‌لب و استارتاپ‌های پورتفولیو" },
-  { label: "امور بین‌الملل", href: "/international/", description: "انتقال فناوری و همکاری‌های منطقه‌ای" },
-  { label: "قوانین و تعهد محرمانگی (NDA)", href: "/terms/", description: "حفاظت از مالکیت فکری و Pitch Deckها" },
-  { label: "سوالات متداول", href: "/faq/", description: "پاسخ به پرسش‌های بنیان‌گذاران" },
-  { label: "تماس با ما", href: "/contact/", description: "نشانی دفتر مرکزی و ارتباط مستقیم" },
+export const ALL_NAV_ITEMS: NavItem[] = [
+  { label: "صفحه اصلی", href: "/", description: "نمای کلی اکوسیستم طبیعت‌لب" },
+  ...NAV_PILLARS.flatMap((p) => p.items),
+  { label: "ارسال طرح", href: "/apply/", description: "ثبت آنلاین استارتاپ و Pitch Deck", accent: true },
 ];
 
 export const KEY_STATS = [

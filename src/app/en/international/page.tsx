@@ -19,9 +19,9 @@ export default function EnglishInternationalPage() {
           </p>
         </div>
 
-        <div className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2">
+        <div data-scroll-reveal className="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2">
           {INTERNATIONAL_PILLARS.map((p) => (
-            <div key={p.titleEn} className="glass-panel glass-specular-card rounded-[28px] p-6">
+            <div key={p.titleEn} data-stagger-item className="glass-panel glass-specular-card rounded-[28px] p-6">
               <h2 className="text-[19px] font-extrabold text-[#133A27]">{p.titleEn}</h2>
               <p className="mt-2 text-[14px] leading-7 text-[#4A5E53]">{p.descEn}</p>
               <div className="mt-4 flex flex-wrap gap-2">
