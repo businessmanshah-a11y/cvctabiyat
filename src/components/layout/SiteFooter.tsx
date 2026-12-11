@@ -90,9 +90,17 @@ export function SiteFooter() {
           </div>
         </div>
 
-        <div className="mt-7 sm:mt-10 flex flex-wrap items-center justify-between gap-2 border-t border-[#133A27]/10 pt-5 text-[12px] text-[#4B5F54]">
+        <div className="mt-7 sm:mt-10 flex flex-wrap items-center justify-between gap-3 border-t border-[#133A27]/10 pt-5 text-[12px] text-[#4B5F54]">
           <p>© ۱۴۰۵ {SITE_META.brandFa} — {SITE_META.holdingFa}</p>
-          <p className="ltr-num">{SITE_META.email}</p>
+          <div className="flex flex-wrap items-center gap-4">
+            <Link href="/terms/" className="editorial-underline font-semibold text-[#133A27] hover:text-[#1F6B43]">
+              قوانین و تعهد محرمانگی (NDA)
+            </Link>
+            <Link href="/en/" className="editorial-underline font-semibold text-[#133A27] hover:text-[#1F6B43]">
+              English
+            </Link>
+            <span className="ltr-num">{SITE_META.email}</span>
+          </div>
         </div>
       </div>
     </footer>

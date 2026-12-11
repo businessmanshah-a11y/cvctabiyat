@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useEffect } from "react";
+import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { Check, CheckCircle2, Copy, FileUp, Flame, Send, Trash2 } from "lucide-react";
 
@@ -342,6 +343,22 @@ export function ApplyForm() {
           {error}
         </p>
       )}
+
+      <label className="flex cursor-pointer items-start gap-2.5 rounded-[16px] bg-[#EEF4F0]/70 px-4 py-3 text-[12.5px] leading-6 text-[#4A5E53]">
+        <input
+          type="checkbox"
+          required
+          defaultChecked
+          className="mt-1 h-4 w-4 shrink-0 accent-[#1F6B43]"
+        />
+        <span>
+          اطلاعات این فرم و فایل Pitch Deck تحت{" "}
+          <Link href="/terms/" className="font-bold text-[#133A27] underline hover:text-[#1F6B43]">
+            قوانین و تعهد محرمانگی (NDA) طبیعت‌لب
+          </Link>{" "}
+          بررسی می‌شود و مطالعه و تایید آن را اعلام می‌کنم.
+        </span>
+      </label>
 
       <button
         type="submit"

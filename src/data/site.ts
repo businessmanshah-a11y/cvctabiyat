@@ -41,6 +41,8 @@ export const SECONDARY_NAV: NavItem[] = [
   { label: "رویدادها و هکاتون‌ها", href: "/events/", description: "دمو دی، نشست‌های تخصصی و کمپ‌ها" },
   { label: "پادکست طبیعت‌لب", href: "/podcast/", description: "گفتگو با بنیان‌گذاران و مدیران صنعت" },
   { label: "فرصت‌های شغلی اکوسیستم", href: "/careers/", description: "همکاری با طبیعت‌لب و استارتاپ‌های پورتفولیو" },
+  { label: "امور بین‌الملل", href: "/international/", description: "انتقال فناوری و همکاری‌های منطقه‌ای" },
+  { label: "قوانین و تعهد محرمانگی (NDA)", href: "/terms/", description: "حفاظت از مالکیت فکری و Pitch Deckها" },
   { label: "سوالات متداول", href: "/faq/", description: "پاسخ به پرسش‌های بنیان‌گذاران" },
   { label: "تماس با ما", href: "/contact/", description: "نشانی دفتر مرکزی و ارتباط مستقیم" },
 ];

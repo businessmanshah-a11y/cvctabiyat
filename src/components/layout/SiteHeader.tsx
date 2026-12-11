@@ -10,6 +10,7 @@ const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
 export function SiteHeader() {
   const pathname = usePathname();
+  const isEn = pathname?.startsWith("/en") ?? false;
   const [menuOpen, setMenuOpen] = useState(false);
   const [query, setQuery] = useState("");
 
@@ -91,13 +92,20 @@ export function SiteHeader() {
             </button>
           </div>
 
-          {/* Left (RTL End): Controlled Red Primary CTA */}
+          {/* Left (RTL End): Language Switcher + Controlled Red Primary CTA */}
           <div className="pointer-events-auto flex items-center gap-2 shrink-0">
             <Link
-              href="/apply/"
+              href={isEn ? "/" : "/en/"}
+              className="glass-capsule inline-flex h-[42px] sm:h-[46px] items-center justify-center rounded-full px-3.5 text-[12px] font-bold text-[#133A27] transition hover:bg-[#133A27] hover:text-white"
+              aria-label={isEn ? "Switch to Persian" : "Switch to English"}
+            >
+              {isEn ? "فا" : "EN"}
+            </Link>
+            <Link
+              href={isEn ? "/en/apply/" : "/apply/"}
               className="btn-cta-red inline-flex h-[42px] sm:h-[46px] items-center gap-1.5 rounded-full px-4 sm:px-5 text-[13px] font-semibold whitespace-nowrap"
             >
-              <span>ارسال طرح</span>
+              <span>{isEn ? "Apply" : "ارسال طرح"}</span>
               <ArrowUpLeft className="h-4 w-4" />
             </Link>
           </div>
