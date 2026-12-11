@@ -94,7 +94,7 @@ export const CHALLENGES: InnovationChallenge[] = [
     goals: ["پایش دمایی برخط", "کاهش افت کیفیت"],
     kpis: ["کاهش ۲۲٪ خطای دمایی (محقق‌شده)", "پایش ۴۰+ مسیر"],
     deliverables: ["نصب حسگر IoT روی ناوگان", "اتصال به مرکز کنترل"],
-    assetSlot: "thesis-logistics",
+    assetSlot: "challenge-cold-chain",
     relatedPortfolioSlug: "radyab-yar",
   },
 ];

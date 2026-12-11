@@ -13,12 +13,23 @@ export default function AdmissionCommitteePage() {
         eyebrow="کمیته پذیرش و سرمایه‌گذاری"
         title="شفافیت کامل در داوری، معیارها و زمان‌بندی تصمیم‌گیری"
         subtitle="در طبیعت‌لب، هر طرح استارتاپی بر اساس ۵ معیار وزن‌دار توسط ترکیبی از مدیران سرمایه‌گذاری و عملیات هلدینگ ارزیابی می‌شود."
+        backdropImage="/images/committee-boardroom-960.webp"
         breadcrumbs={[
           { label: "صفحه اصلی", href: "/" },
           { label: "فرآیند ارزیابی", href: "/process/" },
           { label: "کمیته پذیرش" },
         ]}
       />
+
+      <section className="pb-6">
+        <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10">
+          <VisualSlot
+            slotId="committee-boardroom"
+            label="جلسه کمیته پذیرش و سرمایه‌گذاری طبیعت‌لب"
+            aspect="cinema"
+          />
+        </div>
+      </section>
 
       {/* SLA Strip */}
       <section className="pb-6">

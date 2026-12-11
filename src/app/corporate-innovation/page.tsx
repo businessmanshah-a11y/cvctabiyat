@@ -6,6 +6,7 @@ import {
   MATURITY_LEVELS,
 } from "@/data/corporate-innovation";
 import { PageHero } from "@/components/ui/PageHero";
+import { VisualSlot } from "@/components/ui/VisualSlot";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { IntrapreneurForm } from "@/components/corporate/IntrapreneurForm";
 import { CtaBanner } from "@/components/ui/CtaBanner";
@@ -17,12 +18,23 @@ export default function CorporateInnovationPage() {
         eyebrow="نوآوری درون‌سازمانی و کارآفرینی سازمانی"
         title="تبدیل دانش ۴۵۰۰+ متخصص هلدینگ طبیعت به ارزش پایدار"
         subtitle="بزرگ‌ترین گنجینه نوآوری در دل خطوط تولید، سردخانه‌ها و شعب پخش ماست. طبیعت‌لب مسیر شفاف تبدیل ایده‌های همکاران به پایلوت داخلی و حتی استارتاپ مستقل را فراهم کرده است."
+        backdropImage="/images/corporate-innovation-hub-960.webp"
         breadcrumbs={[
           { label: "صفحه اصلی", href: "/" },
           { label: "درباره ما و تیم", href: "/about-team/" },
           { label: "نوآوری درون‌سازمانی" },
         ]}
       />
+
+      <section className="pb-6">
+        <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10">
+          <VisualSlot
+            slotId="corporate-innovation-hub"
+            label="کارگاه ایده‌پردازی کارکنان و مهندسان هلدینگ طبیعت"
+            aspect="cinema"
+          />
+        </div>
+      </section>
 
       {/* 4-Level Innovation Maturity Model */}
       <section data-scroll-reveal className="py-6 sm:py-10">

@@ -50,7 +50,7 @@ export const ECOSYSTEM_ASSETS: EcosystemAsset[] = [
     summary: "ارزیابی فرمولاسیون، ماندگاری طبیعی و ایمنی غذا.",
     pilotCapacity: "تست نمونه اولیه کنار متخصصان کیفیت",
     targetStartups: ["فرمولاسیون نوین", "حسگر ایمنی غذا"],
-    assetSlot: "value-pilot",
+    assetSlot: "ecosystem-factory",
   },
   {
     id: "cold-chain-fleet",

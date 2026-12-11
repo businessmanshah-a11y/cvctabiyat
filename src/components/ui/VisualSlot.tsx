@@ -29,6 +29,18 @@ const SLOT_BASE_MAP: Record<string, { base: string; w: number; h: number }> = {
   "challenge-fleet": { base: "/images/challenge-fleet", w: 1280, h: 720 },
   "challenge-loyalty": { base: "/images/challenge-loyalty", w: 1600, h: 900 },
   "process-journey": { base: "/images/process-journey", w: 1280, h: 720 },
+  "challenge-cold-chain": { base: "/images/challenge-cold-chain", w: 1600, h: 900 },
+  "studio-co-creation": { base: "/images/studio-co-creation", w: 1600, h: 900 },
+  "studio-foodtech-lab": { base: "/images/studio-foodtech-lab", w: 1280, h: 720 },
+  "committee-boardroom": { base: "/images/committee-boardroom", w: 1600, h: 900 },
+  "mentor-food-ops": { base: "/images/mentor-food-ops", w: 1200, h: 1200 },
+  "mentor-ai-data": { base: "/images/mentor-ai-data", w: 1200, h: 1200 },
+  "ecosystem-factory": { base: "/images/ecosystem-factory", w: 1600, h: 900 },
+  "corporate-innovation-hub": { base: "/images/corporate-innovation-hub", w: 1600, h: 900 },
+  "innovation-prize-trophy": { base: "/images/innovation-prize-trophy", w: 1600, h: 900 },
+  "report-foodtech-cover": { base: "/images/report-foodtech-cover", w: 1280, h: 720 },
+  "event-demo-day": { base: "/images/event-demo-day", w: 1600, h: 900 },
+  "podcast-studio": { base: "/images/podcast-studio", w: 1600, h: 900 },
 };
 
 interface VisualSlotProps {

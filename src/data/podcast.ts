@@ -20,7 +20,7 @@ export const PODCAST_EPISODES: PodcastEpisode[] = [
     date: "دی ۱۴۰۵",
     summary: "تجربه اعتبارسنجی IoT روی ۴۰ مسیر یخچال‌دار و کاهش ۲۲٪ خطای دمایی.",
     topics: ["پایلوت", "زنجیره سرد"],
-    assetSlot: "portfolio-radyab-yar",
+    assetSlot: "podcast-studio",
   },
   {
     id: "ep-03",

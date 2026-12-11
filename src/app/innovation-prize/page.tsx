@@ -98,8 +98,8 @@ export default function InnovationPrizePage() {
             <div className="grid grid-cols-1 items-center gap-8 lg:grid-cols-12">
               <div className="lg:col-span-5">
                 <VisualSlot
-                  slotId="value-add-hub-space"
-                  label="مدار نوآوری و سفیران هلدینگ طبیعت"
+                  slotId="innovation-prize-trophy"
+                  label="تندیس جایزه نوآوری هلدینگ طبیعت"
                   aspect="wide"
                 />
               </div>

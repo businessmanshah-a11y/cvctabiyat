@@ -22,7 +22,7 @@ export const INDUSTRY_REPORTS: IndustryReport[] = [
     summary: "تحلیل روندهای فناوری غذا، کاهش ضایعات و فرصت‌های سرمایه‌گذاری FMCG.",
     highlights: ["بررسی ۲۴ استارتاپ FoodTech منطقه", "نقشه کاهش ضایعات تولید تا قفسه", "برآورد بازار بسته‌بندی پایدار"],
     tableOfContents: ["فصل ۱: تصویر کلان صنعت غذا", "فصل ۲: بسته‌بندی هوشمند", "فصل ۳: مطالعات موردی پایلوت", "فصل ۴: فرصت‌های سرمایه‌گذاری"],
-    assetSlot: "thesis-foodtech",
+    assetSlot: "report-foodtech-cover",
   },
   {
     slug: "cold-chain-smart-logistics",

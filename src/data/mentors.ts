@@ -16,7 +16,7 @@ export const MENTORS: MentorProfile[] = [
     domain: "تولید و صنایع غذایی",
     experience: "+۱۵ سال تجربه مدیریت کارخانه و کنترل کیفیت",
     topics: ["مقیاس‌دهی فرمولاسیون", "استانداردهای بهداشتی", "کاهش ضایعات خط تولید"],
-    assetSlot: "team-innovation-lead",
+    assetSlot: "mentor-food-ops",
   },
   {
     id: "m-cold-chain",
@@ -43,7 +43,7 @@ export const MENTORS: MentorProfile[] = [
     domain: "فناوری و هوش مصنوعی",
     experience: "+۱۰ سال تجربه سیستم‌های داده مقیاس‌بالا",
     topics: ["پیش‌بینی تقاضا", "بینایی ماشین صنعتی", "معماری API سازمانی"],
-    assetSlot: "thesis-ai",
+    assetSlot: "mentor-ai-data",
   },
   {
     id: "m-finance-vc",

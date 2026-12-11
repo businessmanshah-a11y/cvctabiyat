@@ -31,7 +31,7 @@ export const TABIAT_EVENTS: TabiatEvent[] = [
       { role: "مدیر برنامه نوآوری", topic: "گزارش اثرگذاری پایلوت‌ها" },
       { role: "مسئول سرمایه‌گذاری CVC", topic: "تز فصل جدید" },
     ],
-    assetSlot: "value-add-hub-space",
+    assetSlot: "event-demo-day",
   },
   {
     slug: "cold-chain-rd-summit",

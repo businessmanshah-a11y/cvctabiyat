@@ -36,7 +36,7 @@ export const STUDIO_TRACKS: StudioTrack[] = [
     enTitle: "FoodTech & Packaging",
     desc: "فرمولاسیون نوین، بسته‌بندی پایدار و کاهش ضایعات تولید.",
     highlights: ["آزمایشگاه و خط پایلوت", "شبکه تامین مواد اولیه"],
-    assetSlot: "thesis-foodtech",
+    assetSlot: "studio-foodtech-lab",
   },
   {
     id: "cold-chain-logistics",
@@ -44,7 +44,7 @@ export const STUDIO_TRACKS: StudioTrack[] = [
     enTitle: "Cold-Chain & Fleet",
     desc: "پایش ناوگان، لجستیک هوشمند و انبارداری مدرن.",
     highlights: ["+۲۵۰ ناوگان فعال", "+۵۰ شعبه پخش"],
-    assetSlot: "thesis-logistics",
+    assetSlot: "studio-co-creation",
   },
   {
     id: "ai-retail-b2b",
