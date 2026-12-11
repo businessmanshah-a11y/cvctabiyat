@@ -70,6 +70,20 @@ export default function AboutTeamPage() {
                 <span>شبکه منتورها</span>
                 <ArrowUpLeft className="h-3.5 w-3.5" />
               </Link>
+              <Link
+                href="/corporate-innovation/"
+                className="glass-capsule inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-[12.5px] font-semibold text-[#133A27] hover:bg-[#DCEBE2]"
+              >
+                <span>نوآوری درون‌سازمانی</span>
+                <ArrowUpLeft className="h-3.5 w-3.5" />
+              </Link>
+              <Link
+                href="/innovation-prize/"
+                className="glass-capsule inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-[12.5px] font-semibold text-[#133A27] hover:bg-[#DCEBE2]"
+              >
+                <span>جایزه نوآوری</span>
+                <ArrowUpLeft className="h-3.5 w-3.5" />
+              </Link>
             </div>
           </div>
           <div className="grid grid-cols-1 gap-6 md:grid-cols-3">

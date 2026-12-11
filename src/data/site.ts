@@ -30,6 +30,9 @@ export const PRIMARY_NAV: NavItem[] = [
 export const SECONDARY_NAV: NavItem[] = [
   { label: "چالش‌های نوآوری باز", href: "/challenges/", description: "مسائل واقعی زنجیره تامین و توزیع" },
   { label: "استارتاپ استودیو", href: "/startup-studio/", description: "هم‌آفرینی و ساخت استارتاپ از صفر کنار طبیعت" },
+  { label: "نقشه اکوسیستم هلدینگ", href: "/ecosystem-map/", description: "دارایی‌ها، کارخانه‌ها و ظرفیت پایلوت طبیعت" },
+  { label: "نوآوری درون‌سازمانی", href: "/corporate-innovation/", description: "کارآفرینی داخلی و ثبت ایده همکاران هلدینگ" },
+  { label: "جایزه و مدار نوآوری", href: "/innovation-prize/", description: "رویداد سالانه نوآوری شرکت‌های گروه طبیعت" },
   { label: "کمیته پذیرش", href: "/admission-committee/", description: "اعضای تصمیم‌گیر و معیارهای شفاف داوری" },
   { label: "شبکه منتورها", href: "/mentors/", description: "منتورینگ تخصصی مدیران صنعت و عملیات" },
   { label: "فرآیند ارزیابی و جذب", href: "/process/", description: "۴ گام شفاف از ثبت طرح تا سرمایه‌گذاری" },

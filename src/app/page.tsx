@@ -63,15 +63,18 @@ export default function HomePage() {
                   aspect="hero"
                 />
                 {/* Floating Glass Scale Badge over Hero Corner */}
-                <div className="glass-capsule-strong absolute bottom-3.5 right-3.5 sm:bottom-5 sm:right-5 flex items-center gap-2.5 rounded-2xl px-4 py-2.5 text-[12px] font-bold text-[#133A27]">
+                <Link
+                  href="/ecosystem-map/"
+                  className="glass-capsule-strong absolute bottom-3.5 right-3.5 sm:bottom-5 sm:right-5 flex items-center gap-2.5 rounded-2xl px-4 py-2.5 text-[12px] font-bold text-[#133A27] transition hover:scale-[1.02]"
+                >
                   <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-[#1F6B43] text-white">
                     <Sparkles className="h-4 w-4" />
                   </span>
                   <div>
                     <span className="block text-[13px] font-extrabold">+۵۰ شعبه · +۲۵۰ ناوگان</span>
-                    <span className="block text-[11px] font-medium text-[#4A5E53]">بستر آماده پایلوت سراسری</span>
+                    <span className="block text-[11px] font-medium text-[#4A5E53]">مشاهده نقشه اکوسیستم پایلوت</span>
                   </div>
-                </div>
+                </Link>
               </div>
             </div>
           </div>
