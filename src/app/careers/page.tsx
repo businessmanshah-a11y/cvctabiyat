@@ -1,0 +1,35 @@
+import { PageHero } from "@/components/ui/PageHero";
+import { CareersBoard } from "@/components/careers/CareersBoard";
+import { CtaBanner } from "@/components/ui/CtaBanner";
+
+export default function CareersPage() {
+  return (
+    <div>
+      <PageHero
+        eyebrow="فرصت‌های شغلی اکوسیستم طبیعت‌لب"
+        title="در کنار تیم طبیعت‌لب و استارتاپ‌های پورتفولیو بسازید"
+        subtitle="موقعیت‌های شغلی باز در تیم سرمایه‌گذاری طبیعت‌لب و استارتاپ‌های تحت حمایت ما در حوزه‌های هوش مصنوعی، IoT و تجارت B2B."
+        breadcrumbs={[
+          { label: "صفحه اصلی", href: "/" },
+          { label: "درباره ما و تیم", href: "/about-team/" },
+          { label: "فرصت‌های شغلی" },
+        ]}
+      />
+
+      <section data-scroll-reveal className="py-6 sm:py-10">
+        <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10">
+          <CareersBoard />
+        </div>
+      </section>
+
+      <CtaBanner
+        title="بنیان‌گذار فنی هستید و به دنبال ساخت استارتاپ خودتان هستید؟"
+        subtitle="به جای استخدام، به‌عنوان هم‌بنیان‌گذار در استارتاپ استودیو طبیعت‌لب همراه ما شوید."
+        primaryLabel="استارتاپ استودیو"
+        primaryHref="/startup-studio/"
+        secondaryLabel="پورتفولیو"
+        secondaryHref="/portfolio/"
+      />
+    </div>
+  );
+}

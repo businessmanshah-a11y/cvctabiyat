@@ -107,6 +107,13 @@ export default async function PortfolioDetailPage({
                   <span>بازگشت به پورتفولیو</span>
                 </Link>
                 <Link
+                  href="/careers/"
+                  className="btn-primary-green inline-flex items-center gap-1.5 rounded-full px-5 py-2.5 text-[13px] font-semibold"
+                >
+                  <span>فرصت‌های شغلی</span>
+                  <ArrowUpLeft className="h-4 w-4" />
+                </Link>
+                <Link
                   href="/apply/"
                   className="btn-cta-red inline-flex items-center gap-1.5 rounded-full px-5 py-2.5 text-[13px] font-semibold"
                 >

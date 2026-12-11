@@ -37,6 +37,10 @@ export const SECONDARY_NAV: NavItem[] = [
   { label: "شبکه منتورها", href: "/mentors/", description: "منتورینگ تخصصی مدیران صنعت و عملیات" },
   { label: "فرآیند ارزیابی و جذب", href: "/process/", description: "۴ گام شفاف از ثبت طرح تا سرمایه‌گذاری" },
   { label: "اخبار، رویدادها و بینش‌ها", href: "/insights/", description: "گزارش‌ها، فراخوان‌ها و راهنماها" },
+  { label: "گزارش‌های تخصصی PDF", href: "/reports/", description: "پژوهش‌های صنعت غذا، زنجیره سرد و CVC" },
+  { label: "رویدادها و هکاتون‌ها", href: "/events/", description: "دمو دی، نشست‌های تخصصی و کمپ‌ها" },
+  { label: "پادکست طبیعت‌لب", href: "/podcast/", description: "گفتگو با بنیان‌گذاران و مدیران صنعت" },
+  { label: "فرصت‌های شغلی اکوسیستم", href: "/careers/", description: "همکاری با طبیعت‌لب و استارتاپ‌های پورتفولیو" },
   { label: "سوالات متداول", href: "/faq/", description: "پاسخ به پرسش‌های بنیان‌گذاران" },
   { label: "تماس با ما", href: "/contact/", description: "نشانی دفتر مرکزی و ارتباط مستقیم" },
 ];

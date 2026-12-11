@@ -102,9 +102,18 @@ export default function AboutTeamPage() {
       <section data-scroll-reveal className="py-8 sm:py-12">
         <div className="mx-auto max-w-[1320px] px-5 sm:px-8 lg:px-10">
           <div className="glass-panel-sage rounded-[28px] p-7 sm:p-9">
-            <div className="flex items-center gap-2.5 text-[#133A27]">
-              <Briefcase className="h-5 w-5 text-[#1F6B43]" />
-              <h2 className="text-[22px] font-bold">موقعیت‌های شغلی باز</h2>
+            <div className="flex flex-wrap items-center justify-between gap-3 text-[#133A27]">
+              <div className="flex items-center gap-2.5">
+                <Briefcase className="h-5 w-5 text-[#1F6B43]" />
+                <h2 className="text-[22px] font-bold">موقعیت‌های شغلی باز</h2>
+              </div>
+              <Link
+                href="/careers/"
+                className="btn-primary-green inline-flex items-center gap-1.5 rounded-full px-5 py-2 text-[12.5px] font-semibold"
+              >
+                <span>مشاهده همه فرصت‌های شغلی اکوسیستم</span>
+                <ArrowUpLeft className="h-3.5 w-3.5" />
+              </Link>
             </div>
 
             <div className="mt-5 space-y-3">
