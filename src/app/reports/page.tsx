@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpLeft, BookOpen, FileText } from "lucide-react";
 import { INDUSTRY_REPORTS } from "@/data/reports";
@@ -5,6 +6,12 @@ import { PageHero } from "@/components/ui/PageHero";
 import { LaunchPreviewBanner } from "@/components/ui/LaunchStatusBadge";
 import { VisualSlot } from "@/components/ui/VisualSlot";
 import { CtaBanner } from "@/components/ui/CtaBanner";
+
+
+export const metadata: Metadata = {
+  title: "گزارش‌های تخصصی و مرکز پژوهش",
+  description: "گزارش‌های تحلیلی FoodTech، لجستیک زنجیره سرد و راهنمای همکاری با CVCهای صنعتی (در دست تدوین).",
+};
 
 export default function ReportsPage() {
   return (

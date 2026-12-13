@@ -1,6 +1,13 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight, CheckCircle2, Globe2 } from "lucide-react";
 import { INTERNATIONAL_PILLARS } from "@/data/international";
+
+
+export const metadata: Metadata = {
+  title: "International Partnerships & Tech Transfer",
+  description: "Cross-border innovation, FoodTech transfer, and regional FMCG scale-up partnerships with Tabiat Holding.",
+};
 
 export default function EnglishInternationalPage() {
   return (
@@ -9,7 +16,7 @@ export default function EnglishInternationalPage() {
         <div className="glass-panel-sage rounded-[32px] p-7 sm:p-11">
           <span className="inline-flex items-center gap-1.5 rounded-full bg-white/90 px-3.5 py-1 text-[12px] font-bold text-[#1F6B43]">
             <Globe2 className="h-3.5 w-3.5" />
-            International Partnerships
+            International Partnerships · Expansion Phase
           </span>
           <h1 className="mt-3 text-[32px] font-extrabold text-[#133A27] sm:text-[42px]">
             Cross-Border Innovation & Tech Transfer

@@ -1,7 +1,14 @@
+import type { Metadata } from "next";
 import { PageHero } from "@/components/ui/PageHero";
 import { LaunchPreviewBanner } from "@/components/ui/LaunchStatusBadge";
 import { EventsExplorer } from "@/components/events/EventsExplorer";
 import { CtaBanner } from "@/components/ui/CtaBanner";
+
+
+export const metadata: Metadata = {
+  title: "رویدادها، دمو دی و هکاتون‌ها",
+  description: "تقویم رویدادها، دمودی دوره نخست Nature Lab و نشست‌های تخصصی صنعت غذا و لجستیک (به‌زودی).",
+};
 
 export default function EventsPage() {
   return (

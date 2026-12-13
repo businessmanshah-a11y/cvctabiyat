@@ -1,8 +1,15 @@
+import type { Metadata } from "next";
 import { Suspense } from "react";
 import Link from "next/link";
 import { ArrowUpLeft, HelpCircle, ListChecks } from "lucide-react";
 import { PageHero } from "@/components/ui/PageHero";
 import { ApplyForm } from "@/components/forms/ApplyForm";
+
+
+export const metadata: Metadata = {
+  title: "ارسال طرح و درخواست سرمایه‌گذاری",
+  description: "ثبت Pitch Deck و درخواست همکاری با Nature Ventures، شتابدهی Nature Lab یا مشاوره دانش‌بنیان Nature Advisory.",
+};
 
 export default function ApplyPage() {
   return (

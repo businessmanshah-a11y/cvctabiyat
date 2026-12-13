@@ -1,7 +1,14 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight, Globe2, Sparkles } from "lucide-react";
 import { EN_FOCUS_AREAS, EN_PORTFOLIO, EN_STATS } from "@/data/en";
 import { VisualSlot } from "@/components/ui/VisualSlot";
+
+
+export const metadata: Metadata = {
+  title: "Corporate Venture Capital & Innovation Hub",
+  description: "Nature Hub — Official Corporate Innovation Center & CVC arm of Tabiat Holding (7 factories, 80+ branches, 5,000+ specialists).",
+};
 
 export default function EnglishHomePage() {
   return (
@@ -22,8 +29,8 @@ export default function EnglishHomePage() {
                   <span className="text-[#1F6B43]">Real Scale</span>
                 </h1>
 
-                <p className="mt-3.5 max-w-[460px] text-[15px] leading-7 text-[#4A5E53] sm:text-[16px]">
-                  Smart capital and live operational pilots for FoodTech, Cold-Chain Logistics, and Retail AI startups.
+                <p className="mt-3.5 max-w-[480px] text-[15px] leading-7 text-[#4A5E53] sm:text-[16px]">
+                  Tabiat Holding’s official innovation center — spanning Nature Ventures (CVC &amp; M&amp;A), Nature Lab (accelerator, 5–15%), and Nature Advisory (knowledge-based grants).
                 </p>
 
                 <div className="mt-6 sm:mt-8 flex flex-wrap items-center gap-3">
@@ -51,7 +58,7 @@ export default function EnglishHomePage() {
                     <Sparkles className="h-4 w-4" />
                   </span>
                   <div>
-                    <span className="block text-[13px] font-extrabold">80+ Branches · 250+ Fleet</span>
+                    <span className="block text-[13px] font-extrabold">7 Factories · 80+ Branches · Haimart</span>
                     <span className="block text-[11px] font-medium text-[#4A5E53]">Live FMCG Pilot Bed</span>
                   </div>
                 </div>
@@ -120,9 +127,9 @@ export default function EnglishHomePage() {
           <div className="glass-panel-sage rounded-[28px] sm:rounded-[32px] p-5 sm:p-10">
             <div className="mb-7 flex flex-wrap items-end justify-between gap-4">
               <div>
-                <p className="text-[12px] font-bold uppercase tracking-wider text-[#1F6B43]">Portfolio & Pilots</p>
+                <p className="text-[12px] font-bold uppercase tracking-wider text-[#1F6B43]">Portfolio · Cohort 01 Open Call</p>
                 <h2 className="mt-1 text-[26px] font-extrabold text-[#133A27] sm:text-[32px]">
-                  Selected Ventures
+                  Cohort 01 Investment &amp; Pilot Tracks
                 </h2>
               </div>
               <Link
@@ -166,7 +173,7 @@ export default function EnglishHomePage() {
                 Building in FoodTech, Logistics, or Retail AI?
               </h2>
               <p className="mt-2 max-w-[520px] text-[14px] leading-7 text-white/80">
-                Apply for a 90-day pilot or cross-border partnership with Tabiat Holding.
+                Apply to Nature Ventures (CVC), Nature Lab (5–15% accelerator), or cross-border partnerships with Tabiat Holding.
               </p>
             </div>
             <div className="flex flex-wrap gap-3">

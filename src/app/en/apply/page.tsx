@@ -1,4 +1,11 @@
+import type { Metadata } from "next";
 import { EnApplyForm } from "@/components/forms/EnApplyForm";
+
+
+export const metadata: Metadata = {
+  title: "Submit Pitch Deck",
+  description: "Apply to Nature Ventures CVC, Nature Lab accelerator, or cross-border pilot programs under strict NDA.",
+};
 
 export default function EnglishApplyPage() {
   return (
@@ -12,7 +19,7 @@ export default function EnglishApplyPage() {
             Submit Your Startup or Tech Transfer Proposal
           </h1>
           <p className="mt-2.5 text-[14.5px] leading-7 text-[#4A5E53]">
-            All submissions are treated under strict confidentiality (NDA) and reviewed within 5–7 business days.
+            All submissions are treated under strict confidentiality (NDA) and reviewed continuously by the Nature Hub Deal Flow team.
           </p>
         </div>
 

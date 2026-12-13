@@ -1,7 +1,14 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { EN_PORTFOLIO } from "@/data/en";
 import { VisualSlot } from "@/components/ui/VisualSlot";
+
+
+export const metadata: Metadata = {
+  title: "Portfolio & Cohort 01 Tracks",
+  description: "Open investment and operational pilot tracks inside Tabiat Holding’s 7 factories, 80+ branches, and Haimart network.",
+};
 
 export default function EnglishPortfolioPage() {
   return (

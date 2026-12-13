@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpLeft, CheckCircle2, Clock, Scale, ShieldCheck } from "lucide-react";
 import { COMMITTEE_SLA, EVALUATION_CRITERIA, GOVERNANCE_LEVELS } from "@/data/committee";
@@ -7,6 +8,12 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { CtaBanner } from "@/components/ui/CtaBanner";
 
 const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || "";
+
+
+export const metadata: Metadata = {
+  title: "کمیته سرمایه‌گذاری و منشور حاکمیتی (IC Charter)",
+  description: "ساختار ۳ سطحی تصمیم‌گیری، اصل استقلال ارزیابی مالی/حقوقی (DD) و معیارهای ارزیابی طرح‌ها در Nature Hub.",
+};
 
 export default function AdmissionCommitteePage() {
   return (

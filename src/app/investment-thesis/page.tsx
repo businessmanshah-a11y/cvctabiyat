@@ -1,9 +1,16 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpLeft, Check, ShieldAlert } from "lucide-react";
 import { FOCUS_AREAS, RED_LINES, STAGE_AND_TICKET, THESIS_SUMMARY } from "@/data/thesis";
 import { PageHero } from "@/components/ui/PageHero";
 import { VisualSlot } from "@/components/ui/VisualSlot";
 import { CtaBanner } from "@/components/ui/CtaBanner";
+
+
+export const metadata: Metadata = {
+  title: "تز سرمایه‌گذاری و ۴ ورتیکال تمرکز",
+  description: "چهار محور کلیدی سرمایه‌گذاری Nature Ventures: FoodTech و AgriTech، لجستیک هوشمند، RetailTech/HoReCa و AI صنعتی.",
+};
 
 export default function InvestmentThesisPage() {
   return (

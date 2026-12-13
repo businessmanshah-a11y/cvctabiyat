@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpLeft, Building2, CalendarDays, Compass, Layers } from "lucide-react";
 import { FUTURE_ARMS, HUB_FACILITIES, VALUE_ADD_PILLARS } from "@/data/team";
@@ -5,6 +6,12 @@ import { PageHero } from "@/components/ui/PageHero";
 import { VisualSlot } from "@/components/ui/VisualSlot";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { CtaBanner } from "@/components/ui/CtaBanner";
+
+
+export const metadata: Metadata = {
+  title: "بازوهای مرکز نوآوری و سرمایه هوشمند",
+  description: "معرفی ۳ بازوی فعال (Nature Ventures، Nature Lab، Nature Advisory) و ۴ بازوی توسعه‌ای Nature Hub.",
+};
 
 export default function ValueAddPage() {
   return (

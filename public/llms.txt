@@ -1,0 +1,34 @@
+# Nature Hub — مرکز نوآوری و سرمایه‌گذاری خطرپذیر هلدینگ طبیعت
+
+> Official Corporate Innovation Center & CVC arm of Tabiat Holding (هلدینگ طبیعت سبز پارس کهن): 7 factories, 80+ distribution branches, 5,000+ specialists. Active Year-1 arms: Nature Ventures (CVC & M&A), Nature Lab (5–15% Accelerator), and Nature Advisory (Knowledge-Based & Grants).
+
+- Full AI Context (Single File): [https://businessmanshah-a11y.github.io/cvctabiyat/llms-full.txt](https://businessmanshah-a11y.github.io/cvctabiyat/llms-full.txt)
+- XML Sitemap: [https://businessmanshah-a11y.github.io/cvctabiyat/sitemap.xml](https://businessmanshah-a11y.github.io/cvctabiyat/sitemap.xml)
+
+## Core Official Pages (100% Real Data)
+- [Nature Hub — صفحه اصلی](https://businessmanshah-a11y.github.io/cvctabiyat/) — Markdown: [index.md](https://businessmanshah-a11y.github.io/cvctabiyat/md/index.md)
+- [درباره ما، هیئت‌مدیره و تیم اجرایی](https://businessmanshah-a11y.github.io/cvctabiyat/about-team/) — Markdown: [about-team.md](https://businessmanshah-a11y.github.io/cvctabiyat/md/about-team.md)
+- [تز سرمایه‌گذاری Nature Ventures](https://businessmanshah-a11y.github.io/cvctabiyat/investment-thesis/) — Markdown: [investment-thesis.md](https://businessmanshah-a11y.github.io/cvctabiyat/md/investment-thesis.md)
+- [فرآیند ۵ مرحله‌ای ارزیابی و جذب (Deal Flow Funnel)](https://businessmanshah-a11y.github.io/cvctabiyat/process/) — Markdown: [process.md](https://businessmanshah-a11y.github.io/cvctabiyat/md/process.md)
+- [کمیته سرمایه‌گذاری و منشور حاکمیتی (IC Charter)](https://businessmanshah-a11y.github.io/cvctabiyat/admission-committee/) — Markdown: [admission-committee.md](https://businessmanshah-a11y.github.io/cvctabiyat/md/admission-committee.md)
+- [بازوهای مرکز نوآوری و سرمایه هوشمند](https://businessmanshah-a11y.github.io/cvctabiyat/value-add/) — Markdown: [value-add.md](https://businessmanshah-a11y.github.io/cvctabiyat/md/value-add.md)
+- [نقشه اکوسیستم هلدینگ طبیعت](https://businessmanshah-a11y.github.io/cvctabiyat/ecosystem-map/) — Markdown: [ecosystem-map.md](https://businessmanshah-a11y.github.io/cvctabiyat/md/ecosystem-map.md)
+- [Nature Lab، استودیو و Venture Client](https://businessmanshah-a11y.github.io/cvctabiyat/startup-studio/) — Markdown: [startup-studio.md](https://businessmanshah-a11y.github.io/cvctabiyat/md/startup-studio.md)
+- [فرصت‌های شغلی رسمی Nature Hub](https://businessmanshah-a11y.github.io/cvctabiyat/careers/) — Markdown: [careers.md](https://businessmanshah-a11y.github.io/cvctabiyat/md/careers.md)
+- [تماس با ما](https://businessmanshah-a11y.github.io/cvctabiyat/contact/) — Markdown: [contact.md](https://businessmanshah-a11y.github.io/cvctabiyat/md/contact.md)
+- [ارسال طرح و درخواست سرمایه‌گذاری](https://businessmanshah-a11y.github.io/cvctabiyat/apply/) — Markdown: [apply.md](https://businessmanshah-a11y.github.io/cvctabiyat/md/apply.md)
+- [Nature Hub — English Portal](https://businessmanshah-a11y.github.io/cvctabiyat/en/) — Markdown: [en.md](https://businessmanshah-a11y.github.io/cvctabiyat/md/en.md)
+
+## Launch-Ready Preview Modules (Coming Soon / Cohort 01)
+- [پورتفولیو — دوره نخست پذیرش](https://businessmanshah-a11y.github.io/cvctabiyat/portfolio/) — Markdown: [portfolio.md](https://businessmanshah-a11y.github.io/cvctabiyat/md/portfolio.md)
+- [چالش‌های نوآوری باز — به‌زودی](https://businessmanshah-a11y.github.io/cvctabiyat/challenges/) — Markdown: [challenges.md](https://businessmanshah-a11y.github.io/cvctabiyat/md/challenges.md)
+- [پادکست Nature Hub — فصل اول در مرحله تولید](https://businessmanshah-a11y.github.io/cvctabiyat/podcast/) — Markdown: [podcast.md](https://businessmanshah-a11y.github.io/cvctabiyat/md/podcast.md)
+- [رویدادها و دمو دی — به‌زودی](https://businessmanshah-a11y.github.io/cvctabiyat/events/) — Markdown: [events.md](https://businessmanshah-a11y.github.io/cvctabiyat/md/events.md)
+- [گزارش‌های تخصصی — در دست تدوین](https://businessmanshah-a11y.github.io/cvctabiyat/reports/) — Markdown: [reports.md](https://businessmanshah-a11y.github.io/cvctabiyat/md/reports.md)
+- [راهنماها و بینش‌های رسمی](https://businessmanshah-a11y.github.io/cvctabiyat/insights/) — Markdown: [insights.md](https://businessmanshah-a11y.github.io/cvctabiyat/md/insights.md)
+- [شبکه منتورهای صنعتی — در حال تکمیل](https://businessmanshah-a11y.github.io/cvctabiyat/mentors/) — Markdown: [mentors.md](https://businessmanshah-a11y.github.io/cvctabiyat/md/mentors.md)
+- [نوآوری درون‌سازمانی — فاز توسعه‌ای](https://businessmanshah-a11y.github.io/cvctabiyat/corporate-innovation/) — Markdown: [corporate-innovation.md](https://businessmanshah-a11y.github.io/cvctabiyat/md/corporate-innovation.md)
+- [جایزه و مدار نوآوری — فاز توسعه‌ای](https://businessmanshah-a11y.github.io/cvctabiyat/innovation-prize/) — Markdown: [innovation-prize.md](https://businessmanshah-a11y.github.io/cvctabiyat/md/innovation-prize.md)
+- [امور بین‌الملل — فاز توسعه‌ای](https://businessmanshah-a11y.github.io/cvctabiyat/international/) — Markdown: [international.md](https://businessmanshah-a11y.github.io/cvctabiyat/md/international.md)
+- [سوالات متداول](https://businessmanshah-a11y.github.io/cvctabiyat/faq/) — Markdown: [faq.md](https://businessmanshah-a11y.github.io/cvctabiyat/md/faq.md)
+- [قوانین و تعهد محرمانگی (NDA)](https://businessmanshah-a11y.github.io/cvctabiyat/terms/) — Markdown: [terms.md](https://businessmanshah-a11y.github.io/cvctabiyat/md/terms.md)

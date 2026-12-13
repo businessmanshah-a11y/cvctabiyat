@@ -1,7 +1,14 @@
+import type { Metadata } from "next";
 import { PageHero } from "@/components/ui/PageHero";
 import { LaunchPreviewBanner } from "@/components/ui/LaunchStatusBadge";
 import { PodcastPlayerList } from "@/components/podcast/PodcastPlayerList";
 import { CtaBanner } from "@/components/ui/CtaBanner";
+
+
+export const metadata: Metadata = {
+  title: "پادکست و ویدیوکست",
+  description: "گفتگوهای تخصصی درباره نوآوری در صنعت غذا، زنجیره تامین و CVC در پادکست Nature Hub (فصل اول در مرحله تولید).",
+};
 
 export default function PodcastPage() {
   return (

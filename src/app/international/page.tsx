@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpLeft, CheckCircle2, Globe2, Handshake } from "lucide-react";
 import { INTERNATIONAL_PILLARS } from "@/data/international";
@@ -5,6 +6,12 @@ import { PageHero } from "@/components/ui/PageHero";
 import { LaunchPreviewBanner } from "@/components/ui/LaunchStatusBadge";
 import { VisualSlot } from "@/components/ui/VisualSlot";
 import { CtaBanner } from "@/components/ui/CtaBanner";
+
+
+export const metadata: Metadata = {
+  title: "امور بین‌الملل و همکاری‌های برون‌مرزی",
+  description: "محورهای توسعه‌ای انتقال فناوری FoodTech، همکاری با شتابدهنده‌های منطقه و مقیاس‌دهی صادراتی.",
+};
 
 export default function InternationalPage() {
   return (

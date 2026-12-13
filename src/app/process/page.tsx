@@ -1,7 +1,14 @@
+import type { Metadata } from "next";
 import { PROCESS_STEPS } from "@/data/process";
 import { PageHero } from "@/components/ui/PageHero";
 import { VisualSlot } from "@/components/ui/VisualSlot";
 import { CtaBanner } from "@/components/ui/CtaBanner";
+
+
+export const metadata: Metadata = {
+  title: "فرآیند ۵ مرحله‌ای ارزیابی و جذب",
+  description: "مسیر شفاف از دریافت طرح و غربالگری تا جلسه هم‌افزایی، ارزیابی مستقل DD و تصویب در کمیته سرمایه‌گذاری.",
+};
 
 export default function ProcessPage() {
   return (

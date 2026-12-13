@@ -1,7 +1,14 @@
+import type { Metadata } from "next";
 import { PageHero } from "@/components/ui/PageHero";
 import { LaunchPreviewBanner } from "@/components/ui/LaunchStatusBadge";
 import { MentorsDirectory } from "@/components/mentors/MentorsDirectory";
 import { CtaBanner } from "@/components/ui/CtaBanner";
+
+
+export const metadata: Metadata = {
+  title: "شبکه منتورهای صنعتی",
+  description: "کارگروه‌های تخصصی منتورینگ Nature Hub در حوزه‌های تولید، لجستیک، پخش B2B، هوش مصنوعی و دانش‌بنیان.",
+};
 
 export default function MentorsPage() {
   return (

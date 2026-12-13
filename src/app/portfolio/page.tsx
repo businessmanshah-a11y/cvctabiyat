@@ -1,9 +1,16 @@
+import type { Metadata } from "next";
 import { Quote } from "lucide-react";
 import { FOUNDER_QUOTE } from "@/data/portfolio";
 import { PageHero } from "@/components/ui/PageHero";
 import { LaunchPreviewBanner } from "@/components/ui/LaunchStatusBadge";
 import { PortfolioGrid } from "@/components/portfolio/PortfolioGrid";
 import { CtaBanner } from "@/components/ui/CtaBanner";
+
+
+export const metadata: Metadata = {
+  title: "پورتفولیو و دوره نخست پذیرش",
+  description: "ظرفیت‌های سرمایه‌گذاری و پایلوت دوره نخست Nature Hub متصل به ۷ کارخانه، +۸۰ شعبه پخش و هایمارت.",
+};
 
 export default function PortfolioPage() {
   return (

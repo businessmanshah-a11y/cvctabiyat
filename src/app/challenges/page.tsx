@@ -1,8 +1,15 @@
+import type { Metadata } from "next";
 import { CHALLENGES } from "@/data/challenges";
 import { PageHero } from "@/components/ui/PageHero";
 import { LaunchPreviewBanner } from "@/components/ui/LaunchStatusBadge";
 import { ChallengesExplorer } from "@/components/challenges/ChallengesExplorer";
 import { CtaBanner } from "@/components/ui/CtaBanner";
+
+
+export const metadata: Metadata = {
+  title: "چالش‌های نوآوری باز و ریورس پیچ",
+  description: "محورهای اولویت‌دار چالش‌های صنعتی در ۷ کارخانه، شبکه پخش سراسری و هایمارت (فراخوان رسمی به‌زودی).",
+};
 
 export default function ChallengesPage() {
   const openCount = CHALLENGES.length;

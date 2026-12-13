@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpLeft, Award, Sparkles, TrendingUp } from "lucide-react";
 import {
@@ -11,6 +12,12 @@ import { VisualSlot } from "@/components/ui/VisualSlot";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { IntrapreneurForm } from "@/components/corporate/IntrapreneurForm";
 import { CtaBanner } from "@/components/ui/CtaBanner";
+
+
+export const metadata: Metadata = {
+  title: "نوآوری درون‌سازمانی",
+  description: "چارچوب کارآفرینی سازمانی و تبدیل دانش متخصصان هلدینگ طبیعت به پروژه‌های پایلوت و کسب‌وکارهای نوآورانه.",
+};
 
 export default function CorporateInnovationPage() {
   return (

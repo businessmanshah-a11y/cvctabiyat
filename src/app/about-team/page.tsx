@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpLeft, Briefcase, Eye, HeartHandshake, ShieldCheck, Target, Users } from "lucide-react";
 import { ABOUT_STORY, BOARD_MEMBERS, EXECUTIVE_TEAM, OPEN_POSITIONS } from "@/data/team";
@@ -6,6 +7,12 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { CtaBanner } from "@/components/ui/CtaBanner";
 
 const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || "";
+
+
+export const metadata: Metadata = {
+  title: "درباره ما، هیئت‌مدیره و تیم اجرایی",
+  description: "معرفی شرکت مرکز نوآوری Nature Hub، اعضای هیئت‌مدیره، تیم اجرایی و جایگاه حقوقی در هلدینگ طبیعت سبز پارس کهن.",
+};
 
 export default function AboutTeamPage() {
   return (

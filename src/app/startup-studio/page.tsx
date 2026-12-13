@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpLeft, Check, Layers, Sparkles } from "lucide-react";
 import { STUDIO_STEPS, STUDIO_TRACKS, STUDIO_VALUE_PROPS } from "@/data/startup-studio";
@@ -5,6 +6,12 @@ import { PageHero } from "@/components/ui/PageHero";
 import { VisualSlot } from "@/components/ui/VisualSlot";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { CtaBanner } from "@/components/ui/CtaBanner";
+
+
+export const metadata: Metadata = {
+  title: "Nature Lab، استودیو و Venture Client",
+  description: "آشنایی با شتابدهنده Nature Lab (۵–۱۵٪)، Nature Studio (۵۱–۸۰٪)، Venture Client و Nature Advisory.",
+};
 
 export default function StartupStudioPage() {
   return (

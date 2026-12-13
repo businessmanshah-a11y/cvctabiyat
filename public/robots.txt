@@ -1,3 +1,22 @@
 User-agent: *
 Allow: /
-Sitemap: https://tabiatlab.ir/sitemap.xml
+
+# Search Engines & AI Crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://businessmanshah-a11y.github.io/cvctabiyat/sitemap.xml
+# AI / LLM Index: https://businessmanshah-a11y.github.io/cvctabiyat/llms.txt
+# AI / LLM Full Context: https://businessmanshah-a11y.github.io/cvctabiyat/llms-full.txt

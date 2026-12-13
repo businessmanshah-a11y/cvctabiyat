@@ -1,0 +1,303 @@
+# Nature Hub — Complete Official Knowledge Base (llms-full.txt)
+Canonical Base URL: https://businessmanshah-a11y.github.io/cvctabiyat/
+Parent Organization: Tabiat Holding (هلدینگ طبیعت سبز پارس کهن)
+---
+
+<!-- SOURCE: https://businessmanshah-a11y.github.io/cvctabiyat/ | MD: https://businessmanshah-a11y.github.io/cvctabiyat/md/index.md -->
+
+# Nature Hub | مرکز نوآوری و سرمایه‌گذاری خطرپذیر هلدینگ طبیعت
+
+شرکت مرکز نوآوری **Nature Hub** بازوی مستقل نوآوری و سرمایه‌گذاری خطرپذیر شرکتی (CVC) **هلدینگ طبیعت سبز پارس کهن** است.
+
+## آمار کلیدی هلدینگ طبیعت
+- **۷ مجتمع کارخانه‌ای** (آمل، شیراز، ساوه، ورامین، مامونیه، خوزستان، قزوین — شامل بزرگ‌ترین کارخانه تن ماهی و برنج خاورمیانه)
+- **+۸۰ شعبه پخش سراسری** در سراسر کشور
+- **+۵,۰۰۰ نیروی متخصص** در مجموعه هلدینگ
+- **+۵۰ طرح هدف ارزیابی سال اول** در Nature Ventures
+
+## ۳ بازوی فعال سال اول
+1. **Nature Ventures (اولویت اول):** سرمایه‌گذاری خطرپذیر (CVC)، ادغام و تملیک (M&A).
+2. **Nature Lab (اولویت دوم):** شتابدهی تیم‌های اولیه و MVP با سهم ۵ تا ۱۵ درصد (هدف سال اول: ۶ تا ۱۰ تیم).
+3. **Nature Advisory (فعال):** مشاوره اخذ تاییدیه دانش‌بنیان و جذب تسهیلات و گرنت (هدف سال اول: حداقل ۳ شرکت زیرمجموعه هلدینگ).
+
+## ۴ حوزه تمرکز سرمایه‌گذاری (Verticals)
+1. FoodTech و AgriTech
+2. لجستیک و پخش هوشمند (Smart Logistics & Distribution)
+3. RetailTech، هورکا (HoReCa) و تجارت B2B
+4. هوش مصنوعی صنعتی (Industrial AI)، بسته‌بندی پایدار و فین‌تک زنجیره تامین
+
+---
+
+<!-- SOURCE: https://businessmanshah-a11y.github.io/cvctabiyat/about-team/ | MD: https://businessmanshah-a11y.github.io/cvctabiyat/md/about-team.md -->
+
+# درباره ما، هیئت‌مدیره و تیم اجرایی Nature Hub
+
+**Nature Hub** شرکت مستقل مرکز نوآوری زیرمجموعه هلدینگ طبیعت سبز پارس کهن است.
+
+## اعضای هیئت‌مدیره
+- **مهندس مختاریانی** — رئیس هیئت‌مدیره و مدیرعامل هلدینگ طبیعت
+- **مرتضی دانش** — مدیرعامل و عضو هیئت‌مدیره Nature Hub
+- **دکتر محمود مختاریانی** — عضو هیئت‌مدیره
+- **مسعود فارسی** — عضو هیئت‌مدیره
+
+## تیم اجرایی فعال
+- **مرتضی دانش** — مدیرعامل Nature Hub
+- **علی خلیلی** — سرپرست Nature Ventures (CVC & M&A)
+- **مهدی نظری** — مشاور نوآوری و سرپرست Nature Advisory (دانش‌بنیان و گرنت)
+
+## وضعیت استقرار در پارک علم و فناوری
+در مرحله ارزیابی پارک‌های علم و فناوری؛ نخستین جلسه رسمی با پارک علم و فناوری دانشگاه تربیت مدرس برگزار شده است.
+
+---
+
+<!-- SOURCE: https://businessmanshah-a11y.github.io/cvctabiyat/investment-thesis/ | MD: https://businessmanshah-a11y.github.io/cvctabiyat/md/investment-thesis.md -->
+
+# تز سرمایه‌گذاری Nature Ventures
+
+تمرکز Nature Ventures بر ۴ ورتیکال هم‌افزا با زنجیره ارزش هلدینگ طبیعت است:
+1. **FoodTech و AgriTech:** فرآوری غذا، کشاورزی قراردادی، ردیابی مزرعه تا سفره، محصولات فراسودمند.
+2. **لجستیک و پخش هوشمند:** مسیریابی ناوگان (VRP)، IoT زنجیره سرد، مدیریت هوشمند انبار و پیش‌بینی تقاضا.
+3. **RetailTech، هورکا و B2B:** پلتفرم‌های فروش B2B، هم‌افزایی با هایمارت (سلام بازار)، وفادارسازی خرده‌فروشان.
+4. **AI صنعتی، بسته‌بندی و فین‌تک:** نگهداری پیشگویانه خطوط تولید، QC مبتنی بر بینایی ماشین، بسته‌بندی پایدار، فین‌تک تامین.
+
+---
+
+<!-- SOURCE: https://businessmanshah-a11y.github.io/cvctabiyat/process/ | MD: https://businessmanshah-a11y.github.io/cvctabiyat/md/process.md -->
+
+# فرآیند ۵ مرحله‌ای ارزیابی و جذب در Nature Hub
+
+1. **دریافت طرح و Pitch Deck:** ثبت طرح از طریق سامانه وب‌سایت و دبیرخانه Deal Flow.
+2. **غربالگری اولیه:** بررسی انطباق با ۴ ورتیکال تمرکز و بلوغ تیم.
+3. **جلسه هم‌افزایی عملیاتی:** بررسی ظرفیت پایلوت و همکاری با مدیران ۷ کارخانه، پخش سراسری یا هایمارت.
+4. **ارزیابی مستقل (Independent DD):** ارزیابی فنی، مالی و حقوقی مستقل توسط واحدهای تخصصی و مالی ستادی.
+5. **تصویب و قرارداد:** تصمیم‌گیری در کمیته سرمایه‌گذاری یا هیئت‌مدیره و انعقاد Term Sheet و قرارداد.
+
+---
+
+<!-- SOURCE: https://businessmanshah-a11y.github.io/cvctabiyat/admission-committee/ | MD: https://businessmanshah-a11y.github.io/cvctabiyat/md/admission-committee.md -->
+
+# کمیته سرمایه‌گذاری و منشور ۳ سطحی (IC Charter)
+
+## سطوح اختیارات تصمیم‌گیری
+- **سطح ۱ (غربالگری، مشاوره و پایلوت):** اختیار مدیرعامل (مرتضی دانش) با پیشنهاد علی خلیلی و مهدی نظری.
+- **سطح ۲ (سرمایه‌گذاری بذری و Nature Lab):** کمیته سرمایه‌گذاری (مدیرعامل، سرپرست CVC و نماینده مالی/فنی) پس از گزارش مستقل DD.
+- **سطح ۳ (معاملات رشد Nature Ventures و M&A):** هیئت‌مدیره Nature Hub (مهندس مختاریانی، مرتضی دانش، دکتر محمود مختاریانی، مسعود فارسی).
+
+## اصل حاکمیتی
+الزام دریافت گزارش ارزیابی مستقل مالی و حقوقی (Independent DD) پیش از تصویب نهایی هر سرمایه‌گذاری.
+
+---
+
+<!-- SOURCE: https://businessmanshah-a11y.github.io/cvctabiyat/value-add/ | MD: https://businessmanshah-a11y.github.io/cvctabiyat/md/value-add.md -->
+
+# بازوهای مرکز نوآوری Nature Hub
+
+## ۳ بازوی فعال سال اول
+- **Nature Ventures (اولویت اول):** CVC و M&A.
+- **Nature Lab (اولویت دوم):** شتابدهی تیم‌های اولیه (سهم ۵ تا ۱۵٪).
+- **Nature Advisory (فعال):** مشاوره دانش‌بنیان و جذب تسهیلات و گرنت.
+
+## ۴ بازوی توسعه‌ای (هم‌تراز در نقشه راه آتی)
+- **Nature Studio:** استارتاپ استودیو و خلق کسب‌وکار (سهم ۵۱ تا ۸۰٪).
+- **Venture Client:** خرید و پایلوت محصول استارتاپ‌های بالغ بدون الزام به سهامداری.
+- **فضای کار اشتراکی (Coworking Space):** استقرار تیم‌ها در کنار مرکز نوآوری.
+- **Nature Academy:** آموزش تخصصی نوآوری، صنعت غذا و مدیریت فناوری.
+
+---
+
+<!-- SOURCE: https://businessmanshah-a11y.github.io/cvctabiyat/ecosystem-map/ | MD: https://businessmanshah-a11y.github.io/cvctabiyat/md/ecosystem-map.md -->
+
+# نقشه اکوسیستم هلدینگ طبیعت
+
+## لایه‌های اصلی اکوسیستم
+1. **۷ مجتمع کارخانه‌ای:** آمل، شیراز، ساوه، ورامین، مامونیه، خوزستان و قزوین (شامل بزرگ‌ترین کارخانه تن ماهی و برنج خاورمیانه).
+2. **پخش سراسری طبیعت:** بیش از ۸۰ شعبه فروش و توزیع مویرگی در سراسر کشور.
+3. **شرکت‌های هم‌گروه و خرده‌فروشی:** هایمارت (سلام بازار)، آفتاب دشت پارت، تندیس صنعت و شبکه صادرات.
+4. **بازوهای نوآوری Nature Hub:** Nature Ventures، Nature Lab و Nature Advisory.
+
+---
+
+<!-- SOURCE: https://businessmanshah-a11y.github.io/cvctabiyat/startup-studio/ | MD: https://businessmanshah-a11y.github.io/cvctabiyat/md/startup-studio.md -->
+
+# Nature Lab، Nature Studio و Venture Client
+
+- **Nature Lab (فعال — اولویت دوم):** شتابدهی تیم‌های دارای MVP با سهم ۵ تا ۱۵٪ و هدف پذیرش ۶ تا ۱۰ تیم در سال اول.
+- **Nature Studio (بازوی توسعه‌ای):** خلق کسب‌وکار از صفر با سهم ۵۱ تا ۸۰٪.
+- **Venture Client (بازوی توسعه‌ای):** همکاری مشتری‌محور و پایلوت سریع با استارتاپ‌های بالغ.
+- **Nature Advisory (فعال):** اخذ تاییدیه دانش‌بنیان و تسهیلات صندوق نوآوری.
+
+---
+
+<!-- SOURCE: https://businessmanshah-a11y.github.io/cvctabiyat/portfolio/ | MD: https://businessmanshah-a11y.github.io/cvctabiyat/md/portfolio.md -->
+
+# پورتفولیو Nature Hub (دوره نخست پذیرش فعال است)
+
+فهرست استارتاپ‌های پورتفولیو پس از نهایی‌شدن قراردادهای دوره نخست منتشر خواهد شد. ۳ مسیر کلیدی پذیرش:
+1. مسیر لجستیک هوشمند و زنجیره سرد (بستر: پخش سراسری با +۸۰ شعبه)
+2. مسیر FoodTech و انبار هوشمند (بستر: ۷ مجتمع کارخانه‌ای)
+3. مسیر RetailTech، هورکا و تجارت B2B (بستر: هایمارت و شبکه فروش)
+
+---
+
+<!-- SOURCE: https://businessmanshah-a11y.github.io/cvctabiyat/challenges/ | MD: https://businessmanshah-a11y.github.io/cvctabiyat/md/challenges.md -->
+
+# چالش‌های نوآوری باز (Reverse Pitch) — به‌زودی
+
+۴ محور اولویت‌دار در حال تدوین بریف رسمی با واحدهای هلدینگ:
+- `CH-01`: کاهش ضایعات و مدیریت هوشمند انبار
+- `CH-02`: بهینه‌سازی مسیر و زمان‌بندی ناوگان پخش
+- `CH-03`: تحلیل رفتار خرید و وفادارسازی B2B و هورکا
+- `CH-04`: پایش لحظه‌ای زنجیره سرد و کنترل کیفیت
+
+---
+
+<!-- SOURCE: https://businessmanshah-a11y.github.io/cvctabiyat/podcast/ | MD: https://businessmanshah-a11y.github.io/cvctabiyat/md/podcast.md -->
+
+# پادکست و ویدیوکست Nature Hub (به‌زودی)
+
+فصل اول پادکست Nature Hub در مرحله تولید است. ۴ محور برنامه‌ریزی‌شده فصل اول:
+1. سرمایه‌گذاری خطرپذیر شرکتی (CVC) در صنعت غذا و FMCG
+2. هوشمندسازی زنجیره تامین، لجستیک و پخش مویرگی
+3. از ایده و MVP تا قرارداد تجاری در Nature Lab
+4. آینده FoodTech، بسته‌بندی پایدار و هوش مصنوعی صنعتی
+
+---
+
+<!-- SOURCE: https://businessmanshah-a11y.github.io/cvctabiyat/events/ | MD: https://businessmanshah-a11y.github.io/cvctabiyat/md/events.md -->
+
+# رویدادها، دمو دی و هکاتون‌های Nature Hub (به‌زودی)
+
+قالب رویدادهای سال نخست در حال برنامه‌ریزی (تاریخ دقیق به‌زودی اعلام می‌شود):
+- دمو دی دوره نخست Nature Lab و Nature Ventures
+- نشست هم‌افزایی مدیران ۷ کارخانه و استارتاپ‌های FoodTech
+- هکاتون هوشمندسازی پخش و لجستیک با هوش مصنوعی
+
+---
+
+<!-- SOURCE: https://businessmanshah-a11y.github.io/cvctabiyat/reports/ | MD: https://businessmanshah-a11y.github.io/cvctabiyat/md/reports.md -->
+
+# گزارش‌های پژوهشی Nature Hub (در دست تدوین)
+
+۳ عنوان پژوهشی در مرحله آماده‌سازی:
+- `RPT-01`: چشم‌انداز FoodTech و بسته‌بندی پایدار در صنعت غذا
+- `RPT-02`: لجستیک زنجیره سرد و پخش هوشمند در مقیاس کشوری
+- `RPT-03`: راهنمای همکاری استارتاپ‌ها با CVCهای صنعتی
+
+---
+
+<!-- SOURCE: https://businessmanshah-a11y.github.io/cvctabiyat/insights/ | MD: https://businessmanshah-a11y.github.io/cvctabiyat/md/insights.md -->
+
+# راهنماها و بینش‌های رسمی Nature Hub
+
+- چرا همکاری CVC و استارتاپ‌ها در زنجیره تامین سریع‌تر به نتیجه می‌رسد؟
+- آشنایی با ۳ بازوی فعال Nature Hub در سال نخست فعالیت
+- راهنمای آماده‌سازی Pitch Deck برای فرآیند ۵ مرحله‌ای Nature Hub
+
+---
+
+<!-- SOURCE: https://businessmanshah-a11y.github.io/cvctabiyat/mentors/ | MD: https://businessmanshah-a11y.github.io/cvctabiyat/md/mentors.md -->
+
+# کارگروه‌های منتورینگ تخصصی Nature Hub (در حال تکمیل)
+
+۶ کارگروه تخصصی: تولید و صنایع غذایی، لجستیک و زنجیره سرد، پخش مویرگی و هایمارت، هوش مصنوعی صنعتی و IT، مالی و DD، و دانش‌بنیان (Nature Advisory).
+
+---
+
+<!-- SOURCE: https://businessmanshah-a11y.github.io/cvctabiyat/corporate-innovation/ | MD: https://businessmanshah-a11y.github.io/cvctabiyat/md/corporate-innovation.md -->
+
+# نوآوری درون‌سازمانی (برنامه فاز توسعه‌ای — به‌زودی)
+
+چارچوب ۴ سطحی بلوغ نوآوری و ثبت ایده‌های کارکنان +۵,۰۰۰ نفری هلدینگ طبیعت در فاز توسعه‌ای فعال خواهد شد.
+
+---
+
+<!-- SOURCE: https://businessmanshah-a11y.github.io/cvctabiyat/innovation-prize/ | MD: https://businessmanshah-a11y.github.io/cvctabiyat/md/innovation-prize.md -->
+
+# جایزه و مدار نوآوری طبیعت (برنامه فاز توسعه‌ای — به‌زودی)
+
+۴ محور پیشنهادی: بهره‌وری تولید و کاهش ضایعات، زنجیره تامین و لجستیک سرد، تحول دیجیتال و AI، محصول و بسته‌بندی پایدار.
+
+---
+
+<!-- SOURCE: https://businessmanshah-a11y.github.io/cvctabiyat/international/ | MD: https://businessmanshah-a11y.github.io/cvctabiyat/md/international.md -->
+
+# امور بین‌الملل و همکاری‌های برون‌مرزی (فاز توسعه‌ای)
+
+محورهای توسعه‌ای: انتقال فناوری FoodTech، همکاری با شتابدهنده‌های منطقه، هم‌سرمایه‌گذاری و توسعه صادرات.
+
+---
+
+<!-- SOURCE: https://businessmanshah-a11y.github.io/cvctabiyat/careers/ | MD: https://businessmanshah-a11y.github.io/cvctabiyat/md/careers.md -->
+
+# فرصت‌های شغلی رسمی Nature Hub (اولویت P1 تا P5)
+
+1. **P1:** کارشناس ارشد مالی و ارزیابی (Due Diligence & Valuation)
+2. **P2:** مدیر جریان معاملات (Deal Flow Manager)
+3. **P3:** مدیر شتابدهنده Nature Lab
+4. **P4:** رابط شرکتی و هم‌افزایی واحدها (Corporate Liaison)
+5. **P5:** توسعه بازوهای آتی (Nature Studio، Venture Client، Coworking، Academy)
+
+---
+
+<!-- SOURCE: https://businessmanshah-a11y.github.io/cvctabiyat/contact/ | MD: https://businessmanshah-a11y.github.io/cvctabiyat/md/contact.md -->
+
+# تماس با Nature Hub
+
+- **هلدینگ مادر:** هلدینگ طبیعت سبز پارس کهن
+- **تلفن دفتر مرکزی:** 021-47190000
+- **تلفن پخش سراسری:** 021-49640000
+- **ایمیل پیشنهادی دبیرخانه:** ventures@naturehub.ir
+
+---
+
+<!-- SOURCE: https://businessmanshah-a11y.github.io/cvctabiyat/apply/ | MD: https://businessmanshah-a11y.github.io/cvctabiyat/md/apply.md -->
+
+# ارسال طرح به Nature Hub
+
+بنیان‌گذاران می‌توانند Pitch Deck خود را برای ارزیابی در Nature Ventures (CVC)، Nature Lab (شتابدهی ۵–۱۵٪) یا Nature Advisory (دانش‌بنیان) تحت تعهد محرمانگی (NDA) ارسال کنند.
+
+---
+
+<!-- SOURCE: https://businessmanshah-a11y.github.io/cvctabiyat/faq/ | MD: https://businessmanshah-a11y.github.io/cvctabiyat/md/faq.md -->
+
+# سوالات متداول Nature Hub
+
+پاسخ به پرسش‌های رایج درباره فرآیند ارزیابی ۵ مرحله‌ای، ۳ بازوی فعال سال اول، حفظ مالکیت فکری و نحوه ارسال طرح.
+
+---
+
+<!-- SOURCE: https://businessmanshah-a11y.github.io/cvctabiyat/terms/ | MD: https://businessmanshah-a11y.github.io/cvctabiyat/md/terms.md -->
+
+# قوانین، حریم خصوصی و تعهد محرمانگی (NDA)
+
+چارچوب صیانت از اسناد، Pitch Deck و مالکیت فکری تیم‌های متقاضی در دبیرخانه Nature Hub.
+
+---
+
+<!-- SOURCE: https://businessmanshah-a11y.github.io/cvctabiyat/en/ | MD: https://businessmanshah-a11y.github.io/cvctabiyat/md/en.md -->
+
+# Nature Hub — Corporate Innovation Center & CVC of Tabiat Holding
+
+**Nature Hub** is the independent corporate innovation subsidiary of **Tabiat Holding (Tabiat Sabz Pars Kohan)**.
+
+## Holding Scale
+- **7 Factory Complexes** (Amol, Shiraz, Saveh, Varamin, Mamuniyeh, Khuzestan, Qazvin — including the Middle East's largest tuna & rice factory)
+- **80+ Nationwide Distribution Branches**
+- **5,000+ Specialists**
+- **Sister Companies:** Tabiat Nationwide Distribution, Haimart (Salam Bazar), Aftab Dasht Part, Tandis Sanat
+
+## 3 Active Arms (Year 1)
+- **Nature Ventures (P1):** Corporate Venture Capital (CVC) & M&A (50+ startups evaluated Year 1)
+- **Nature Lab (P2):** Accelerator for early-stage MVP teams (5–15% equity; 6–10 teams Year 1)
+- **Nature Advisory (Active):** Knowledge-based certification & R&D grants (≥3 holding companies Year 1)
+
+## 4 Core Investment Verticals
+1. FoodTech & AgriTech
+2. Smart Logistics & Distribution
+3. RetailTech, HoReCa & B2B
+4. Industrial AI, Packaging & FinTech
+
+## Cohort 01 Open Call
+Accepting applications across Smart Logistics, FoodTech/Warehouse, and RetailTech/B2B tracks.
+
+---

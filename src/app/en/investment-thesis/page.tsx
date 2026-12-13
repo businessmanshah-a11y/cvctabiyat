@@ -1,7 +1,14 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpRight, Check } from "lucide-react";
 import { EN_FOCUS_AREAS } from "@/data/en";
 import { VisualSlot } from "@/components/ui/VisualSlot";
+
+
+export const metadata: Metadata = {
+  title: "Investment Thesis — 4 Core Verticals",
+  description: "Nature Ventures focuses on FoodTech & AgriTech, Smart Logistics, RetailTech/HoReCa, and Industrial AI & FinTech.",
+};
 
 export default function EnglishThesisPage() {
   return (
@@ -42,17 +49,17 @@ export default function EnglishThesisPage() {
 
         <div className="mt-8 grid grid-cols-1 gap-5 md:grid-cols-2">
           <div className="glass-panel-sage rounded-[28px] p-7">
-            <p className="text-[12px] font-bold text-[#1F6B43]">Target Stages</p>
-            <p className="mt-2 text-[28px] font-extrabold text-[#133A27]">Pre-Seed & Seed</p>
+            <p className="text-[12px] font-bold text-[#1F6B43]">Active Arms (Year 1)</p>
+            <p className="mt-2 text-[26px] font-extrabold text-[#133A27]">Nature Ventures · Nature Lab · Advisory</p>
             <p className="mt-2 text-[14px] text-[#4A5E53]">
-              Teams with a working MVP ready for an 8–12 week operational pilot.
+              50+ startups evaluated via Nature Ventures CVC, 6–10 MVP teams accelerated in Nature Lab (5–15% equity), plus knowledge-based grant advisory.
             </p>
           </div>
           <div className="glass-panel-sage rounded-[28px] p-7">
             <p className="text-[12px] font-bold text-[#1F6B43]">Value Beyond Capital</p>
-            <p className="mt-2 text-[28px] font-extrabold text-[#133A27]">Smart Capital + First Enterprise Client</p>
+            <p className="mt-2 text-[26px] font-extrabold text-[#133A27]">Smart Capital + Industrial Testbed</p>
             <p className="mt-2 text-[14px] text-[#4A5E53]">
-              Direct integration into Tabiat Holding’s factories, cold-chain fleet, and 80+ branches.
+              Direct access to Tabiat Holding’s 7 factory complexes, 80+ nationwide branches, and Haimart (Salam Bazar).
             </p>
           </div>
         </div>

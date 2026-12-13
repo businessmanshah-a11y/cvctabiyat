@@ -1,7 +1,14 @@
+import type { Metadata } from "next";
 import { PageHero } from "@/components/ui/PageHero";
 import { ContactForm } from "@/components/forms/ContactForm";
 import { ContactInfoCard } from "@/components/forms/ContactInfoCard";
 import { VisualSlot } from "@/components/ui/VisualSlot";
+
+
+export const metadata: Metadata = {
+  title: "تماس با ما",
+  description: "نشانی دفتر مرکزی، تلفن‌های رسمی و راه‌های ارتباط مستقیم با دبیرخانه مرکز نوآوری Nature Hub.",
+};
 
 export default function ContactPage() {
   return (

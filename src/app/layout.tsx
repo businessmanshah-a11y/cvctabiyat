@@ -21,25 +21,38 @@ const peyda = localFont({
   display: "swap",
 });
 
+const SITE_URL = "https://businessmanshah-a11y.github.io/cvctabiyat";
+
 export const metadata: Metadata = {
-  metadataBase: new URL("https://naturehub.ir"),
+  metadataBase: new URL(SITE_URL),
   title: {
     default: `${SITE_META.brandFa} | مرکز نوآوری و سرمایه‌گذاری خطرپذیر هلدینگ طبیعت`,
     template: `%s | ${SITE_META.brandFa}`,
   },
   description: SITE_META.tagline,
+  icons: {
+    icon: [
+      { url: `${BASE_PATH}/favicon.ico`, sizes: "48x48" },
+      { url: `${BASE_PATH}/favicon.png`, type: "image/png", sizes: "64x64" },
+      { url: `${BASE_PATH}/icon-192.png`, type: "image/png", sizes: "192x192" },
+    ],
+    shortcut: `${BASE_PATH}/favicon.png`,
+    apple: [{ url: `${BASE_PATH}/apple-touch-icon.png`, sizes: "180x180", type: "image/png" }],
+  },
   openGraph: {
     title: `${SITE_META.brandFa} | مرکز نوآوری و CVC هلدینگ طبیعت`,
     description: SITE_META.tagline,
+    url: SITE_URL,
+    siteName: SITE_META.brandFa,
     type: "website",
     locale: "fa_IR",
-    images: [{ url: "/images/home-hero-main-960.webp", width: 960, height: 960, alt: "Nature Hub" }],
+    images: [{ url: `${BASE_PATH}/images/home-hero-main-960.webp`, width: 960, height: 960, alt: "Nature Hub" }],
   },
   twitter: {
     card: "summary_large_image",
     title: `${SITE_META.brandFa} | مرکز نوآوری و CVC هلدینگ طبیعت`,
     description: SITE_META.tagline,
-    images: ["/images/home-hero-main-960.webp"],
+    images: [`${BASE_PATH}/images/home-hero-main-960.webp`],
   },
 };
 
@@ -48,6 +61,8 @@ const ORG_JSONLD = {
   "@type": "Organization",
   name: SITE_META.brandFa,
   alternateName: SITE_META.brandEn,
+  url: SITE_URL,
+  logo: `${SITE_URL}/images/official/nature-hub-logo.png`,
   description: SITE_META.tagline,
   telephone: "+98-21-47190000",
   email: SITE_META.email,
@@ -75,6 +90,8 @@ export default function RootLayout({
           imageSizes="(max-width: 640px) 92vw, (max-width: 1024px) 88vw, 600px"
           fetchPriority="high"
         />
+        <link rel="alternate" type="text/plain" title="LLMs Index" href={`${BASE_PATH}/llms.txt`} />
+        <link rel="alternate" type="text/plain" title="LLMs Full Context" href={`${BASE_PATH}/llms-full.txt`} />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(ORG_JSONLD) }}

@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpLeft, Award, CalendarDays, CheckCircle2, Compass, Trophy } from "lucide-react";
 import { ORBIT_ROLES, PRIZE_TIMELINE, PRIZE_TRACKS } from "@/data/innovation-prize";
@@ -6,6 +7,12 @@ import { LaunchPreviewBanner } from "@/components/ui/LaunchStatusBadge";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { VisualSlot } from "@/components/ui/VisualSlot";
 import { CtaBanner } from "@/components/ui/CtaBanner";
+
+
+export const metadata: Metadata = {
+  title: "جایزه و مدار نوآوری طبیعت",
+  description: "محورهای داوری و ساختار جایزه نوآوری هلدینگ طبیعت برای تقدیر از پروژه‌های برتر (به‌زودی).",
+};
 
 export default function InnovationPrizePage() {
   return (

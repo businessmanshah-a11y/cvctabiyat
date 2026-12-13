@@ -1,6 +1,13 @@
+import type { Metadata } from "next";
 import { PageHero } from "@/components/ui/PageHero";
 import { FaqAccordion } from "@/components/faq/FaqAccordion";
 import { CtaBanner } from "@/components/ui/CtaBanner";
+
+
+export const metadata: Metadata = {
+  title: "سوالات متداول",
+  description: "پاسخ پرسش‌های رایج بنیان‌گذاران درباره فرآیند ارزیابی، سرمایه‌گذاری CVC، شتابدهی و حفظ محرمانگی در Nature Hub.",
+};
 
 export default function FaqPage() {
   return (

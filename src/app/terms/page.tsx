@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpLeft, FileCheck2, Lock, Scale, ShieldCheck } from "lucide-react";
 import { PageHero } from "@/components/ui/PageHero";
@@ -25,6 +26,12 @@ const CLAUSES = [
     body: "پذیرش نهایی منوط به تایید کمیته پذیرش است و نتیجه هر مرحله به‌صورت شفاف به تیم اعلام می‌شود.",
   },
 ];
+
+
+export const metadata: Metadata = {
+  title: "قوانین، حریم خصوصی و تعهد محرمانگی (NDA)",
+  description: "چارچوب حفظ محرمانگی اسناد، مالکیت فکری استارتاپ‌ها و شرایط استفاده از سامانه Nature Hub.",
+};
 
 export default function TermsPage() {
   return (

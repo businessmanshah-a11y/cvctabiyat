@@ -1,6 +1,13 @@
+import type { Metadata } from "next";
 import { PageHero } from "@/components/ui/PageHero";
 import { CareersBoard } from "@/components/careers/CareersBoard";
 import { CtaBanner } from "@/components/ui/CtaBanner";
+
+
+export const metadata: Metadata = {
+  title: "فرصت‌های شغلی و همکاری",
+  description: "موقعیت‌های شغلی فعال در شرکت مرکز نوآوری Nature Hub (اولویت P1 تا P5) در کنار تیم هلدینگ طبیعت.",
+};
 
 export default function CareersPage() {
   return (

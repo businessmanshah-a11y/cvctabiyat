@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowUpLeft } from "lucide-react";
 import { ECOSYSTEM_METRICS, SCALE_PATH_STEPS } from "@/data/ecosystem";
@@ -6,6 +7,12 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { EcosystemRadialMap } from "@/components/ecosystem/EcosystemRadialMap";
 import { EcosystemExplorer } from "@/components/ecosystem/EcosystemExplorer";
 import { CtaBanner } from "@/components/ui/CtaBanner";
+
+
+export const metadata: Metadata = {
+  title: "نقشه اکوسیستم هلدینگ طبیعت",
+  description: "نقشه تعاملی ۷ مجتمع کارخانه‌ای، +۸۰ شعبه پخش سراسری، هایمارت، شرکت‌های هم‌گروه و بازوهای Nature Hub.",
+};
 
 export default function EcosystemMapPage() {
   return (

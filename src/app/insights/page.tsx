@@ -1,7 +1,14 @@
+import type { Metadata } from "next";
 import { PageHero } from "@/components/ui/PageHero";
 import { LaunchPreviewBanner } from "@/components/ui/LaunchStatusBadge";
 import { InsightsClient } from "@/components/insights/InsightsClient";
 import { CtaBanner } from "@/components/ui/CtaBanner";
+
+
+export const metadata: Metadata = {
+  title: "اخبار، راهنماها و بینش‌ها",
+  description: "راهنماهای رسمی بنیان‌گذاران درباره مدل CVC، بازوهای فعال Nature Hub و تازه‌های اکوسیستم نوآوری.",
+};
 
 export default function InsightsPage() {
   return (
