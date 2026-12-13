@@ -84,8 +84,11 @@ export function SiteHeader() {
             className="glass-capsule pointer-events-auto inline-flex h-[44px] sm:h-[46px] items-center gap-2.5 rounded-full px-3.5 sm:px-4 text-[#133A27] transition-all duration-300 hover:border-[#133A27]/20"
           >
             <img
-              src={`${BASE_PATH}/images/official/nature-hub-logo.png`}
+              src={`${BASE_PATH}/images/official/nature-hub-logo-sm.webp`}
               alt="Nature Hub"
+              width={33}
+              height={28}
+              decoding="async"
               className="h-7 w-auto object-contain"
             />
             <span className="hidden sm:inline-block h-3.5 w-px bg-[#133A27]/15" />
@@ -115,7 +118,7 @@ export function SiteHeader() {
             <Link
               href={isEn ? "/" : "/en/"}
               className="glass-capsule inline-flex h-[42px] sm:h-[46px] items-center justify-center rounded-full px-3.5 text-[12px] font-bold text-[#133A27] transition hover:bg-[#133A27] hover:text-white"
-              aria-label={isEn ? "Switch to Persian" : "Switch to English"}
+              aria-label={isEn ? "فا — تغییر زبان به فارسی" : "EN — Switch to English"}
             >
               {isEn ? "فا" : "EN"}
             </Link>

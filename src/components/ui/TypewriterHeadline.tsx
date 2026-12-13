@@ -38,7 +38,7 @@ export function TypewriterHeadline({ prefix, accent }: TypewriterHeadlineProps) 
   const visibleAccent = count > prefix.length ? accent.slice(0, count - prefix.length) : "";
 
   return (
-    <h1 className="mt-4 sm:mt-5 min-h-[2.5em] sm:min-h-0 text-[30px] font-extrabold leading-[1.24] text-[#133A27] sm:text-[46px] lg:text-[54px]">
+    <h1 className="mt-4 sm:mt-5 min-h-[2.5em] text-[30px] font-extrabold leading-[1.24] text-[#133A27] sm:text-[46px] lg:text-[54px]">
       <span>{visiblePrefix}</span>
       <span className="text-[#1F6B43]">{visibleAccent}</span>
       {!done && (

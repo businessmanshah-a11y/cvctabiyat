@@ -17,13 +17,21 @@ export function SiteFooter() {
       <footer
         dir="ltr"
         lang="en"
-        className="mt-12 sm:mt-16 border-t border-[#133A27]/10 bg-[#EEF4F0]/80 pb-24 pt-10 text-left sm:pt-14 lg:pb-12"
+        className="cv-auto mt-12 sm:mt-16 border-t border-[#133A27]/10 bg-[#EEF4F0]/80 pb-24 pt-10 text-left sm:pt-14 lg:pb-12"
       >
         <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10">
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-12">
             <div className="lg:col-span-5">
               <div className="flex items-center gap-2.5">
-                <span className="inline-flex h-3 w-3 rounded-full bg-[#1F6B43] ring-4 ring-[#1F6B43]/15" />
+                <img
+                  src={`${BASE_PATH}/images/official/nature-hub-logo-sm.webp`}
+                  alt="Nature Hub"
+                  width={38}
+                  height={32}
+                  loading="lazy"
+                  decoding="async"
+                  className="h-8 w-auto object-contain"
+                />
                 <span className="text-[19px] font-bold text-[#133A27]">Nature Hub</span>
                 <span className="tabiat-wordmark text-[11px] font-semibold text-[#4A5E53]">CVC</span>
               </div>
@@ -86,15 +94,19 @@ export function SiteFooter() {
   }
 
   return (
-    <footer className="mt-12 sm:mt-16 border-t border-[#133A27]/10 bg-[#EEF4F0]/80 pb-24 pt-10 sm:pt-14 lg:pb-12">
+    <footer className="cv-auto mt-12 sm:mt-16 border-t border-[#133A27]/10 bg-[#EEF4F0]/80 pb-24 pt-10 sm:pt-14 lg:pb-12">
       <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10">
         {/* Top Brand + Contact Bar */}
         <div className="flex flex-col justify-between gap-6 border-b border-[#133A27]/10 pb-8 lg:flex-row lg:items-center">
           <div>
             <div className="flex items-center gap-3">
               <img
-                src={`${BASE_PATH}/images/official/nature-hub-logo.png`}
+                src={`${BASE_PATH}/images/official/nature-hub-logo-sm.webp`}
                 alt="Nature Hub"
+                width={42}
+                height={36}
+                loading="lazy"
+                decoding="async"
                 className="h-9 w-auto object-contain"
               />
               <div>

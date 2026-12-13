@@ -71,10 +71,12 @@ export function VisualSlot({
 
   const sizes =
     aspect === "hero"
-      ? "(max-width: 640px) 92vw, (max-width: 1024px) 88vw, 600px"
+      ? "(max-width: 640px) 90vw, (max-width: 1024px) 86vw, 580px"
       : aspect === "cinema"
-        ? "(max-width: 640px) 92vw, 1240px"
-        : "(max-width: 768px) 92vw, (max-width: 1024px) 45vw, 420px";
+        ? "(max-width: 640px) 92vw, 1200px"
+        : aspect === "wide"
+          ? "(max-width: 640px) 90vw, (max-width: 1024px) 46vw, 560px"
+          : "(max-width: 640px) 88vw, (max-width: 1024px) 44vw, 320px";
 
   const entry = SLOT_BASE_MAP[slotId];
   const base = entry ? `${BASE_PATH}${entry.base}` : null;
@@ -86,11 +88,11 @@ export function VisualSlot({
     >
       {base && entry && (
         <img
-          src={`${base}-960.webp`}
+          src={aspect === "hero" ? `${base}-640.webp` : `${base}-360.webp`}
           srcSet={
             slotId === "home-hero-main"
-              ? `${base}-420.webp 420w, ${base}-640.webp 640w, ${base}-960.webp 960w`
-              : `${base}-640.webp 640w, ${base}-960.webp 960w, ${base}.webp ${entry.w}w`
+              ? `${base}-360.webp 360w, ${base}-420.webp 420w, ${base}-640.webp 640w, ${base}-960.webp 960w`
+              : `${base}-360.webp 360w, ${base}-640.webp 640w, ${base}-960.webp 960w`
           }
           sizes={sizes}
           width={entry.w}

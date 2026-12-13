@@ -55,3 +55,55 @@
 - **پوسته (Theme):** ساخت Custom Theme سبک (بدون صفحه‌ساز سنگین مثل Elementor؛ استفاده از Tailwind CSS + ACF Blocks) تا امتیاز Core Web Vitals و سرعت صفحه اصلی کاملاً حفظ شود.
 - **موشن:** انتقال مستقیم منطق `MotionProvider` (فقط ~۸۰ خط Vanilla JS با `IntersectionObserver`) به فایل `assets/js/motion.js` پوسته وردپرس.
 - **تصاویر:** حفظ فرمت **WebP** و سایزهای واکنش‌گرا (`640w`, `960w`, `full`) با `srcset` استاندارد وردپرس.
+
+
+---
+
+## پکیج عملکرد ۱۰۰/۱۰۰ سرور، CDN و وردپرس (Category 2 — Ready-to-Deploy)
+
+برای حفظ امتیاز **۹۹–۱۰۰ در Lighthouse** پس از انتقال به هاست اصلی / وردپرس (و حذف جریمه `cache-insight` گیت‌هاب پیجز)، تنظیمات زیر آماده اجرا هستند:
+
+### ۱. هدر کش بلندمدت، Brotli و HTTP/3 (Nginx / Apache / Cloudflare)
+فایل [`public/_headers`](file:///Users/infinite/cvctabiyat/public/_headers) برای Cloudflare Pages / CDN آماده شده است. برای سرور Nginx / Apache (وردپرس):
+
+```apache
+# .htaccess (Apache / LiteSpeed)
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/avif "access plus 1 year"
+  ExpiresByType font/woff2 "access plus 1 year"
+  ExpiresByType text/css "access plus 1 year"
+  ExpiresByType application/javascript "access plus 1 year"
+</IfModule>
+<IfModule mod_headers.c>
+  <FilesMatch "\.(webp|avif|woff2|css|js|ico|png)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+</IfModule>
+```
+
+### ۲. چک‌لیست Cloudflare / CDN
+- فعال‌سازی **Brotli** (سطح حداکثری)
+- فعال‌سازی **HTTP/3 (with QUIC)** و **0-RTT**
+- فعال‌سازی **Early Hints (`103`)** برای پریلود فونت Peyda و تصویر Hero
+- فعال‌سازی **Polish (AVIF + WebP)** برای تحویل خودکار AVIF روی مرورگرهای مدرن
+- فعال‌سازی **Full-Page Cache / LiteSpeed Cache** جهت حفظ TTFB زیر `100ms`
+
+### ۳. پاکسازی اسکریپت‌های اضافه وردپرس (`functions.php`)
+```php
+// Remove WordPress bloat scripts for 99-100 Lighthouse Performance
+remove_action('wp_head', 'print_emoji_detection_script', 7);
+remove_action('wp_print_styles', 'print_emoji_styles');
+add_action('wp_footer', function () {
+    wp_dequeue_script('wp-embed');
+});
+add_action('wp_default_scripts', function ($scripts) {
+    if (!is_admin() && isset($scripts->registered['jquery'])) {
+        $scripts->registered['jquery']->deps = array_diff(
+            $scripts->registered['jquery']->deps,
+            ['jquery-migrate']
+        );
+    }
+});
+```

@@ -221,3 +221,9 @@
   background-size: 200% 100%;
   animation: shimmer 1.6s infinite linear;
 }
+
+/* Deferred offscreen rendering for below-the-fold sections (zero visual change) */
+.cv-auto {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 520px;
+}

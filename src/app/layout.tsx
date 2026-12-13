@@ -82,14 +82,6 @@ export default function RootLayout({
   return (
     <html lang="fa" dir="rtl" className={peyda.variable}>
       <head>
-        <link
-          rel="preload"
-          as="image"
-          href={`${BASE_PATH}/images/home-hero-main-960.webp`}
-          imageSrcSet={`${BASE_PATH}/images/home-hero-main-420.webp 420w, ${BASE_PATH}/images/home-hero-main-640.webp 640w, ${BASE_PATH}/images/home-hero-main-960.webp 960w`}
-          imageSizes="(max-width: 640px) 92vw, (max-width: 1024px) 88vw, 600px"
-          fetchPriority="high"
-        />
         <link rel="alternate" type="text/plain" title="LLMs Index" href={`${BASE_PATH}/llms.txt`} />
         <link rel="alternate" type="text/plain" title="LLMs Full Context" href={`${BASE_PATH}/llms-full.txt`} />
         <script

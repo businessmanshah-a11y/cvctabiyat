@@ -179,7 +179,7 @@ export default function HomePage() {
       </section>
 
       {/* PORTFOLIO COHORT 01 PREVIEW */}
-      <section className="py-10 sm:py-14">
+      <section className="cv-auto py-10 sm:py-14">
         <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10">
           <SectionHeading
             eyebrow="پورتفولیو · دوره نخست پذیرش"
@@ -220,7 +220,7 @@ export default function HomePage() {
       </section>
 
       {/* OPEN CHALLENGES */}
-      <section className="py-10 sm:py-14">
+      <section className="cv-auto py-10 sm:py-14">
         <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10">
           <SectionHeading
             eyebrow="نوآوری باز · به‌زودی"
