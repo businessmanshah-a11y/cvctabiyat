@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowUpLeft, CheckCircle2, Globe2, Handshake } from "lucide-react";
 import { INTERNATIONAL_PILLARS } from "@/data/international";
 import { PageHero } from "@/components/ui/PageHero";
+import { LaunchPreviewBanner } from "@/components/ui/LaunchStatusBadge";
 import { VisualSlot } from "@/components/ui/VisualSlot";
 import { CtaBanner } from "@/components/ui/CtaBanner";
 
@@ -9,9 +10,9 @@ export default function InternationalPage() {
   return (
     <div>
       <PageHero
-        eyebrow="امور بین‌الملل و همکاری‌های برون‌مرزی"
+        eyebrow="امور بین‌الملل و همکاری‌های برون‌مرزی · فاز توسعه‌ای"
         title="اتصال اکوسیستم نوآوری طبیعت به فناوری و بازارهای منطقه‌ای"
-        subtitle="Nature Hub دروازه همکاری هلدینگ طبیعت با شتابدهنده‌ها، شرکت‌های فناور، دانشگاه‌ها و صندوق‌های سرمایه‌گذاری منطقه‌ای و بین‌المللی است."
+        subtitle="چشم‌انداز همکاری Nature Hub با شتابدهنده‌ها، شرکت‌های فناور و شرکای صادراتی منطقه برای انتقال فناوری و مقیاس‌دهی استارتاپ‌ها."
         tone="sage"
         breadcrumbs={[
           { label: "صفحه اصلی", href: "/" },
@@ -19,6 +20,18 @@ export default function InternationalPage() {
           { label: "امور بین‌الملل" },
         ]}
       />
+
+      <section className="pb-4">
+        <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10">
+          <LaunchPreviewBanner
+            badge="محور توسعه‌ای هم‌راستا با شبکه صادرات هلدینگ"
+            title="برنامه‌های همکاری بین‌المللی در فاز توسعه‌ای اجرایی می‌شوند"
+            description="شرکای بین‌المللی، استارتاپ‌های منطقه‌ای و شتابدهنده‌های همکار می‌توانند از هم‌اکنون از طریق بخش انگلیسی یا صفحه تماس برای آغاز گفتگو ارتباط بگیرند."
+            ctaLabel="نسخه انگلیسی (English)"
+            ctaHref="/en/"
+          />
+        </div>
+      </section>
 
       {/* Pillars */}
       <section data-scroll-reveal className="py-6 sm:py-10">

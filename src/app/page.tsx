@@ -144,17 +144,17 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 4-STEP HORIZONTAL PROCESS STRIP */}
+      {/* 5-STEP HORIZONTAL PROCESS STRIP */}
       <section data-scroll-reveal className="py-10 sm:py-14">
         <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10">
           <SectionHeading
             eyebrow="مسیر همکاری"
-            title="از ثبت طرح تا پایلوت در ۴ گام"
+            title="از دریافت طرح تا قرارداد در ۵ گام"
             actionLabel="جزئیات فرآیند"
             actionHref="/process/"
           />
 
-          <div data-stagger-group className="relative grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div data-stagger-group className="relative grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">
             <div
               data-process-line
               aria-hidden="true"
@@ -178,13 +178,13 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* PORTFOLIO PREVIEW */}
+      {/* PORTFOLIO COHORT 01 PREVIEW */}
       <section className="py-10 sm:py-14">
         <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10">
           <SectionHeading
-            eyebrow="پورتفولیو"
-            title="استارتاپ‌ها و پایلوت‌های فعال"
-            actionLabel="همه پورتفولیو"
+            eyebrow="پورتفولیو · دوره نخست پذیرش"
+            title="ظرفیت‌های سرمایه‌گذاری و پایلوت سال اول"
+            actionLabel="مشاهده ظرفیت‌ها"
             actionHref="/portfolio/"
           />
 
@@ -223,14 +223,14 @@ export default function HomePage() {
       <section className="py-10 sm:py-14">
         <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10">
           <SectionHeading
-            eyebrow="نوآوری باز"
-            title="چالش‌های آماده راهکار"
-            actionLabel="همه چالش‌ها"
+            eyebrow="نوآوری باز · به‌زودی"
+            title="محورهای اولویت‌دار چالش‌های صنعتی"
+            actionLabel="همه محورها"
             actionHref="/challenges/"
           />
 
           <div data-stagger-group className="grid grid-cols-1 gap-5 md:grid-cols-3">
-            {CHALLENGES.map((ch) => (
+            {CHALLENGES.slice(0, 3).map((ch) => (
               <div key={ch.id} data-stagger-item className="glass-panel glass-specular-card rounded-[26px] p-4">
                 <VisualSlot slotId={ch.assetSlot} label={ch.title} aspect="card" />
                 <div className="mt-3.5 flex items-center justify-between gap-2">

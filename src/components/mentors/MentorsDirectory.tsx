@@ -168,7 +168,7 @@ export function MentorsDirectory() {
                     required
                     value={teamName}
                     onChange={(e) => setTeamName(e.target.value)}
-                    placeholder="مثلاً: انبارپالس"
+                    placeholder="نام استارتاپ یا تیم شما"
                     className="w-full rounded-[14px] border border-[#133A27]/15 bg-white px-4 py-2.5 text-[13.5px] text-[#133A27] outline-none focus:border-[#1F6B43]"
                   />
                 </div>

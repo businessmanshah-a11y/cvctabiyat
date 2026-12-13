@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowUpLeft, Award, CalendarDays, CheckCircle2, Compass, Trophy } from "lucide-react";
 import { ORBIT_ROLES, PRIZE_TIMELINE, PRIZE_TRACKS } from "@/data/innovation-prize";
 import { PageHero } from "@/components/ui/PageHero";
+import { LaunchPreviewBanner } from "@/components/ui/LaunchStatusBadge";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { VisualSlot } from "@/components/ui/VisualSlot";
 import { CtaBanner } from "@/components/ui/CtaBanner";
@@ -10,9 +11,9 @@ export default function InnovationPrizePage() {
   return (
     <div>
       <PageHero
-        eyebrow="جایزه و مدار نوآوری طبیعت"
+        eyebrow="جایزه و مدار نوآوری طبیعت · به‌زودی"
         title="رویداد سالانه تقدیر از پروژه‌ها و تیم‌های نوآور هلدینگ"
-        subtitle="جایزه نوآوری طبیعت بستری برای شناسایی، داوری استاندارد و مقیاس‌دهی بهترین نوآوری‌های عملیاتی و فناورانه در میان شرکت‌های زیرمجموعه و شرکای استارتاپی است."
+        subtitle="چارچوب جایزه نوآوری طبیعت برای شناسایی، داوری استاندارد و مقیاس‌دهی بهترین نوآوری‌های عملیاتی و فناورانه در میان شرکت‌های گروه."
         tone="sage"
         breadcrumbs={[
           { label: "صفحه اصلی", href: "/" },
@@ -20,6 +21,18 @@ export default function InnovationPrizePage() {
           { label: "جایزه و مدار نوآوری" },
         ]}
       />
+
+      <section className="pb-4">
+        <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10">
+          <LaunchPreviewBanner
+            badge="برنامه فاز توسعه‌ای · تقویم به‌زودی"
+            title="فراخوان نخستین دوره جایزه نوآوری طبیعت به‌زودی اعلام می‌شود"
+            description="محورهای رقابت و ساختار ۴ مرحله‌ای داوری در این صفحه معرفی شده است و تاریخ دقیق فراخوان پس از تصویب نهایی در هلدینگ منتشر خواهد شد."
+            ctaLabel="آشنایی با بازوهای فعال"
+            ctaHref="/value-add/"
+          />
+        </div>
+      </section>
 
       {/* 4 Award Tracks */}
       <section data-scroll-reveal className="py-6 sm:py-10">

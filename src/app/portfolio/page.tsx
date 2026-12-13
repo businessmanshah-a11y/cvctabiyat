@@ -1,6 +1,7 @@
 import { Quote } from "lucide-react";
 import { FOUNDER_QUOTE } from "@/data/portfolio";
 import { PageHero } from "@/components/ui/PageHero";
+import { LaunchPreviewBanner } from "@/components/ui/LaunchStatusBadge";
 import { PortfolioGrid } from "@/components/portfolio/PortfolioGrid";
 import { CtaBanner } from "@/components/ui/CtaBanner";
 
@@ -8,15 +9,27 @@ export default function PortfolioPage() {
   return (
     <div>
       <PageHero
-        eyebrow="پورتفولیو و سوابق همکاری"
-        title="استارتاپ‌ها و پایلوت‌های Nature Hub"
-        subtitle="فهرست استارتاپ‌های سرمایه‌گذاری‌شده و پایلوت‌های عملیاتی فعال در اکوسیستم طبیعت."
+        eyebrow="پورتفولیو · دوره نخست پذیرش"
+        title="ظرفیت‌های سرمایه‌گذاری و پایلوت Nature Hub"
+        subtitle="فهرست استارتاپ‌های پورتفولیو پس از نهایی‌شدن قراردادهای دوره نخست منتشر می‌شود؛ هم‌اکنون ۳ مسیر کلیدی برای پذیرش طرح باز است."
         backdropImage="/images/portfolio-radyab-yar.webp"
         breadcrumbs={[
           { label: "صفحه اصلی", href: "/" },
           { label: "پورتفولیو" },
         ]}
       />
+
+      <section className="pb-4">
+        <div className="mx-auto max-w-[1320px] px-5 sm:px-8 lg:px-10">
+          <LaunchPreviewBanner
+            badge="دوره نخست پذیرش فعال است"
+            title="نخستین پورتفولیوی Nature Hub در حال شکل‌گیری است"
+            description="در سال نخست، هدف‌گذاری ما ارزیابی بیش از ۵۰ طرح در Nature Ventures و پذیرش ۶ تا ۱۰ تیم در Nature Lab است. پس از تایید کمیته سرمایه‌گذاری، پروفایل استارتاپ‌های منتخب در این صفحه منتشر خواهد شد."
+            ctaLabel="ثبت طرح برای دوره نخست"
+            ctaHref="/apply/"
+          />
+        </div>
+      </section>
 
       <section data-scroll-reveal className="py-6 sm:py-10">
         <div className="mx-auto max-w-[1320px] px-5 sm:px-8 lg:px-10">

@@ -23,10 +23,10 @@ export const STUDIO_VALUE_PROPS = [
 ];
 
 export const STUDIO_STEPS: StudioStep[] = [
-  { step: "۰۱", title: "کشف مسئله در ۷ کارخانه", duration: "۳ تا ۴ هفته", desc: "انتخاب گلوگاه واقعی تولید و پخش و جذب هم‌بنیان‌گذار (EIR).", outcome: "تایید بوم مسئله" },
-  { step: "۰۲", title: "اعتبارسنجی و تست MVP", duration: "۸ هفته", desc: "آزمون سریع نمونه اولیه در کارخانه‌ها، +۸۰ شعبه و هایمارت.", outcome: "MVP تاییدشده" },
-  { step: "۰۳", title: "پایلوت تجاری و قرارداد", duration: "۱۲ هفته", desc: "سنجش دقیق KPI و عقد اولین قرارداد تجاری با هلدینگ.", outcome: "درآمد اولیه" },
-  { step: "۰۴", title: "تزریق سرمایه و مقیاس", duration: "بلندمدت", desc: "ورود به Nature Ventures و جذب تسهیلات از طریق Nature Advisory.", outcome: "مقیاس کشوری" },
+  { step: "۰۱", title: "کشف مسئله در ۷ کارخانه", duration: "فاز کشف", desc: "انتخاب گلوگاه واقعی تولید و پخش و جذب هم‌بنیان‌گذار (EIR).", outcome: "تایید بوم مسئله" },
+  { step: "۰۲", title: "اعتبارسنجی و تست MVP", duration: "فاز MVP", desc: "آزمون سریع نمونه اولیه در کارخانه‌ها، +۸۰ شعبه و هایمارت.", outcome: "MVP تاییدشده" },
+  { step: "۰۳", title: "پایلوت تجاری و قرارداد", duration: "فاز پایلوت", desc: "سنجش دقیق KPI و عقد اولین قرارداد تجاری با هلدینگ.", outcome: "درآمد اولیه" },
+  { step: "۰۴", title: "تزریق سرمایه و مقیاس", duration: "فاز مقیاس", desc: "ورود به Nature Ventures و جذب تسهیلات از طریق Nature Advisory.", outcome: "مقیاس کشوری" },
 ];
 
 export const STUDIO_TRACKS: StudioTrack[] = [

@@ -46,21 +46,25 @@ export function PodcastPlayerList() {
             </p>
             <p className="text-[14px] leading-7 text-white/80">{activeEp.summary}</p>
 
-            {/* Interactive Playback Strip */}
+            {/* Interactive Playback Preview Strip */}
             <div className="flex flex-wrap items-center gap-4 rounded-[20px] border border-white/15 bg-white/10 p-4">
               <button
                 type="button"
                 onClick={() => setIsPlaying((p) => !p)}
                 className="inline-flex h-12 w-12 shrink-0 cursor-pointer items-center justify-center rounded-full bg-white text-[#133A27] shadow-md transition hover:scale-105"
-                aria-label={isPlaying ? "توقف پخش" : "پخش اپیزود"}
+                aria-label={isPlaying ? "توقف پیش‌نمایش" : "پیش‌نمایش پخش‌کننده"}
               >
                 {isPlaying ? <Pause className="h-5 w-5" /> : <Play className="h-5 w-5" />}
               </button>
 
               <div className="min-w-0 flex-1">
                 <div className="flex items-center justify-between text-[11.5px] text-[#DCEBE2]">
-                  <span>{isPlaying ? "در حال پخش پیش‌نمایش صوتی..." : "آماده پخش"}</span>
-                  <span>{activeEp.duration}</span>
+                  <span>
+                    {isPlaying
+                      ? "پیش‌نمایش رابط پخش‌کننده — فایل صوتی فصل اول به‌زودی منتشر می‌شود"
+                      : "در مرحله تولید · پیش‌نمایش ساختار پخش‌کننده"}
+                  </span>
+                  <span>به‌زودی</span>
                 </div>
                 <div className="mt-2 h-2 w-full overflow-hidden rounded-full bg-white/20">
                   <div
@@ -124,7 +128,7 @@ export function PodcastPlayerList() {
                 }`}
               >
                 <Headphones className="h-4 w-4" />
-                <span>{selected && isPlaying ? "توقف پخش" : "انتخاب و شنیدن اپیزود"}</span>
+                <span>{selected ? "مشاهده در پخش‌کننده بالا" : "پیش‌نمایش محور اپیزود"}</span>
               </button>
             </div>
           );

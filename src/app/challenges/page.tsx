@@ -1,17 +1,18 @@
 import { CHALLENGES } from "@/data/challenges";
 import { PageHero } from "@/components/ui/PageHero";
+import { LaunchPreviewBanner } from "@/components/ui/LaunchStatusBadge";
 import { ChallengesExplorer } from "@/components/challenges/ChallengesExplorer";
 import { CtaBanner } from "@/components/ui/CtaBanner";
 
 export default function ChallengesPage() {
-  const openCount = CHALLENGES.filter((c) => c.status === "open").length;
+  const openCount = CHALLENGES.length;
 
   return (
     <div>
       <PageHero
-        eyebrow="فراخوان‌ها و ریورس پیچ (Reverse Pitch)"
-        title="مسائل واقعی هلدینگ طبیعت، آماده دریافت راهکار"
-        subtitle="هر فراخوان مستقیماً از سوی واحدهای عملیاتی هلدینگ تعریف شده و با بودجه پایلوت و مسیر قرارداد تجاری همراه است."
+        eyebrow="نوآوری باز و ریورس پیچ · به‌زودی"
+        title="محورهای اولویت‌دار چالش‌های صنعتی هلدینگ طبیعت"
+        subtitle="فراخوان‌های رسمی Reverse Pitch در حال تدوین با مدیران ۷ کارخانه و شبکه پخش است؛ تیم‌های دارای راهکار می‌توانند از هم‌اکنون اعلام آمادگی کنند."
         tone="crimson"
         breadcrumbs={[
           { label: "صفحه اصلی", href: "/" },
@@ -19,21 +20,33 @@ export default function ChallengesPage() {
         ]}
       />
 
-      {/* Quick KPI Strip */}
       <section className="pb-4">
+        <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10">
+          <LaunchPreviewBanner
+            badge="در حال تدوین بریف رسمی با واحدهای هلدینگ"
+            title="فراخوان‌های رسمی چالش‌های صنعتی به‌زودی منتشر می‌شوند"
+            description="بریف فنی، شاخص‌های ارزیابی و بودجه هر چالش پس از نهایی‌شدن با واحدهای کارخانه‌ای و پخش در این صفحه منتشر خواهد شد. در صورت داشتن راهکار آماده، می‌توانید هم‌اکنون طرح خود را پیش‌ثبت‌نام کنید."
+            ctaLabel="اعلام آمادگی و ارسال راهکار"
+            ctaHref="/apply/"
+          />
+        </div>
+      </section>
+
+      {/* Quick KPI Strip */}
+      <section className="pb-4 pt-2">
         <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10">
           <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-3">
             <div className="glass-panel-crimson-soft rounded-[22px] p-5">
-              <span className="text-[12px] font-semibold text-[#C82829]">فراخوان‌های فعال</span>
-              <p className="mt-1 text-[24px] font-extrabold text-[#133A27]">{openCount} چالش باز</p>
+              <span className="text-[12px] font-semibold text-[#C82829]">محورهای اولویت‌دار</span>
+              <p className="mt-1 text-[24px] font-extrabold text-[#133A27]">{openCount} محور کلیدی</p>
             </div>
             <div className="glass-panel rounded-[22px] p-5">
-              <span className="text-[12px] font-semibold text-[#4B5F54]">مدت اجرای پایلوت</span>
-              <p className="mt-1 text-[22px] font-extrabold text-[#133A27]">۸ تا ۱۲ هفته میدانی</p>
+              <span className="text-[12px] font-semibold text-[#4B5F54]">بستر تست و پایلوت</span>
+              <p className="mt-1 text-[22px] font-extrabold text-[#133A27]">۷ کارخانه و +۸۰ شعبه</p>
             </div>
             <div className="glass-panel-sage rounded-[22px] p-5">
-              <span className="text-[12px] font-semibold text-[#1F6B43]">پشتیبانی و مقیاس</span>
-              <p className="mt-1 text-[22px] font-extrabold text-[#133A27]">تامین بودجه + قرارداد تجاری</p>
+              <span className="text-[12px] font-semibold text-[#1F6B43]">مسیر همکاری</span>
+              <p className="mt-1 text-[22px] font-extrabold text-[#133A27]">پایلوت · Venture Client · CVC</p>
             </div>
           </div>
         </div>

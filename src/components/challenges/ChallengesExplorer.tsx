@@ -7,9 +7,8 @@ import { CHALLENGES, type ChallengeStatus } from "@/data/challenges";
 import { VisualSlot } from "@/components/ui/VisualSlot";
 
 const STATUS_FILTERS: { key: "all" | ChallengeStatus; label: string }[] = [
-  { key: "all", label: "همه فراخوان‌ها" },
-  { key: "open", label: "پذیرش باز" },
-  { key: "closed", label: "تکمیل / بسته‌شده" },
+  { key: "all", label: "همه محورها" },
+  { key: "open", label: "در حال تدوین / پیش‌ثبت‌نام" },
 ];
 
 export function ChallengesExplorer() {
@@ -147,7 +146,7 @@ export function ChallengesExplorer() {
                       href={`/challenges/${ch.slug}/`}
                       className="btn-primary-green inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-[13px] font-semibold"
                     >
-                      <span>جزئیات فراخوان و KPIها</span>
+                      <span>جزئیات محور چالش</span>
                       <ArrowUpLeft className="h-4 w-4" />
                     </Link>
 
@@ -156,7 +155,7 @@ export function ChallengesExplorer() {
                         href={`/apply/?challenge=${encodeURIComponent(ch.code)}&sector=${encodeURIComponent(ch.sectorValue)}`}
                         className="btn-cta-red inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-[13px] font-semibold"
                       >
-                        <span>ارسال راهکار مستقیم</span>
+                        <span>پیش‌ثبت‌نام راهکار</span>
                         <ArrowUpLeft className="h-4 w-4" />
                       </Link>
                     ) : (

@@ -170,7 +170,7 @@ export function ApplyForm() {
             required
             value={startupName}
             onChange={(e) => setStartupName(e.target.value)}
-            placeholder="مثلاً: ردیاب‌یار"
+            placeholder="نام استارتاپ یا طرح شما"
             className="w-full rounded-[16px] border border-[#133A27]/15 bg-[#F8FAF8] px-4 py-3 text-[14px] text-[#133A27] outline-none transition focus:border-[#1F6B43] focus:bg-white"
           />
         </div>

@@ -2,6 +2,7 @@ import Link from "next/link";
 import { ArrowUpLeft, BookOpen, FileText } from "lucide-react";
 import { INDUSTRY_REPORTS } from "@/data/reports";
 import { PageHero } from "@/components/ui/PageHero";
+import { LaunchPreviewBanner } from "@/components/ui/LaunchStatusBadge";
 import { VisualSlot } from "@/components/ui/VisualSlot";
 import { CtaBanner } from "@/components/ui/CtaBanner";
 
@@ -9,9 +10,9 @@ export default function ReportsPage() {
   return (
     <div>
       <PageHero
-        eyebrow="مرکز پژوهش و گزارش‌های تخصصی"
+        eyebrow="مرکز پژوهش و گزارش‌های تخصصی · به‌زودی"
         title="گزارش‌های تحلیلی صنعت غذا، لجستیک و CVC"
-        subtitle="پژوهش‌های کاربردی تیم تحلیل Nature Hub برای بنیان‌گذاران، سرمایه‌گذاران و مدیران صنعت FMCG."
+        subtitle="نخستین مجموعه گزارش‌های پژوهشی Nature Hub در دست تدوین است؛ سرفصل‌های پیشنهادی هر گزارش را می‌توانید مشاهده و برای دریافت نسخه اول ثبت‌نام کنید."
         tone="sage"
         breadcrumbs={[
           { label: "صفحه اصلی", href: "/" },
@@ -19,6 +20,18 @@ export default function ReportsPage() {
           { label: "گزارش‌های تخصصی" },
         ]}
       />
+
+      <section className="pb-4">
+        <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10">
+          <LaunchPreviewBanner
+            badge="در دست تدوین · انتشار به‌زودی"
+            title="گزارش‌های پژوهشی Nature Hub در مرحله آماده‌سازی است"
+            description="نسخه PDF گزارش‌های زیر پس از تکمیل پژوهش و تایید علمی در همین بخش منتشر می‌شود. می‌توانید روی هر عنوان کلیک کنید، سرفصل‌ها را ببینید و ایمیل خود را برای دریافت نسخه نخست ثبت کنید."
+            ctaLabel="پیشنهاد موضوع پژوهشی"
+            ctaHref="/contact/"
+          />
+        </div>
+      </section>
 
       <section data-scroll-reveal className="py-6 sm:py-10">
         <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10">
@@ -51,7 +64,7 @@ export default function ReportsPage() {
                   <span className="text-[12px] text-[#4B5F54]">{rep.publishDate}</span>
                   <span className="inline-flex items-center gap-1 text-[13px] font-bold text-[#1F6B43]">
                     <BookOpen className="h-3.5 w-3.5" />
-                    <span>سرفصل‌ها و دانلود</span>
+                    <span>مشاهده سرفصل‌ها و پیش‌ثبت‌نام</span>
                     <ArrowUpLeft className="h-4 w-4" />
                   </span>
                 </div>

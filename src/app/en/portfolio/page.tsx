@@ -9,13 +9,13 @@ export default function EnglishPortfolioPage() {
       <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10">
         <div className="glass-panel-sage rounded-[32px] p-7 sm:p-11">
           <span className="rounded-full bg-white/90 px-3.5 py-1 text-[12px] font-bold text-[#1F6B43]">
-            Portfolio & Pilots
+            Portfolio · Cohort 01 Open Call
           </span>
           <h1 className="mt-3 text-[32px] font-extrabold text-[#133A27] sm:text-[42px]">
-            Ventures Scaling Inside Tabiat Holding
+            Cohort 01 Investment & Pilot Tracks
           </h1>
-          <p className="mt-3 max-w-[640px] text-[15px] leading-7 text-[#4A5E53]">
-            From live IoT cold-chain pilots to Seed investments in B2B commerce and supply-chain AI.
+          <p className="mt-3 max-w-[680px] text-[15px] leading-7 text-[#4A5E53]">
+            Nature Hub is actively sourcing its first cohort (50+ startups evaluated in Year 1; 6–10 teams accelerated in Nature Lab). Portfolio companies will be published here upon Investment Committee approval.
           </p>
         </div>
 
@@ -37,7 +37,7 @@ export default function EnglishPortfolioPage() {
               </div>
 
               <div className="mt-5 flex items-center justify-between rounded-[16px] bg-[#EEF4F0]/85 px-4 py-2.5">
-                <span className="text-[12px] font-semibold text-[#4B5F54]">Verified Impact</span>
+                <span className="text-[12px] font-semibold text-[#4B5F54]">Holding Testbed</span>
                 <span className="text-[14px] font-extrabold text-[#1F6B43]">{st.impact}</span>
               </div>
             </div>

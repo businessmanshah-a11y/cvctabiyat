@@ -7,7 +7,7 @@ import { PORTFOLIO_STARTUPS } from "@/data/portfolio";
 import { VisualSlot } from "@/components/ui/VisualSlot";
 
 const SECTORS = ["همه", "لجستیک هوشمند", "زنجیره تامین", "تجارت B2B"];
-const COLLAB_TYPES = ["همه مدل‌ها", "پایلوت فعال", "همکاری تجاری", "سرمایه‌گذاری"];
+const COLLAB_TYPES = ["همه مدل‌ها", "پایلوت و شتابدهی", "همکاری تجاری", "سرمایه‌گذاری CVC"];
 
 export function PortfolioGrid() {
   const [activeSector, setActiveSector] = useState("همه");
@@ -103,7 +103,7 @@ export function PortfolioGrid() {
               </div>
 
               <div className="mt-5 inline-flex items-center gap-1.5 text-[13px] font-semibold text-[#1F6B43]">
-                <span>مشاهده جزئیات و دستاوردها</span>
+                <span>مشاهده جزئیات مسیر پذیرش</span>
                 <ArrowUpLeft className="h-4 w-4 transition-transform group-hover:-translate-x-0.5" />
               </div>
             </Link>

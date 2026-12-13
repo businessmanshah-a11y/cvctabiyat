@@ -6,6 +6,7 @@ import {
   MATURITY_LEVELS,
 } from "@/data/corporate-innovation";
 import { PageHero } from "@/components/ui/PageHero";
+import { LaunchPreviewBanner } from "@/components/ui/LaunchStatusBadge";
 import { VisualSlot } from "@/components/ui/VisualSlot";
 import { SectionHeading } from "@/components/ui/SectionHeading";
 import { IntrapreneurForm } from "@/components/corporate/IntrapreneurForm";
@@ -15,9 +16,9 @@ export default function CorporateInnovationPage() {
   return (
     <div>
       <PageHero
-        eyebrow="نوآوری درون‌سازمانی و کارآفرینی سازمانی"
+        eyebrow="نوآوری درون‌سازمانی · برنامه توسعه‌ای"
         title="تبدیل دانش +۵,۰۰۰ متخصص هلدینگ طبیعت به ارزش پایدار"
-        subtitle="بزرگ‌ترین گنجینه نوآوری در دل خطوط تولید، سردخانه‌ها و شعب پخش ماست. Nature Hub مسیر شفاف تبدیل ایده‌های همکاران به پایلوت داخلی و حتی استارتاپ مستقل را فراهم کرده است."
+        subtitle="چارچوب کارآفرینی سازمانی برای تبدیل ایده‌های کارکنان کارخانه‌ها و شعب پخش به پروژه‌های پایلوت و کسب‌وکارهای نوآورانه."
         backdropImage="/images/corporate-innovation-hub-960.webp"
         breadcrumbs={[
           { label: "صفحه اصلی", href: "/" },
@@ -25,6 +26,18 @@ export default function CorporateInnovationPage() {
           { label: "نوآوری درون‌سازمانی" },
         ]}
       />
+
+      <section className="pb-4">
+        <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10">
+          <LaunchPreviewBanner
+            badge="برنامه فاز توسعه‌ای Nature Hub · به‌زودی"
+            title="سازوکار رسمی کارآفرینی درون‌سازمانی در فاز توسعه‌ای فعال می‌شود"
+            description="در زیر ساختار پیشنهادی و فرم پیش‌نمایش ثبت ایده همکاران نمایش داده شده است؛ آیین‌نامه اجرایی پس از استقرار کامل ۳ بازوی اولویت‌دار سال اول ابلاغ خواهد شد."
+            ctaLabel="مشاهده ۳ بازوی فعال سال اول"
+            ctaHref="/value-add/"
+          />
+        </div>
+      </section>
 
       <section className="pb-6">
         <div className="mx-auto max-w-[1320px] px-4 sm:px-8 lg:px-10">
