@@ -122,7 +122,7 @@ export default async function ChallengeDetailPage({
 
               {relatedStartup && (
                 <div className="glass-panel-sage rounded-[24px] p-5">
-                  <p className="text-[11.5px] font-bold text-[#1F6B43]">تجربه مشابه در پورتفولیو طبیعت‌لب</p>
+                  <p className="text-[11.5px] font-bold text-[#1F6B43]">تجربه مشابه در پورتفولیو Nature Hub</p>
                   <h3 className="mt-1.5 text-[17px] font-extrabold text-[#133A27]">{relatedStartup.name}</h3>
                   <p className="mt-1 text-[13px] leading-6 text-[#4A5E53]">{relatedStartup.summary}</p>
                   <Link

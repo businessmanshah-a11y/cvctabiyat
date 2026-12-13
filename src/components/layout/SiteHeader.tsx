@@ -10,7 +10,7 @@ import { EN_NAV } from "@/data/en";
 const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || "";
 
 const FEATURED_PRIMARY = [
-  { label: "صفحه اصلی", href: "/", description: "نمای کلی طبیعت‌لب" },
+  { label: "صفحه اصلی", href: "/", description: "نمای کلی Nature Hub" },
   { label: "تز سرمایه‌گذاری", href: "/investment-thesis/", description: "صنایع هدف و بلیت سرمایه" },
   { label: "پورتفولیو", href: "/portfolio/", description: "استارتاپ‌ها و پایلوت‌ها" },
   { label: "چالش‌ها و ریورس پیچ", href: "/challenges/", description: "فراخوان‌های باز هلدینگ" },
@@ -81,15 +81,16 @@ export function SiteHeader() {
         >
           <Link
             href={isEn ? "/en/" : "/"}
-            className="glass-capsule pointer-events-auto inline-flex h-[44px] sm:h-[46px] items-center gap-2.5 rounded-full px-4 sm:px-5 text-[#133A27] transition-all duration-300 hover:border-[#133A27]/20"
+            className="glass-capsule pointer-events-auto inline-flex h-[44px] sm:h-[46px] items-center gap-2.5 rounded-full px-3.5 sm:px-4 text-[#133A27] transition-all duration-300 hover:border-[#133A27]/20"
           >
-            <span className="inline-flex h-2.5 w-2.5 rounded-full bg-[#1F6B43] ring-4 ring-[#1F6B43]/15" />
-            <span className="text-[14.5px] font-bold tracking-tight text-[#133A27]">
-              {isEn ? "TabiatLab" : SITE_META.brandFa}
-            </span>
+            <img
+              src={`${BASE_PATH}/images/official/nature-hub-logo.png`}
+              alt="Nature Hub"
+              className="h-7 w-auto object-contain"
+            />
             <span className="hidden sm:inline-block h-3.5 w-px bg-[#133A27]/15" />
-            <span className="tabiat-wordmark hidden sm:inline-block text-[11px] font-semibold text-[#4A5E53]">
-              {isEn ? "CVC" : SITE_META.brandEn}
+            <span className="tabiat-wordmark hidden sm:inline-block text-[11px] font-bold text-[#133A27]">
+              NATURE HUB
             </span>
           </Link>
 
@@ -156,7 +157,7 @@ export function SiteHeader() {
           role="dialog"
           aria-modal="true"
           dir={isEn ? "ltr" : "rtl"}
-          aria-label={isEn ? "TabiatLab Navigation" : "منوی ناوبری طبیعت‌لب"}
+          aria-label={isEn ? "Nature Hub Navigation" : "منوی ناوبری Nature Hub"}
           className="fixed inset-0 z-50 flex flex-col bg-[#133A27]/25 p-2.5 backdrop-blur-md sm:p-4 lg:p-5"
           onClick={() => setMenuOpen(false)}
         >
@@ -172,7 +173,7 @@ export function SiteHeader() {
                 className="inline-flex h-[40px] sm:h-[44px] items-center gap-2 rounded-full border border-[#133A27]/10 bg-white/95 px-4 sm:px-5 text-[14px] font-bold text-[#133A27] whitespace-nowrap"
               >
                 <span className="h-2 w-2 rounded-full bg-[#1F6B43]" />
-                <span>{isEn ? "TabiatLab" : SITE_META.brandFa}</span>
+                <span>{isEn ? "Nature Hub" : SITE_META.brandFa}</span>
                 <span className="tabiat-wordmark hidden sm:inline text-[11px] font-semibold text-[#4A5E53]">
                   {isEn ? "CVC" : SITE_META.brandEn}
                 </span>
@@ -339,7 +340,7 @@ export function SiteHeader() {
                         width={640}
                         height={640}
                         loading="lazy"
-                        alt="تز سرمایه‌گذاری طبیعت‌لب"
+                        alt="تز سرمایه‌گذاری Nature Hub"
                         className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:scale-[1.05]"
                       />
                       <div
@@ -348,13 +349,13 @@ export function SiteHeader() {
                       />
                       <div className="relative z-10 flex items-center justify-between">
                         <span className="rounded-full border border-white/30 bg-white/15 px-3 py-1 text-[11px] font-medium text-white backdrop-blur-md">
-                          Pre-Seed & Seed
+                          Nature Ventures
                         </span>
-                        <span className="text-[11.5px] font-medium text-white/85">۳ تا ۲۰ میلیارد تومان</span>
+                        <span className="text-[11.5px] font-medium text-white/85">۴ عمود تخصصی CVC</span>
                       </div>
                       <div className="relative z-10 mt-8 flex items-end justify-between gap-3">
                         <p className="text-[24px] sm:text-[28px] font-extrabold leading-tight text-white">
-                          تز و حوزه‌های سرمایه‌گذاری
+                          تز سرمایه‌گذاری Nature Ventures
                         </p>
                         <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white/20 text-white backdrop-blur-md transition group-hover:bg-white group-hover:text-[#133A27]">
                           <ArrowUpLeft className="h-4 w-4" />
@@ -381,9 +382,9 @@ export function SiteHeader() {
                       />
                       <div className="relative z-10 flex items-center justify-between">
                         <span className="rounded-full border border-white/30 bg-white/15 px-3 py-1 text-[11px] font-medium text-white backdrop-blur-md">
-                          Smart Capital
+                          Smart Money
                         </span>
-                        <span className="text-[11.5px] font-medium text-white/85">+۵۰ شعبه · +۲۵۰ ناوگان</span>
+                        <span className="text-[11.5px] font-medium text-white/85">۷ کارخانه · +۸۰ شعبه · هایمارت</span>
                       </div>
                       <div className="relative z-10 mt-8 flex items-end justify-between gap-3">
                         <p className="text-[24px] sm:text-[28px] font-extrabold leading-tight text-white">

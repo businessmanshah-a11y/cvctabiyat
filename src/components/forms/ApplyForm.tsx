@@ -86,7 +86,7 @@ export function ApplyForm() {
           <CheckCircle2 className="h-7 w-7" />
         </div>
         <h2 className="mt-4 text-[24px] font-extrabold text-[#133A27]">
-          طرح شما با موفقیت در دبیرخانه طبیعت‌لب ثبت شد
+          طرح شما با موفقیت در دبیرخانه Nature Hub ثبت شد
         </h2>
         <p className="mx-auto mt-3 max-w-[500px] text-[14.5px] leading-7 text-[#4A5E53]">
           اطلاعات تیم <strong>{startupName}</strong> دریافت شد و نتیجه غربالگری اولیه ظرف ۵ تا ۷ روز کاری به شما اعلام می‌شود.
@@ -354,7 +354,7 @@ export function ApplyForm() {
         <span>
           اطلاعات این فرم و فایل Pitch Deck تحت{" "}
           <Link href="/terms/" className="font-bold text-[#133A27] underline hover:text-[#1F6B43]">
-            قوانین و تعهد محرمانگی (NDA) طبیعت‌لب
+            قوانین و تعهد محرمانگی (NDA) Nature Hub
           </Link>{" "}
           بررسی می‌شود و مطالعه و تایید آن را اعلام می‌کنم.
         </span>

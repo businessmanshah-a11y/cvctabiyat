@@ -7,7 +7,7 @@ export default function InsightsPage() {
     <div>
       <PageHero
         eyebrow="اخبار، رویدادها و بینش‌ها"
-        title="تازه‌های اکوسیستم نوآوری و سرمایه‌گذاری طبیعت‌لب"
+        title="تازه‌های اکوسیستم نوآوری و سرمایه‌گذاری Nature Hub"
         subtitle="گزارش‌های تحلیلی، فراخوان‌های پایلوت و راهنماهای کاربردی برای بنیان‌گذاران."
         backdropImage="/images/insight-cvc-supply.webp"
         breadcrumbs={[

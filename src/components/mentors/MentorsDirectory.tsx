@@ -142,7 +142,7 @@ export function MentorsDirectory() {
                   درخواست منتورشیپ ثبت شد
                 </h4>
                 <p className="mt-2 text-[13px] leading-6 text-[#4A5E53]">
-                  دبیرخانه طبیعت‌لب زمان جلسه تیم <strong>{teamName}</strong> را ظرف ۳ روز کاری هماهنگ می‌کند.
+                  دبیرخانه Nature Hub زمان جلسه تیم <strong>{teamName}</strong> را ظرف ۳ روز کاری هماهنگ می‌کند.
                 </p>
                 <p className="mt-3 inline-block rounded-full bg-white px-4 py-1.5 text-[12.5px] font-bold text-[#133A27]">
                   کد پیگیری: <span className="ltr-num text-[#1F6B43]">{submittedCode}</span>

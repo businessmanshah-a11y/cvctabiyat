@@ -22,7 +22,7 @@ const peyda = localFont({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://tabiatlab.ir"),
+  metadataBase: new URL("https://naturehub.ir"),
   title: {
     default: `${SITE_META.brandFa} | مرکز نوآوری و سرمایه‌گذاری خطرپذیر هلدینگ طبیعت`,
     template: `%s | ${SITE_META.brandFa}`,
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     description: SITE_META.tagline,
     type: "website",
     locale: "fa_IR",
-    images: [{ url: "/images/home-hero-main-960.webp", width: 960, height: 960, alt: "طبیعت‌لب" }],
+    images: [{ url: "/images/home-hero-main-960.webp", width: 960, height: 960, alt: "Nature Hub" }],
   },
   twitter: {
     card: "summary_large_image",

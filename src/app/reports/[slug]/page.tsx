@@ -97,7 +97,7 @@ export default async function ReportDetailPage({
 
       <CtaBanner
         title="طرحی هم‌راستا با یافته‌های این گزارش دارید؟"
-        subtitle="پروپوزال خود را برای بررسی در کمیته پذیرش طبیعت‌لب ارسال کنید."
+        subtitle="پروپوزال خود را برای بررسی در کمیته پذیرش Nature Hub ارسال کنید."
         secondaryLabel="چالش‌های باز"
         secondaryHref="/challenges/"
       />

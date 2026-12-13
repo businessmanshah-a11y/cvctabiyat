@@ -32,116 +32,116 @@ interface RadialNode {
 const RADIAL_NODES: RadialNode[] = [
   {
     id: "production",
-    title: "تولید و صنایع غذایی",
-    enTitle: "Food & Manufacturing",
+    title: "۷ مجتمع کارخانه‌ای",
+    enTitle: "FoodTech & AgriTech",
     accent: "#1F6B43",
     badgeBg: "bg-[#DCEBE2]",
     badgeText: "text-[#133A27]",
-    summary: "خطوط صنعتی تولید، بسته‌بندی و آزمایشگاه‌های کنترل کیفیت و R&D هلدینگ طبیعت.",
-    pilotHighlight: "بستر پایلوت خط تولید، بینایی ماشین و بسته‌بندی پایدار",
+    summary: "۷ کارخانه (آمل، شیراز، ساوه، ورامین، مامونیه، خوزستان، قزوین) شامل بزرگ‌ترین کارخانه تن ماهی و برنج خاورمیانه.",
+    pilotHighlight: "پایلوت خط تولید، AI کنترل کیفیت و بسته‌بندی پایدار",
     href: "/challenges/waste-inventory/",
-    ctaLabel: "چالش مرتبط تولید و انبار",
+    ctaLabel: "چالش تولید و انبار",
     icon: "factory",
     items: [
-      { label: "کارخانه‌های صنایع غذایی" },
-      { label: "آزمایشگاه R&D و کیفیت" },
-      { label: "بسته‌بندی هوشمند" },
-      { label: "FoodTech" },
+      { label: "آمل · ساوه · شیراز" },
+      { label: "قزوین · مامونیه · ورامین" },
+      { label: "خوزستان" },
+      { label: "کنترل کیفیت (QC)" },
     ],
   },
   {
     id: "logistics",
-    title: "لجستیک و زنجیره سرد",
-    enTitle: "Cold-Chain & Fleet",
+    title: "پخش سراسری (+۸۰ شعبه)",
+    enTitle: "Smart Logistics",
     accent: "#133A27",
     badgeBg: "bg-[#DCEBE2]",
     badgeText: "text-[#133A27]",
-    summary: "ناوگان حمل‌ونقل شهری و بین‌شهری یخچال‌دار و سردخانه‌های منطقه‌ای سراسر کشور.",
-    pilotHighlight: "اجرای پایلوت میدانی روی +۲۵۰ ناوگان فعال",
+    summary: "شرکت پخش سراسری طبیعت با بیش از ۸۰ شعبه فروش و ناوگان گسترده شهری و بین‌شهری.",
+    pilotHighlight: "اجرای پایلوت مسیریابی (VRP) و IoT زنجیره سرد",
     href: "/challenges/fleet-routing/",
-    ctaLabel: "فراخوان بهینه‌سازی ناوگان",
+    ctaLabel: "فراخوان لجستیک",
     icon: "truck",
     items: [
-      { label: "+۲۵۰ ناوگان فعال" },
-      { label: "سردخانه‌های منطقه‌ای" },
-      { label: "ردیاب‌یار", tag: "پورتفولیو" },
-      { label: "انبارپالس", tag: "پورتفولیو" },
+      { label: "+۸۰ شعبه سراسری" },
+      { label: "پخش مویرگی" },
+      { label: "ردیاب‌یار", tag: "پایلوت" },
+      { label: "انبارپالس", tag: "پایلوت" },
     ],
   },
   {
     id: "retail",
-    title: "توزیع مویرگی و B2B",
-    enTitle: "Distribution & Retail",
+    title: "هایمارت و شرکت‌های هم‌گروه",
+    enTitle: "RetailTech & HoReCa",
     accent: "#1F5B3C",
     badgeBg: "bg-[#EEF4F0]",
     badgeText: "text-[#133A27]",
-    summary: "شبکه گسترده پخش سراسری در بیش از ۵۰ شعبه و اتصال مستقیم به هزاران نقطه فروش.",
-    pilotHighlight: "تست کمپین‌های B2B و وفادارسازی در ۵۰۰+ فروشگاه",
+    summary: "برند هایمارت (سلام بازار)، آفتاب دشت پارت، تندیس صنعت و شبکه صادرات بین‌المللی.",
+    pilotHighlight: "بستر تست پلتفرم‌های B2B، هورکا و وفادارسازی",
     href: "/challenges/retail-loyalty/",
     ctaLabel: "فراخوان خرده‌فروشی",
     icon: "store",
     items: [
-      { label: "+۵۰ شعبه پخش سراسری" },
-      { label: "شبکه فروشگاه‌های همکار" },
-      { label: "سفارش‌نت", tag: "پورتفولیو" },
-      { label: "تجارت B2B" },
+      { label: "هایمارت (سلام بازار)" },
+      { label: "آفتاب دشت پارت" },
+      { label: "تندیس صنعت" },
+      { label: "سفارش‌نت", tag: "Seed" },
     ],
   },
   {
     id: "innovation-hub",
-    title: "زیرساخت و مرکز نوآوری",
-    enTitle: "Innovation Infrastructure",
+    title: "بازوهای Nature Hub",
+    enTitle: "Ventures · Lab · Advisory",
     accent: "#1F6B43",
     badgeBg: "bg-[#DCEBE2]",
     badgeText: "text-[#133A27]",
-    summary: "بازوی نوآوری باز، استارتاپ استودیو، کمیته پذیرش، شبکه منتورها و جایزه نوآوری هلدینگ.",
-    pilotHighlight: "همراهی کامل از کشف مسئله تا قرارداد تجاری و Spin-off",
-    href: "/startup-studio/",
-    ctaLabel: "استارتاپ استودیو",
+    summary: "شرکت مستقل Nature Hub شامل Nature Ventures (اولویت ۱)، Nature Lab (اولویت ۲) و Nature Advisory (فعال).",
+    pilotHighlight: "تلفیق CVC، شتابدهی (۵–۱۵٪) و مشاوره دانش‌بنیان",
+    href: "/value-add/",
+    ctaLabel: "بازوهای Nature Hub",
     icon: "hub",
     items: [
-      { label: "طبیعت‌لب CVC" },
-      { label: "استارتاپ استودیو" },
-      { label: "شبکه منتورها" },
-      { label: "جایزه نوآوری طبیعت" },
+      { label: "Nature Ventures" },
+      { label: "Nature Lab" },
+      { label: "Nature Advisory" },
+      { label: "Nature Studio" },
     ],
   },
   {
     id: "ai-data",
-    title: "فناوری، هوش مصنوعی و داده",
-    enTitle: "AI & Enterprise Data",
+    title: "AI صنعتی، IT و فین‌تک",
+    enTitle: "Industrial AI & FinTech",
     accent: "#133A27",
     badgeBg: "bg-[#EEF4F0]",
     badgeText: "text-[#133A27]",
-    summary: "بهره‌گیری از داده‌های واقعی فروش و عملیات برای ساخت مدل‌های پیش‌بینی و اتوماسیون.",
-    pilotHighlight: "دسترسی به دیتای ناشناس‌سازی‌شده فروش و یکپارچه‌سازی ERP",
+    summary: "هم‌افزایی با معاونت فنی/تولید، فناوری اطلاعات (IT) و واحد اعتبارسنجی هلدینگ.",
+    pilotHighlight: "نگهداری پیشگویانه خطوط تولید و فین‌تک زنجیره تامین",
     href: "/investment-thesis/",
-    ctaLabel: "تز سرمایه‌گذاری AI",
+    ctaLabel: "تز سرمایه‌گذاری",
     icon: "cpu",
     items: [
-      { label: "پیش‌بینی تقاضا" },
-      { label: "تحلیل سبد خرید" },
-      { label: "بینایی ماشین صنعتی" },
-      { label: "اتصال ERP و API" },
+      { label: "AI کنترل کیفیت" },
+      { label: "نگهداری پیشگویانه" },
+      { label: "فین‌تک تامین" },
+      { label: "واحد IT و داده" },
     ],
   },
   {
     id: "capital",
-    title: "سرمایه هوشمند و رشد",
-    enTitle: "Smart Capital & Scale",
+    title: "سرمایه هوشمند و M&A",
+    enTitle: "Nature Ventures CVC",
     accent: "#C82829",
     badgeBg: "bg-[#FBE9E9]",
     badgeText: "text-[#C82829]",
-    summary: "تأمین مالی بذری و پیش‌بذری همراه با دسترسی مستقیم به اولین مشتری بزرگ سازمانی.",
-    pilotHighlight: "بلیت ۳ تا ۲۰ میلیارد تومان در مراحل Pre-Seed و Seed",
+    summary: "سرمایه‌گذاری در استارتاپ‌های رشد، معاملات ادغام و تملیک (M&A) و اهرم تسهیلات دانش‌بنیان.",
+    pilotHighlight: "هدف سال اول: بررسی +۵۰ طرح و ۲ تا ۴ معامله کلیدی",
     href: "/apply/",
-    ctaLabel: "ارسال طرح سرمایه‌گذاری",
+    ctaLabel: "ارسال طرح به CVC",
     icon: "wallet",
     items: [
-      { label: "۳ تا ۲۰ میلیارد تومان" },
-      { label: "Pre-Seed & Seed" },
-      { label: "بودجه پایلوت تضمینی" },
-      { label: "قرارداد تجاری سریع" },
+      { label: "CVC و M&A" },
+      { label: "تسهیلات صندوق نوآوری" },
+      { label: "Venture Client" },
+      { label: "گزارش مستقل DD" },
     ],
   },
 ];
@@ -252,7 +252,7 @@ export function EcosystemRadialMap() {
         </div>
         <span className="hidden rounded-full border border-[#133A27]/12 bg-white/85 px-4 py-1.5 text-[12px] font-semibold text-[#133A27] sm:inline-flex items-center gap-2">
           <Building2 className="h-3.5 w-3.5 text-[#1F6B43]" />
-          ۶ خوشه کلیدی · متصل به هسته طبیعت‌لب
+          ۶ خوشه کلیدی · متصل به هسته Nature Hub
         </span>
       </div>
 
@@ -339,12 +339,12 @@ export function EcosystemRadialMap() {
                 <span className="mt-3 text-[11px] font-bold text-[#DCEBE2]">هسته مرکزی اکوسیستم</span>
                 <p className="mt-1 text-[21px] font-extrabold leading-tight">هلدینگ طبیعت</p>
                 <span className="tabiat-wordmark mt-1 text-[10px] font-semibold text-white/75">
-                  TABIAT LAB CVC
+                  NATURE HUB CVC
                 </span>
                 <div className="mt-3 flex items-center gap-1.5 rounded-full bg-white/12 px-3 py-1 text-[10.5px] font-semibold text-[#DCEBE2]">
-                  <span>+۵۰ شعبه</span>
+                  <span>۷ کارخانه</span>
                   <span>·</span>
-                  <span>+۲۵۰ ناوگان</span>
+                  <span>+۸۰ شعبه</span>
                 </div>
               </div>
             </div>
@@ -367,7 +367,7 @@ export function EcosystemRadialMap() {
             <Network className="h-5 w-5" />
           </span>
           <p className="mt-2.5 text-[18px] font-extrabold">هسته اکوسیستم هلدینگ طبیعت</p>
-          <span className="tabiat-wordmark mt-0.5 text-[10px] text-white/75">TABIAT LAB CVC</span>
+          <span className="tabiat-wordmark mt-0.5 text-[10px] text-white/75">NATURE HUB CVC</span>
         </div>
 
         <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2">

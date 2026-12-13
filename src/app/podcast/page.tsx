@@ -6,13 +6,13 @@ export default function PodcastPage() {
   return (
     <div>
       <PageHero
-        eyebrow="پادکست و ویدیوکست طبیعت‌لب"
+        eyebrow="پادکست و ویدیوکست Nature Hub"
         title="گفتگوهای واقعی درباره نوآوری در صنعت غذا و زنجیره تامین"
         subtitle="روایت بی‌واسطه بنیان‌گذاران استارتاپ‌های پورتفولیو و مدیران عملیاتی هلدینگ طبیعت از چالش‌های اجرا و رشد."
         breadcrumbs={[
           { label: "صفحه اصلی", href: "/" },
           { label: "اخبار و بینش‌ها", href: "/insights/" },
-          { label: "پادکست طبیعت‌لب" },
+          { label: "پادکست Nature Hub" },
         ]}
       />
 
@@ -24,7 +24,7 @@ export default function PodcastPage() {
 
       <CtaBanner
         title="داستان یا تجربه ارزشمندی در صنعت غذا و لجستیک دارید؟"
-        subtitle="برای حضور در اپیزودهای آینده پادکست طبیعت‌لب با تیم محتوا در ارتباط باشید."
+        subtitle="برای حضور در اپیزودهای آینده پادکست Nature Hub با تیم محتوا در ارتباط باشید."
         primaryLabel="ارتباط با تیم محتوا"
         primaryHref="/contact/"
         secondaryLabel="رویدادها"

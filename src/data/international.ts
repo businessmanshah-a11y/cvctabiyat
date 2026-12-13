@@ -27,7 +27,7 @@ export const INTERNATIONAL_PILLARS: InternationalPillar[] = [
   {
     titleFa: "هم‌سرمایه‌گذاری و توسعه صادرات",
     titleEn: "Co-Investment & Export Access",
-    descFa: "مقیاس‌دهی پورتفولیو طبیعت‌لب به بازارهای منطقه‌ای.",
+    descFa: "مقیاس‌دهی پورتفولیو Nature Hub به بازارهای منطقه‌ای.",
     descEn: "Scaling portfolio startups into regional FMCG export corridors.",
     tagsFa: ["هم‌سرمایه‌گذاری", "بازار صادراتی"],
     tagsEn: ["Co-Investment", "Export Scale"],

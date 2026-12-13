@@ -91,5 +91,5 @@ export const PORTFOLIO_STARTUPS: PortfolioStartup[] = [
 export const FOUNDER_QUOTE = {
   quote: "«دسترسی به بستر واقعی عملیات و بازخورد مستقیم تیم‌های میدانی، مسیر اعتبارسنجی محصول ما را چند برابر کوتاه‌تر کرد.»",
   author: "هم‌بنیان‌گذار ردیاب‌یار",
-  role: "عضو دوره پایلوت طبیعت‌لب",
+  role: "عضو دوره پایلوت Nature Hub",
 };

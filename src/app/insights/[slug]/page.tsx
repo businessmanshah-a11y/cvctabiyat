@@ -30,7 +30,7 @@ export default async function InsightDetailPage({
     headline: post.title,
     description: post.excerpt,
     author: { "@type": "Organization", name: post.author },
-    publisher: { "@type": "Organization", name: "طبیعت‌لب (TabiatLab CVC)" },
+    publisher: { "@type": "Organization", name: "Nature Hub (Nature Hub CVC)" },
   };
 
   return (
@@ -140,7 +140,7 @@ export default async function InsightDetailPage({
 
       <CtaBanner
         title="به دنبال گزارش‌های پژوهشی عمیق‌تر هستید؟"
-        subtitle="گزارش‌های تخصصی صنعت غذا و لجستیک زنجیره سرد طبیعت‌لب را دانلود کنید."
+        subtitle="گزارش‌های تخصصی صنعت غذا و لجستیک زنجیره سرد Nature Hub را دانلود کنید."
         secondaryLabel="مرکز گزارش‌های صنعتی"
         secondaryHref="/reports/"
       />

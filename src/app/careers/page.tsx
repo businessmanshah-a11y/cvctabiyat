@@ -6,9 +6,9 @@ export default function CareersPage() {
   return (
     <div>
       <PageHero
-        eyebrow="فرصت‌های شغلی اکوسیستم طبیعت‌لب"
-        title="در کنار تیم طبیعت‌لب و استارتاپ‌های پورتفولیو بسازید"
-        subtitle="موقعیت‌های شغلی باز در تیم سرمایه‌گذاری طبیعت‌لب و استارتاپ‌های تحت حمایت ما در حوزه‌های هوش مصنوعی، IoT و تجارت B2B."
+        eyebrow="فرصت‌های شغلی اکوسیستم Nature Hub"
+        title="در کنار تیم Nature Hub و استارتاپ‌های پورتفولیو بسازید"
+        subtitle="موقعیت‌های شغلی باز در تیم سرمایه‌گذاری Nature Hub و استارتاپ‌های تحت حمایت ما در حوزه‌های هوش مصنوعی، IoT و تجارت B2B."
         breadcrumbs={[
           { label: "صفحه اصلی", href: "/" },
           { label: "درباره ما و تیم", href: "/about-team/" },
@@ -24,7 +24,7 @@ export default function CareersPage() {
 
       <CtaBanner
         title="بنیان‌گذار فنی هستید و به دنبال ساخت استارتاپ خودتان هستید؟"
-        subtitle="به جای استخدام، به‌عنوان هم‌بنیان‌گذار در استارتاپ استودیو طبیعت‌لب همراه ما شوید."
+        subtitle="به جای استخدام، به‌عنوان هم‌بنیان‌گذار در استارتاپ استودیو Nature Hub همراه ما شوید."
         primaryLabel="استارتاپ استودیو"
         primaryHref="/startup-studio/"
         secondaryLabel="پورتفولیو"

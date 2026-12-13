@@ -71,7 +71,7 @@ export default function TermsPage() {
         </div>
       </section>
 
-      <CtaBanner title="سوالی درباره قراردادهای پایلوت دارید؟" subtitle="با دبیرخانه طبیعت‌لب در ارتباط باشید." />
+      <CtaBanner title="سوالی درباره قراردادهای پایلوت دارید؟" subtitle="با دبیرخانه Nature Hub در ارتباط باشید." />
     </div>
   );
 }

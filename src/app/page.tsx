@@ -33,9 +33,9 @@ export default function HomePage() {
 
                 <p
                   data-hero-stagger
-                  className="mt-3.5 max-w-[460px] text-[15px] leading-8 text-[#4A5E53] sm:text-[16.5px]"
+                  className="mt-3.5 max-w-[480px] text-[15px] leading-8 text-[#4A5E53] sm:text-[16.5px]"
                 >
-                  سرمایه‌گذاری و پایلوت عملیاتی برای استارتاپ‌های فودتک، لجستیک و تجارت هوشمند.
+                  شرکت مرکز نوآوری Nature Hub؛ سرمایه‌گذاری خطرپذیر (Nature Ventures)، شتابدهی (Nature Lab) و مشاوره دانش‌بنیان (Nature Advisory).
                 </p>
 
                 <div data-hero-stagger className="mt-6 sm:mt-8 flex flex-wrap items-center gap-3">
@@ -59,7 +59,7 @@ export default function HomePage() {
               <div data-hero-stagger className="relative lg:col-span-6">
                 <VisualSlot
                   slotId="home-hero-main"
-                  label="مرکز نوآوری طبیعت‌لب"
+                  label="مرکز نوآوری Nature Hub"
                   aspect="hero"
                 />
                 {/* Floating Glass Scale Badge over Hero Corner */}
@@ -71,8 +71,8 @@ export default function HomePage() {
                     <Sparkles className="h-4 w-4" />
                   </span>
                   <div>
-                    <span className="block text-[13px] font-extrabold">+۵۰ شعبه · +۲۵۰ ناوگان</span>
-                    <span className="block text-[11px] font-medium text-[#4A5E53]">مشاهده نقشه اکوسیستم پایلوت</span>
+                    <span className="block text-[13px] font-extrabold">۷ کارخانه · +۸۰ شعبه · هایمارت</span>
+                    <span className="block text-[11px] font-medium text-[#4A5E53]">مشاهده نقشه اکوسیستم طبیعت</span>
                   </div>
                 </Link>
               </div>

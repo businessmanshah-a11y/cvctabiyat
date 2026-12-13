@@ -1,10 +1,8 @@
-export interface CommitteeMember {
-  id: string;
-  roleTitle: string;
-  department: string;
-  evaluationFocus: string;
-  bio: string;
-  assetSlot: string;
+export interface GovernanceLevel {
+  level: string;
+  title: string;
+  authority: string;
+  scope: string;
 }
 
 export interface EvaluationCriterion {
@@ -13,43 +11,37 @@ export interface EvaluationCriterion {
   desc: string;
 }
 
-export const COMMITTEE_MEMBERS: CommitteeMember[] = [
+export const GOVERNANCE_LEVELS: GovernanceLevel[] = [
   {
-    id: "chair-innovation",
-    roleTitle: "رئیس کمیته پذیرش و نوآوری",
-    department: "مرکز نوآوری طبیعت‌لب",
-    evaluationFocus: "تناسب استراتژیک و پایلوت",
-    bio: "هم‌راستاسازی طرح‌ها با اولویت‌های هلدینگ و تخصیص واحد میزبان.",
-    assetSlot: "team-innovation-lead",
+    level: "سطح ۱",
+    title: "غربالگری، مشاوره و پایلوت",
+    authority: "اختیار مدیرعامل (مرتضی دانش) با پیشنهاد علی خلیلی و مهدی نظری",
+    scope: "ورود به ارزیابی، امضای NDA، قراردادهای مشاوره Nature Advisory و پایلوت اولیه.",
   },
   {
-    id: "head-investment",
-    roleTitle: "عضو کمیته سرمایه‌گذاری",
-    department: "مدیریت سرمایه‌گذاری CVC",
-    evaluationFocus: "مدل مالی و ارزش‌گذاری",
-    bio: "ارزیابی اقتصاد واحد، Term Sheet و مسیر جذب سرمایه آتی.",
-    assetSlot: "team-investment-lead",
+    level: "سطح ۲",
+    title: "سرمایه‌گذاری‌های بذری و Nature Lab",
+    authority: "کمیته سرمایه‌گذاری (مدیرعامل، سرپرست CVC و نماینده مالی/فنی)",
+    scope: "تصویب سرمایه‌گذاری‌های بذری و شتابدهی (سهم ۵ تا ۱۵٪) پس از گزارش مستقل DD.",
   },
   {
-    id: "lead-operations",
-    roleTitle: "نماینده عملیات و لجستیک",
-    department: "عملیات زنجیره تامین",
-    evaluationFocus: "امکان‌سنجی فنی و KPI",
-    bio: "بررسی استقرار در انبارها و ناوگان و تعریف معیار موفقیت پایلوت.",
-    assetSlot: "team-ecosystem-lead",
+    level: "سطح ۳",
+    title: "معاملات رشد Nature Ventures و M&A",
+    authority: "هیئت‌مدیره Nature Hub (مهندس مختاریانی، مرتضی دانش، دکتر محمود مختاریانی، مسعود فارسی)",
+    scope: "تصویب نهایی تیکت‌های بزرگ سرمایه‌گذاری رشد، ادغام و تملیک استراتژیک.",
   },
 ];
 
 export const EVALUATION_CRITERIA: EvaluationCriterion[] = [
-  { title: "هم‌افزایی با زنجیره ارزش طبیعت", weight: "۳۰٪", desc: "ارتباط مستقیم با تولید غذا، زنجیره سرد یا توزیع." },
+  { title: "هم‌افزایی با زنجیره ارزش طبیعت", weight: "۳۰٪", desc: "ارتباط مستقیم با ۷ کارخانه، +۸۰ شعبه پخش یا هایمارت." },
   { title: "توانمندی تیم بنیان‌گذار", weight: "۲۵٪", desc: "تجربه اجرایی و ترکیب متوازن فنی و تجاری." },
-  { title: "سرعت اجرای پایلوت", weight: "۲۰٪", desc: "امکان تست عملیاتی ظرف ۸ تا ۱۲ هفته." },
-  { title: "مقیاس‌پذیری بازار", weight: "۱۵٪", desc: "پتانسیل فروش به کل صنعت FMCG کشور." },
-  { title: "مزیت فناورانه", weight: "۱۰٪", desc: "عمق فناوری، داده اختصاصی و دفاع‌پذیری." },
+  { title: "سرعت اجرای پایلوت", weight: "۲۰٪", desc: "امکان اعتبارسنجی عملیاتی در واحدهای هلدینگ." },
+  { title: "مقیاس‌پذیری بازار", weight: "۱۵٪", desc: "پتانسیل فروش به کل صنعت FMCG و صادرات." },
+  { title: "مزیت فناورانه و DD مستقل", weight: "۱۰٪", desc: "تایید فنی، حقوقی و ارزش‌گذاری واحد مالی ستادی." },
 ];
 
 export const COMMITTEE_SLA = [
-  { label: "غربالگری اولیه", value: "۵ تا ۷ روز کاری" },
-  { label: "جلسه فنی عملیات", value: "هفته دوم" },
-  { label: "نتیجه کمیته پذیرش", value: "حداکثر ۳۰ روز" },
+  { label: "غربالگری اولیه دبیرخانه", value: "۵ تا ۷ روز کاری" },
+  { label: "ارزیابی هم‌افزایی و DD", value: "توسط تیم CVC و ستاد مالی" },
+  { label: "اصل استقلال ارزیابی", value: "الزام گزارش مستقل DD پیش از تصویب" },
 ];

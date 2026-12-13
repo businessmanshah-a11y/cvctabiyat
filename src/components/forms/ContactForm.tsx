@@ -22,7 +22,7 @@ export function ContactForm() {
         <CheckCircle2 className="mx-auto h-10 w-10 text-[#1F6B43]" />
         <h3 className="mt-3 text-[20px] font-bold text-[#133A27]">پیام شما با موفقیت ارسال شد</h3>
         <p className="mt-2 text-[14px] text-[#4A5E53]">
-          سپاسگزاریم {name} عزیز؛ تیم دبیرخانه طبیعت‌لب در اسرع وقت با شما تماس می‌گیرد.
+          سپاسگزاریم {name} عزیز؛ تیم دبیرخانه Nature Hub در اسرع وقت با شما تماس می‌گیرد.
         </p>
         <button
           type="button"

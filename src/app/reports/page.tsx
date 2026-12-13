@@ -11,7 +11,7 @@ export default function ReportsPage() {
       <PageHero
         eyebrow="مرکز پژوهش و گزارش‌های تخصصی"
         title="گزارش‌های تحلیلی صنعت غذا، لجستیک و CVC"
-        subtitle="پژوهش‌های کاربردی تیم تحلیل طبیعت‌لب برای بنیان‌گذاران، سرمایه‌گذاران و مدیران صنعت FMCG."
+        subtitle="پژوهش‌های کاربردی تیم تحلیل Nature Hub برای بنیان‌گذاران، سرمایه‌گذاران و مدیران صنعت FMCG."
         tone="sage"
         breadcrumbs={[
           { label: "صفحه اصلی", href: "/" },
@@ -63,7 +63,7 @@ export default function ReportsPage() {
 
       <CtaBanner
         title="پیشنهاد موضوع پژوهشی یا همکاری علمی دارید؟"
-        subtitle="تیم پژوهش طبیعت‌لب آماده همکاری با دانشگاه‌ها، اندیشکده‌ها و استارتاپ‌های داده‌محور است."
+        subtitle="تیم پژوهش Nature Hub آماده همکاری با دانشگاه‌ها، اندیشکده‌ها و استارتاپ‌های داده‌محور است."
         secondaryLabel="اخبار و مقالات"
         secondaryHref="/insights/"
       />

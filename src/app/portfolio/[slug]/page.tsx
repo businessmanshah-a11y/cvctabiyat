@@ -85,7 +85,7 @@ export default async function PortfolioDetailPage({
                 <div className="glass-panel-crimson-soft rounded-[22px] p-5">
                   <div className="flex items-center gap-2 text-[#C82829]">
                     <Flame className="h-4 w-4" />
-                    <span className="text-[12px] font-bold">چالش مرتبط در طبیعت‌لب ({relatedChallenge.code})</span>
+                    <span className="text-[12px] font-bold">چالش مرتبط در Nature Hub ({relatedChallenge.code})</span>
                   </div>
                   <p className="mt-1.5 text-[14px] font-bold text-[#133A27]">{relatedChallenge.title}</p>
                   <Link

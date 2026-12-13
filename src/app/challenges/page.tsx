@@ -47,7 +47,7 @@ export default function ChallengesPage() {
 
       <CtaBanner
         title="راهکاری خارج از این فراخوان‌ها دارید؟"
-        subtitle="درهای طبیعت‌لب به روی همه ایده‌های اثرگذار در زنجیره ارزش باز است."
+        subtitle="درهای Nature Hub به روی همه ایده‌های اثرگذار در زنجیره ارزش باز است."
         secondaryLabel="استارتاپ استودیو"
         secondaryHref="/startup-studio/"
       />

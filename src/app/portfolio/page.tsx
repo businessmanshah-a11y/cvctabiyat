@@ -9,7 +9,7 @@ export default function PortfolioPage() {
     <div>
       <PageHero
         eyebrow="پورتفولیو و سوابق همکاری"
-        title="استارتاپ‌ها و پایلوت‌های طبیعت‌لب"
+        title="استارتاپ‌ها و پایلوت‌های Nature Hub"
         subtitle="فهرست استارتاپ‌های سرمایه‌گذاری‌شده و پایلوت‌های عملیاتی فعال در اکوسیستم طبیعت."
         backdropImage="/images/portfolio-radyab-yar.webp"
         breadcrumbs={[
@@ -40,7 +40,7 @@ export default function PortfolioPage() {
       </section>
 
       <CtaBanner
-        title="تیم بعدی در پورتفولیوی طبیعت‌لب باشید"
+        title="تیم بعدی در پورتفولیوی Nature Hub باشید"
         subtitle="فرقی نمی‌کند در مرحله پایلوت اولیه باشید یا آماده جذب سرمایه؛ طرح خود را برای بررسی ارسال کنید."
       />
     </div>

@@ -52,7 +52,7 @@ export default function EnglishThesisPage() {
             <p className="text-[12px] font-bold text-[#1F6B43]">Value Beyond Capital</p>
             <p className="mt-2 text-[28px] font-extrabold text-[#133A27]">Smart Capital + First Enterprise Client</p>
             <p className="mt-2 text-[14px] text-[#4A5E53]">
-              Direct integration into Tabiat Holding’s factories, cold-chain fleet, and 50+ branches.
+              Direct integration into Tabiat Holding’s factories, cold-chain fleet, and 80+ branches.
             </p>
           </div>
         </div>

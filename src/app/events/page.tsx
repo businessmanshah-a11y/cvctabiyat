@@ -7,7 +7,7 @@ export default function EventsPage() {
     <div>
       <PageHero
         eyebrow="رویدادها، دمو دی و هکاتون‌ها"
-        title="نشست‌های تخصصی و دورهمی‌های اکوسیستم طبیعت‌لب"
+        title="نشست‌های تخصصی و دورهمی‌های اکوسیستم Nature Hub"
         subtitle="فرصت دیدار مستقیم با مدیران عملیات هلدینگ طبیعت، ارائه در Demo Day و مشارکت در هکاتون‌های صنعت غذا و لجستیک."
         breadcrumbs={[
           { label: "صفحه اصلی", href: "/" },
@@ -25,7 +25,7 @@ export default function EventsPage() {
       <CtaBanner
         title="می‌خواهید در دمو دی بعدی طرح خود را ارائه دهید؟"
         subtitle="طرح استارتاپی خود را ارسال کنید تا وارد فرآیند پذیرش فصل جدید شوید."
-        secondaryLabel="پادکست طبیعت‌لب"
+        secondaryLabel="پادکست Nature Hub"
         secondaryHref="/podcast/"
       />
     </div>

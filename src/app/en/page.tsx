@@ -45,13 +45,13 @@ export default function EnglishHomePage() {
               </div>
 
               <div className="relative lg:col-span-6">
-                <VisualSlot slotId="home-hero-main" label="TabiatLab Innovation Center" aspect="hero" />
+                <VisualSlot slotId="home-hero-main" label="Nature Hub Innovation Center" aspect="hero" />
                 <div className="glass-capsule-strong absolute bottom-3.5 left-3.5 sm:bottom-5 sm:left-5 flex items-center gap-2.5 rounded-2xl px-4 py-2.5 text-[12px] font-bold text-[#133A27]">
                   <span className="flex h-8 w-8 items-center justify-center rounded-xl bg-[#1F6B43] text-white">
                     <Sparkles className="h-4 w-4" />
                   </span>
                   <div>
-                    <span className="block text-[13px] font-extrabold">50+ Branches · 250+ Fleet</span>
+                    <span className="block text-[13px] font-extrabold">80+ Branches · 250+ Fleet</span>
                     <span className="block text-[11px] font-medium text-[#4A5E53]">Live FMCG Pilot Bed</span>
                   </div>
                 </div>

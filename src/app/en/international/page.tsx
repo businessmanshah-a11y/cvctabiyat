@@ -15,7 +15,7 @@ export default function EnglishInternationalPage() {
             Cross-Border Innovation & Tech Transfer
           </h1>
           <p className="mt-3 max-w-[680px] text-[15px] leading-7 text-[#4A5E53]">
-            TabiatLab connects Tabiat Holding’s industrial FMCG infrastructure with regional accelerators, deep-tech startups, and co-investment funds across MENA, Turkey, and Eurasia.
+            Nature Hub connects Tabiat Holding’s industrial FMCG infrastructure with regional accelerators, deep-tech startups, and co-investment funds across MENA, Turkey, and Eurasia.
           </p>
         </div>
 
@@ -43,7 +43,7 @@ export default function EnglishInternationalPage() {
           <div>
             <h2 className="text-[22px] font-extrabold">Interested in a Cross-Border Pilot or Partnership?</h2>
             <p className="mt-1.5 text-[14px] text-white/80">
-              Reach out directly to our international partnerships desk at ventures@tabiatlab.ir.
+              Reach out directly to our international partnerships desk at ventures@naturehub.ir.
             </p>
           </div>
           <Link

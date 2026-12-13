@@ -16,42 +16,42 @@ export interface StudioTrack {
 }
 
 export const STUDIO_VALUE_PROPS = [
-  { title: "اولین مشتری تضمینی", desc: "ساخت محصول روی نیاز واقعی کارخانه‌ها و پخش طبیعت." },
-  { title: "تأمین سرمایه بذری", desc: "پوشش هزینه‌های فاز اعتبارسنجی برای تمرکز کامل تیم." },
-  { title: "داده و زیرساخت واقعی", desc: "دسترسی به آزمایشگاه، فضای کار و منتورهای عملیاتی." },
-  { title: "سهام‌داری منصفانه", desc: "استقلال حقوقی (Spin-off) پس از تایید بازار." },
+  { title: "Nature Lab (سهم ۵ تا ۱۵٪)", desc: "شتابدهی تیم‌های اولیه، تست MVP و ورود به قیف Nature Ventures." },
+  { title: "Nature Studio (سهم ۵۱ تا ۸۰٪)", desc: "خلق کسب‌وکار از صفر در شکاف‌های استراتژیک صنعت غذا و پخش." },
+  { title: "Venture Client (مشتری جسور)", desc: "پایلوت سریع و خرید محصول از استارتاپ‌های بالغ بدون الزام به سهامداری." },
+  { title: "Nature Advisory (دانش‌بنیان)", desc: "اخذ تاییدیه دانش‌بنیان و تسهیلات صندوق نوآوری برای تیم‌ها." },
 ];
 
 export const STUDIO_STEPS: StudioStep[] = [
-  { step: "۰۱", title: "کشف مسئله و جذب EIR", duration: "۳ تا ۴ هفته", desc: "انتخاب گلوگاه صنعتی و تشکیل تیم هسته.", outcome: "تایید بوم مسئله" },
-  { step: "۰۲", title: "ساخت و تست MVP", duration: "۸ هفته", desc: "اعتبارسنجی سریع در شعب و خطوط تولید.", outcome: "MVP تاییدشده" },
-  { step: "۰۳", title: "پایلوت تجاری", duration: "۱۲ هفته", desc: "اجرای قرارداد پایلوت و سنجش KPI.", outcome: "درآمد اولیه" },
-  { step: "۰۴", title: "Spin-off و رشد", duration: "بلندمدت", desc: "ثبت شرکت مستقل و جذب سرمایه Seed.", outcome: "مقیاس سراسری" },
+  { step: "۰۱", title: "کشف مسئله در ۷ کارخانه", duration: "۳ تا ۴ هفته", desc: "انتخاب گلوگاه واقعی تولید و پخش و جذب هم‌بنیان‌گذار (EIR).", outcome: "تایید بوم مسئله" },
+  { step: "۰۲", title: "اعتبارسنجی و تست MVP", duration: "۸ هفته", desc: "آزمون سریع نمونه اولیه در کارخانه‌ها، +۸۰ شعبه و هایمارت.", outcome: "MVP تاییدشده" },
+  { step: "۰۳", title: "پایلوت تجاری و قرارداد", duration: "۱۲ هفته", desc: "سنجش دقیق KPI و عقد اولین قرارداد تجاری با هلدینگ.", outcome: "درآمد اولیه" },
+  { step: "۰۴", title: "تزریق سرمایه و مقیاس", duration: "بلندمدت", desc: "ورود به Nature Ventures و جذب تسهیلات از طریق Nature Advisory.", outcome: "مقیاس کشوری" },
 ];
 
 export const STUDIO_TRACKS: StudioTrack[] = [
   {
     id: "foodtech-r-d",
-    title: "FoodTech و بسته‌بندی هوشمند",
-    enTitle: "FoodTech & Packaging",
-    desc: "فرمولاسیون نوین، بسته‌بندی پایدار و کاهش ضایعات تولید.",
-    highlights: ["آزمایشگاه و خط پایلوت", "شبکه تامین مواد اولیه"],
+    title: "FoodTech و AgriTech",
+    enTitle: "FoodTech & AgriTech",
+    desc: "فرآوری غذا، کشاورزی قراردادی، بسته‌بندی پایدار و کاهش ضایعات.",
+    highlights: ["۷ کارخانه (آمل، ساوه، شیراز...)", "آزمایشگاه کنترل کیفیت"],
     assetSlot: "studio-foodtech-lab",
   },
   {
     id: "cold-chain-logistics",
-    title: "زنجیره سرد و پخش مویرگی",
-    enTitle: "Cold-Chain & Fleet",
-    desc: "پایش ناوگان، لجستیک هوشمند و انبارداری مدرن.",
-    highlights: ["+۲۵۰ ناوگان فعال", "+۵۰ شعبه پخش"],
-    assetSlot: "studio-co-creation",
+    title: "لجستیک و پخش هوشمند",
+    enTitle: "Smart Logistics",
+    desc: "مسیریابی ناوگان، IoT انبار و کاهش هزینه توزیع مویرگی.",
+    highlights: ["+۸۰ شعبه پخش سراسری", "بستر تست واقعی ناوگان"],
+    assetSlot: "thesis-logistics",
   },
   {
     id: "ai-retail-b2b",
-    title: "هوش مصنوعی و تجارت B2B",
-    enTitle: "AI & Retail B2B",
-    desc: "پیش‌بینی تقاضا و اتوماسیون سفارش‌گیری فروشگاه‌ها.",
-    highlights: ["داده واقعی فروش", "شبکه فروشگاه‌های همکار"],
-    assetSlot: "thesis-ai",
+    title: "RetailTech، هورکا و AI",
+    enTitle: "RetailTech & Industrial AI",
+    desc: "فروش B2B، نگهداری پیشگویانه خطوط تولید و فین‌تک تامین.",
+    highlights: ["برند هایمارت (سلام بازار)", "واحد IT و اعتبارسنجی"],
+    assetSlot: "studio-co-creation",
   },
 ];

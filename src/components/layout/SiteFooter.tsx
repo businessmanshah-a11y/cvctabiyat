@@ -6,6 +6,8 @@ import { ArrowUpLeft, ArrowUpRight, MapPin, Phone } from "lucide-react";
 import { NAV_PILLARS, SITE_META } from "@/data/site";
 import { EN_NAV } from "@/data/en";
 
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || "";
+
 export function SiteFooter() {
   const pathname = usePathname();
   const isEn = pathname?.startsWith("/en") ?? false;
@@ -22,7 +24,7 @@ export function SiteFooter() {
             <div className="lg:col-span-5">
               <div className="flex items-center gap-2.5">
                 <span className="inline-flex h-3 w-3 rounded-full bg-[#1F6B43] ring-4 ring-[#1F6B43]/15" />
-                <span className="text-[19px] font-bold text-[#133A27]">TabiatLab</span>
+                <span className="text-[19px] font-bold text-[#133A27]">Nature Hub</span>
                 <span className="tabiat-wordmark text-[11px] font-semibold text-[#4A5E53]">CVC</span>
               </div>
               <p className="mt-2.5 max-w-[360px] text-[13px] leading-6 text-[#4A5E53]">
@@ -70,7 +72,7 @@ export function SiteFooter() {
           </div>
 
           <div className="mt-8 flex flex-wrap items-center justify-between gap-3 border-t border-[#133A27]/10 pt-5 text-[12px] text-[#4B5F54]">
-            <p>© 2026 TabiatLab — {SITE_META.holdingEn}</p>
+            <p>© 2026 Nature Hub — {SITE_META.holdingEn}</p>
             <div className="flex items-center gap-4">
               <Link href="/" className="editorial-underline font-semibold text-[#133A27]">
                 نسخه فارسی
@@ -89,14 +91,22 @@ export function SiteFooter() {
         {/* Top Brand + Contact Bar */}
         <div className="flex flex-col justify-between gap-6 border-b border-[#133A27]/10 pb-8 lg:flex-row lg:items-center">
           <div>
-            <div className="flex items-center gap-2.5">
-              <span className="inline-flex h-3 w-3 rounded-full bg-[#1F6B43] ring-4 ring-[#1F6B43]/15" />
-              <span className="text-[20px] font-bold text-[#133A27]">{SITE_META.brandFa}</span>
-              <span className="tabiat-wordmark text-[11.5px] font-semibold text-[#4A5E53]">
-                {SITE_META.brandEn}
-              </span>
+            <div className="flex items-center gap-3">
+              <img
+                src={`${BASE_PATH}/images/official/nature-hub-logo.png`}
+                alt="Nature Hub"
+                className="h-9 w-auto object-contain"
+              />
+              <div>
+                <span className="block text-[18px] font-extrabold leading-tight text-[#133A27]">
+                  Nature Hub
+                </span>
+                <span className="block text-[11.5px] font-semibold text-[#1F6B43]">
+                  مرکز نوآوری هلدینگ طبیعت
+                </span>
+              </div>
             </div>
-            <p className="mt-2 max-w-[440px] text-[13px] leading-6 text-[#4A5E53]">
+            <p className="mt-2.5 max-w-[460px] text-[13px] leading-6 text-[#4A5E53]">
               {SITE_META.tagline}.
             </p>
           </div>

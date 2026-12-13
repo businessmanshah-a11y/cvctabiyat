@@ -6,7 +6,7 @@ export default function EnglishApplyPage() {
       <div className="mx-auto max-w-[820px] px-4 sm:px-8 lg:px-10">
         <div className="glass-panel-sage mb-7 rounded-[30px] p-7 sm:p-10">
           <span className="rounded-full bg-white/90 px-3.5 py-1 text-[12px] font-bold text-[#1F6B43]">
-            Apply to TabiatLab CVC
+            Apply to Nature Hub CVC
           </span>
           <h1 className="mt-3 text-[30px] font-extrabold text-[#133A27] sm:text-[40px]">
             Submit Your Startup or Tech Transfer Proposal

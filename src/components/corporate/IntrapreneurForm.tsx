@@ -41,7 +41,7 @@ export function IntrapreneurForm() {
           ایده شما در دبیرخانه نوآوری درون‌سازمانی ثبت شد
         </h3>
         <p className="mx-auto mt-2.5 max-w-[480px] text-[14px] leading-7 text-[#4A5E53]">
-          سپاس از مشارکت شما، <strong>{fullName}</strong>. تیم نوآوری طبیعت‌لب ایده «{ideaTitle}» را ظرف ۱۰ روز کاری بررسی و با شما هماهنگ می‌کند.
+          سپاس از مشارکت شما، <strong>{fullName}</strong>. تیم نوآوری Nature Hub ایده «{ideaTitle}» را ظرف ۱۰ روز کاری بررسی و با شما هماهنگ می‌کند.
         </p>
         <div className="mt-5 inline-flex items-center gap-3 rounded-full bg-white px-5 py-2.5 text-[13.5px] font-bold text-[#133A27] shadow-xs">
           <span>کد پیگیری:</span>
